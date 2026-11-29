@@ -1,6 +1,6 @@
 # About me
 
-I’m a pre-medical student working full time in patient care at the University of Washington. I came to medicine after more than fifteen years in security and national-security work, and I’m now completing my science prerequisites.
+I’m a pre-medical student working in patient care at the University of Washington. I came to medicine after more than fifteen years in security and national-security work, and I’m now completing my science prerequisites.
 
 ## Why medicine
 
@@ -18,7 +18,7 @@ I didn’t come from a medical background, and I know how hard the transition ca
 
 ## Clinical experience
 
-**University of Washington, 2025 to present (full time)**
+**University of Washington, 2025 to present**
 
 - **Medical Assistant–Phlebotomist (MA-P) and Clinical Laboratory Technician (CLT1):**
   - blood collection by venipuncture and capillary puncture for inpatients and outpatients;
