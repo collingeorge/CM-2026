@@ -2,303 +2,303 @@
   {
     "repo": "CM-2026",
     "path": ".github/ISSUE_TEMPLATE/evidence-correction.yml",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1071,
     "sha256": "ac5e5ceade8abb3d55650b3cd9b22b0e8295863a4c871f1a7082aebe7a52a0cf"
   },
   {
     "repo": "CM-2026",
     "path": ".github/workflows/full-html-site.yml",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1044,
     "sha256": "21b466d9cd01aa15248365e87e58a82a553aae47af1975386fb8fc69a9f76508"
   },
   {
     "repo": "CM-2026",
     "path": "ABOUT.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 7569,
     "sha256": "6abd69201c7606cbd213fa0f4d4f07dce737923d40dcb1b0af54d8b142b9c271"
   },
   {
     "repo": "CM-2026",
     "path": "assets/favicon.svg",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 270,
     "sha256": "581341b5defd1e476a1fa095b1d1603fc0efa2265861bab8aece2e5f4a8a24ad"
   },
   {
     "repo": "CM-2026",
     "path": "assets/img/collin-george.jpg",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 23160,
     "sha256": "6cdf15ff1c9b95e2c5f10f1df3b3cdb9c31463354b8a993cfaa0e674b5b364ad"
   },
   {
     "repo": "CM-2026",
     "path": "assets/portfolio.css",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 19842,
     "sha256": "c2574e0aad30bdc488ecf718c51a3c5a1c97f14dfe8847d61bc97e8f8612e7f4"
   },
   {
     "repo": "CM-2026",
     "path": "assets/portfolio.js",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1691,
     "sha256": "07c7fab8af93da3f61bc556325e8072447dd1493a8825e26070595356b366dd3"
   },
   {
     "repo": "CM-2026",
     "path": "AUTHORSHIP_AND_REVIEW.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 2818,
     "sha256": "2b8f8fde331a0a90c9b673728d74cc34543cd03a56104fe6fecf05bffd86c675"
   },
   {
     "repo": "CM-2026",
     "path": "CASE_EXAMPLE_INDEX.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 5479,
     "sha256": "262d2910cdefcfa7ee81cbf3c635c47366827ba1786e215a0986548c40b0295c"
   },
   {
     "repo": "CM-2026",
     "path": "CLOUDFLARE_HOSTING.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1025,
     "sha256": "330b56ba0a7c88eebe2db2556dd3cd198bbd5828c6867ec4655f3678395d81df"
   },
   {
     "repo": "CM-2026",
     "path": "CM-BIO-ARCH-01-v2.0.html",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 4645,
     "sha256": "48557264631d66894e52aff7ca9a56f848a6b9f05f6d68c216bff57b8ccd54aa"
   },
   {
     "repo": "CM-2026",
     "path": "CM-BIO-ARCH-01-v2.0.pdf",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 82558,
     "sha256": "9275912618650fe9210a513f13c8500daeb55354b8c9797eb4f02a730639e9f6"
   },
   {
     "repo": "CM-2026",
     "path": "CNAME",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 18,
     "sha256": "f33f94080989daeb85e7ab152e8ade8e18abc47429225014feef4481252a78dc"
   },
   {
     "repo": "CM-2026",
     "path": "DESIGN_NOTES.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1062,
     "sha256": "434a42db064a89d984f12a280bcdda700aca39c3add03890c90bfc21fe0aaac8"
   },
   {
     "repo": "CM-2026",
     "path": "DISCLAIMER.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 3268,
     "sha256": "2ffa824e49533a519115919280c20c4c575de5633fc3a2f04c1f313f0a5167d5"
   },
   {
     "repo": "CM-2026",
     "path": "DOCUMENT_BUILD.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 780,
     "sha256": "9c9177030b7e8d0deb7e9d6580eae8ed72e0cdb4dbb1d4f857b59571f458b72d"
   },
   {
     "repo": "CM-2026",
     "path": "EXAMPLES_MANIFEST.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 2692,
     "sha256": "0604f15721047b4bcbca10ae85fa0a8ac0646df1563d49f2d523e54206fb05fe"
   },
   {
     "repo": "CM-2026",
     "path": "index.html",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 13146,
     "sha256": "d7577de35b90f7dcaa6500c9df74684e13fc09c6828cb4a7a7668effe3e07d6f"
   },
   {
     "repo": "CM-2026",
     "path": "LEARNING_AND_REVISION_LOG.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
-    "bytes": 2124,
-    "sha256": "dfaf73b02dddc17235f3f09af0f189955801a469db8976e26b918607ef064f6b"
+    "commit": "78a94fe",
+    "bytes": 2676,
+    "sha256": "dd6d43c8e87a8234b7e64559a11c327f0c55cb83963430c04aec06c9c7a3b900"
   },
   {
     "repo": "CM-2026",
     "path": "LICENSE",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 631,
     "sha256": "e45a9edd36d93473c975844d7affa14ce1c398d43ec94241cb789f71ab0ba8a0"
   },
   {
     "repo": "CM-2026",
     "path": "MAINTENANCE.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
-    "bytes": 2545,
-    "sha256": "d24cfba86a14d4c1a881f5eac93fd02e9963cd56ef15decd1c2857312c2ffc97"
+    "commit": "78a94fe",
+    "bytes": 3066,
+    "sha256": "c4214001bd3e9e71810a951b0a5cfd38de49ff60ed8ca2bd0f878869fdb25380"
   },
   {
     "repo": "CM-2026",
     "path": "PORTFOLIO_INDEX.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 5222,
     "sha256": "d6ea04a2b8c06ca673db19a4140118bd394c15ce2ea55fd53db0aceaa1925ed2"
   },
   {
     "repo": "CM-2026",
     "path": "PROVENANCE.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1694,
     "sha256": "ba12d12d19dce209fe0f0399c605332ad549cb81113d83474ddc9625169aad7e"
   },
   {
     "repo": "CM-2026",
     "path": "PUBLICATION_REVIEW.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 2855,
     "sha256": "1501fa28c5f2eb38bee065ae0c603048774bbae1273eef881dd0f4fc3b3c536f"
   },
   {
     "repo": "CM-2026",
     "path": "README.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 4458,
     "sha256": "f9c15e4452f85492fecbe8ed17df1d248ccc0a43c3e845decd3b2e617426067c"
   },
   {
     "repo": "CM-2026",
     "path": "RELEASE_MANIFEST.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 3878,
     "sha256": "b09c310bf8c647c7472bbd370907901628acbea43010a6cbc3070c8bdb59872e"
   },
   {
     "repo": "CM-2026",
     "path": "RELEASE_NOTES.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1928,
     "sha256": "394b891f767e630b95d3d5a7c93e9ee0e5f09fa8a7e58bd3724e0661ca0868e1"
   },
   {
     "repo": "CM-2026",
     "path": "START_HERE.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 3385,
     "sha256": "caab036df782bcf94aca50933ee05054e26262501e0bf91aef29033718a3be7f"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/assets/reading.css",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 6772,
     "sha256": "7b09bce1bde74e19dfbdd62abfe735c9f46a73763862655a825692a0a5833691"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/assets/reading.js",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 3749,
     "sha256": "341b1480c6553cc7e10cbc18faa248a1c7971f3d9c344aa92bbfe330ae5ab776"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/build-site.mjs",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 31332,
     "sha256": "983702ad09c94aef85349640d035c513159ae3768120ba96ffd581520e8d3eaf"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/check-site.py",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 11959,
     "sha256": "21c79aa8d0c14773075f75f6bcef2389c51a0ef5ab894ce9c2076c98c4bf1c23"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/dependency-pins.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 730,
     "sha256": "d1453d92ff8f9ad3a4b08167cf0d8a767038466c4a5047b1f77128271e3ec1d2"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/prepare.py",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 3381,
     "sha256": "34c2d496c65567c47e8b3dc9432068656c15c7f954745aafc6bde35f2783b944"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/projects.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 4561,
     "sha256": "a4388f94ad9b084966c8c66afd3920486c0b6cb7ae519ed412600afce9bf262d"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/README.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1540,
     "sha256": "9c05ed711295939504616e418559765f1801859a4d448c76b47c88def07939a7"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/sanitize-html.py",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 4376,
     "sha256": "837890975a15db44aebaef21b9a161e09e9427cbc61fcf4272595421d3237b08"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/security-headers.txt",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 5209,
     "sha256": "8ec349987d4f75adb7d34f9d167e9b8051eb8ae6fc80771afa8cad0d4321e7e3"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/security-validate.py",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 10768,
     "sha256": "3f346040e3d9e5c6277ba73d8246395d3227bca4f1a5e8a964f72dffb8e57f41"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/site-config.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 45,
     "sha256": "0ed7b8594767817212b5da5abb42dbf25d03a2ae0781b1ddf6e438d158a56b8c"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/source-integrity.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
-    "bytes": 101463,
-    "sha256": "9b49545cfa1248454f847c6cd17e7ec72a765dc5d97a9ad7d3cb7d969da6d873"
+    "commit": "78a94fe",
+    "bytes": 103746,
+    "sha256": "7e050fb30580184bbfed02634de402f7930564e13c4af9aa3535fff2f91aaff7"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/source-pins.json",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
+    "commit": "78a94fe",
     "bytes": 1495,
-    "sha256": "731c8717c2f65bf4ba5cce5e5f9a69822b6370610f1bf32d80d149da9af0ad25"
+    "sha256": "fa5d1acbbc432aef6d3854461418f726910ecd25de992f974f462a71aefae970"
   },
   {
     "repo": "CM-2026",
     "path": "WEBSITE_SECURITY_REVIEW.md",
-    "commit": "2eaab5a3037dfb1e1b68aa9f1bc2cddca3b653fd",
-    "bytes": 3660,
-    "sha256": "6adbe3006c85e1702c5cd3fedc8a2955bcde12efbf25f205f32b324c632cd544"
+    "commit": "78a94fe",
+    "bytes": 6726,
+    "sha256": "f33cc06b7c7a8933d5f90bbe2183b1eb6584ab18986e731b8a8909fb1bce1542"
   },
   {
     "repo": "Premedical-Educational-Portfolio-Critical-Care-Physiology",
@@ -800,1008 +800,1022 @@
   {
     "repo": "Smart-NOA-Controller",
     "path": ".github/workflows/simulator-tests.yml",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1373,
     "sha256": "aa18644cc07f1ae66ce89afed2c479088ef31fd15cea8d58d41dc73da6c734aa"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": ".gitignore",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 551,
     "sha256": "7414eeeb12f5c9bd68bb42b01a10be90fad2ba0ed038825dcdc9239e13c15b51"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "ANESTHESIA_OPTIONS_AND_CASES.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 25257,
     "sha256": "232c8885a6cd560fb9b5c71a59438dbe2642d0b242ab728cad1259976c822418"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "ANESTHESIA_SOURCE_AUDIT.json",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4088,
     "sha256": "7e6b4417f53571ef052e3fbe5b993fcab3af84a04d544b91b30191f743ee28d4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "AUTHORSHIP_AND_REVIEW.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2907,
     "sha256": "26ff1233dbca631e8d625814dac50e44edb9112e948ca3a7e3a1c240e284b2e6"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "CASE_EXAMPLE_STANDARD.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2710,
     "sha256": "48557d603c85bffca81f8abab2a365b92328f79676ebab16bbb1b1a7840c4226"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "CITATION.cff",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 487,
     "sha256": "aa657293ec00a0b14308b4bf62caee209b2d71afe19c2216b72968ff9d02d7e7"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "CLINICAL_EXAMPLE_INDEX.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4687,
     "sha256": "4726579f741281ef2e3d3b57636757d3e003937b06ff2ca78347a888eacb511f"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "config.yaml",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2766,
     "sha256": "0c8a3940eb32034085f170db6a3026c3bb7ff8caaeb9b7305f0b83e8a0beddc7"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "DEVELOPMENT.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1844,
     "sha256": "cc27c40f1252e62a6bc6d8de2ece9d02fc2d1449d0788063fc5c91b67876787d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "DISCLAIMER.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 3180,
     "sha256": "2deccac1716552800ae5e215f4176ebeaad7e9b7d36b34fdf8e7d6b0f023770d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "DOCUMENT_BUILD.json",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1101,
     "sha256": "751352ad5679baf8d45c72b5962a762a57f8bdc75874f536b786b88b57de1e32"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "EXAMPLE_RESULTS.json",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 34055,
     "sha256": "b1cc19fd8e9d59072af185b31b268d1e9c13a4fb1ccebdaae49b3eae26d54928"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "example_walkthrough.py",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 9501,
     "sha256": "a4dad31d786943dd7e6215698a8db2261aa51f251fbedf5c12e377efd5f570a3"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "EXAMPLES_MANIFEST.json",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1296,
     "sha256": "52485fd8438b683e073e2e3188ef0526e869206ff3240c1ed440556d9cdf1a9b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "GUIDELINE_INFORMED_EXAMPLES.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 17088,
     "sha256": "4dbec8e5c8415f073c490d244b9305da1a242ba64085f445bd0e8bc0e5e1bfd4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "HISTORICAL_VERSION_NOTICE.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 658,
     "sha256": "b04e71ae469d376c29544d27a155846db71d54f91fab12c9f95209d477ce489c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "LICENSE",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1071,
     "sha256": "74631de0ea0bc3c1c5e07712086468e3e1c95201a71135ea456c082162695640"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "main.tex",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4699,
     "sha256": "7a3b36d31750e4cb1ae2a1f819b3522b28c296720693fdce368515b20a0eeffd"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "MANUSCRIPT.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4636,
     "sha256": "de450260a77e42845345688a2c8123c0fd92240c8794183d1d1536a62911033c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "PROVENANCE.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1599,
     "sha256": "847e8aa6077dda933bb3085417f863f675808b9ccf72592f6d912d14770e3f5e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "PUBLICATION_REVIEW.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2760,
     "sha256": "3f11528255e218994421cd3611ed897f5d34c34f76381b33e4d6f7c049223c08"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "pyproject.toml",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1053,
     "sha256": "27ec7200cf50911af09e85ade0dd184096a50905f30c1eada77fb2aa0b830def"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "README.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 9197,
     "sha256": "6b3605a59f8ca17b5ef32bb2e9dc8b0878f50e263e02684894dd25ebb596e6f0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "RELEASE_MANIFEST.json",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5848,
     "sha256": "6c8ef2a3f478666b56e9ad2d359acad0808e348ae807fbe4fff451a220b98178"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "RELEASE_NOTES.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 6888,
     "sha256": "8ed01b98898ef1503729044d1f636af5d4e6a3ab0b305e1d00741f5b7e310026"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "requirements.txt",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 78,
     "sha256": "0d1fe1a88f28ae50c1b6ced1abde0967a46f00022a4358556ebcf10c64ea30ed"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "SAFETY_DESIGN.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 37350,
     "sha256": "b220376d9d6e3b55ecf3c6b9ab1819b0eb735b5b3815e7043cd02ad9d0e87fcc"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/.gitignore",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 14,
     "sha256": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/AUDIT_2026-11.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
-    "bytes": 89400,
-    "sha256": "bd97be079da95871839ddb708b1fb331fc5b049148129c01e4ca369328391277"
+    "commit": "2658186",
+    "bytes": 89617,
+    "sha256": "7799000f791451ffb48172530a4ac799f8c81dec529f46a90e98de65712d17d3"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/AUDIT-07E.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
-    "bytes": 1996,
-    "sha256": "00317b98e178ecda249f7499c2cc2baffa426b5cc2dece7dea29be66bd6d9468"
+    "commit": "2658186",
+    "bytes": 2261,
+    "sha256": "b41abcf1e45ef280aff559fe7d13b51a389e358d829b2b2561bad94f54c04a69"
+  },
+  {
+    "repo": "Smart-NOA-Controller",
+    "path": "simulator/AUDIT-2026-11-29.md",
+    "commit": "2658186",
+    "bytes": 10116,
+    "sha256": "2a7d347a236dfde6fc840c6c7cc9da7e4a1b40940f48085ea8f77be00be26a84"
+  },
+  {
+    "repo": "Smart-NOA-Controller",
+    "path": "simulator/audit.html",
+    "commit": "2658186",
+    "bytes": 6745,
+    "sha256": "5b714612464dbc9854eb3be8f3e2c8f13f8f4a360b085e4b30bab65708331e6d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/build-sheet.html",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5181,
     "sha256": "8392e228aff0a34ca2b336a3fd8b95383ca4807931532f031c660a67acbdd323"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/clinical-tables.html",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1681,
     "sha256": "7f1032f04b47088e82931c82fd521b33b3cdce9a69c61ca53951353737548031"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/css/simulator.css",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 33775,
     "sha256": "e93515ff42a95c220de7f8d6336f6b5aafc301e960a04044951b590514a819df"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/drugs.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 151892,
     "sha256": "33155fd238afbf2f1324cdae1ff125e3a08becb340064be06cee050b21e6f83d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/palliative.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 49616,
     "sha256": "a69239def0dbe5d634b92a166e77484ef25633c6ef71d821cf0e9013346c1ad9"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/scenarios.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 23156,
     "sha256": "4a2c1075483ce832f229d5717d14121f64fc10bd0d5674ce4a368dd5832472ef"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/templates.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 15483,
     "sha256": "e87356083d9d6e10167dc22d1144a457f49e39fa5b2d5118fa8f86965baa3504"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/EMERGENCY_STRESS.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 34380,
     "sha256": "2eabf69910e49d516381c98460a8294bd7189015aceff3c969bba06ac3238314"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/alarms.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2767,
     "sha256": "091140e80cf99f93a37284245b33793611f673a40cb15a0c6fff1bdd2665f885"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/autorun-config.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 11711,
     "sha256": "7eb0db7aca0fb390ff82b2e138e36ba6be2a06257d74015b3f3f08dc7ac1a121"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/autorun.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 42239,
     "sha256": "74a20dda7e03b8404a51f5506d4f789ef4c6b71fd46a0ef90d81911101470bb0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/case-actions.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4922,
     "sha256": "13fb2239afa617d79242c58bfe39cbd8574ff89aa1b22c6cfadc152c9f7a89b8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/depth-advisory.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 10057,
     "sha256": "708736a531908e27c4ad087f278cece501f4f451a382f3f14703b595134d85b4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/dosing.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 21972,
     "sha256": "a5116780f0d147699e293d2557c77c3d8ce9519ce0ded50b8ca946f4bfb518e0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/interlocks.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 27247,
     "sha256": "4788520983a2c30a6e8fc93b790cf838cb7e4c9563cb29a796d1fd163c584bc3"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/inventory.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 23169,
     "sha256": "67b669e4bf1164c75900a11c303fa68c263f31db9d2b129928744973457b86f0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/library.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2616,
     "sha256": "efd2a0527405940b53a3edee75256ad64b36f3ffcd3e0c55d59c24750c71c9ff"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/monitor-summary.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1251,
     "sha256": "da30b28ccc6b68fff24e51a3deccaad41de80e16054d607ad2aa340aece2c8ad"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/palliative.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 55088,
     "sha256": "9ce2f29d2cd2937aea8b44c7a961933867816a65b4ddc38cfdcebae06f3a3c9a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/patient.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 8958,
     "sha256": "dba06cb38c8e82fbb2f836341b26627c1163bf426e9cf4cd38c954f969158960"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/pd.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 10084,
     "sha256": "caa4a541166a47eb3e6dff5e4d745e71887d3160ce80254b981cec636482bcd5"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/physiology.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 10119,
     "sha256": "a96418aa92b55ec9fdb9fabff85a51b83e1a94dac6e2dc361e49b7d26df5034e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/pk.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 27053,
     "sha256": "d6319482fe130f7b76daa516eb8801ca44072039e5f08dced6b62ba046d052c2"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/plan-safety.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 6245,
     "sha256": "04ba16c52db1dcb54794690be56bd452c37c9a0e86f537b62a1dd6f7042e67b4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/prophylaxis.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 6484,
     "sha256": "b8b7a7d8c8f24c44dc4c46bf12b3bcc7f1c38bfb40ddfd0bf7f449539d6d41f4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/rescue-config.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 8898,
     "sha256": "56710e9e1c553e76b24c7e5d71836fbefb7bcfcb0f441333508fb32a4f50d99e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/rescue.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 16909,
     "sha256": "e6fb2ac98faca3b903635c79f14b4779986bba29b0e051e95999d3ab59d61015"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/rng.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 905,
     "sha256": "eb169234351da66503a66e16819f64f0f2ec5458763341624ce297eeb97830be"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/sim.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 126097,
     "sha256": "e9d3bfc971d16905a840a7ad1a84b968bfa4d74f7e85cb1c8f30d0645f6352b3"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/teaching-ceilings.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 8985,
     "sha256": "815593f9e2b5612362f169cf34e1aacd2df76b0cc2e3d18d658ce6ca217b3bcf"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/templates.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 6687,
     "sha256": "93b630341da40b1878be5d41a208b1a328bcafbc58eca267e9d18431f3c9d859"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/timing.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 45535,
     "sha256": "735507535fe28f80dd5e8f6e0215ed994757e13e7073d0b860c55a4f1da01c22"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/units.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 3982,
     "sha256": "70e684703c2b8f5e50fa7a2488a6ca8ada429ef88a2dba620ba75e3e0a85d073"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/eslint.config.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1685,
     "sha256": "07dc9d524e2a74da7f4d1c7ed1d77327a40b2499ea33d58e847792f620a138b7"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/index.html",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 6612,
     "sha256": "d910012b1dbb0080e7bc2caf7c13d82ff4fefa1033faba4efdb316ac4235d258"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/MODEL_CARD.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 182900,
     "sha256": "13565ba50bb5d2d9c10bb32dccf2313878db378ce764996e0e8c682ef637a57e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/package-lock.json",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 39200,
     "sha256": "6ec48079470b8b4313eebdfc06dbbbdfc9703c030c3b1d598ebd590afbf67857"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/package.json",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 515,
     "sha256": "2044583a0f1c592803f91b4a40bc01b99bf9f118d1ff5890fc6c8db1c11516c8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/README.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
-    "bytes": 48024,
-    "sha256": "a0fae800f830383af948401a3a5d500ebbf75ca563c178d80a8d1b630e978564"
+    "commit": "2658186",
+    "bytes": 48139,
+    "sha256": "0245faa3db6e290cc3f23e8fae946580638868b6eead62f8d1c9ac7b27169891"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/sources.html",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
-    "bytes": 1392,
-    "sha256": "2bbc26f4e1b5a36b472e12ee0e3861869beb91f752a65605b14c5b5237a01e3c"
+    "commit": "2658186",
+    "bytes": 1451,
+    "sha256": "4d5799499862974b43333a296577c6d342221fc4f471c7c76000aae37821c9f6"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/SOURCES.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 151270,
     "sha256": "47ae1e718ab5aeb509e2db960231f5933fb273a68079f3b920849228dfb11f2a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/SPEC.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 23130,
     "sha256": "bbe0377d08b69ea3fbc52e5b84d4a8dda96ea912ba8ddcba6d474dfd42f87167"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/additions-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 36710,
     "sha256": "c69865af10b945d8ef88447349a1cab4c92515006786e447470de99e22ca2e6a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/audit-05l.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 9174,
     "sha256": "da058fd94eab263321334e43f11c0b44a22b98bab6988337cc72b3f52bd0bfcc"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/audit-05t.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5496,
     "sha256": "6f1e2e2754ea03100b35410f3df8a69db881dd62f2c36c7bcd2a710c9df8b6d8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/audit-1126.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 11841,
     "sha256": "d351bbf62d52a6b50794fdd89590053d6bd88d11f0e58612bec99d2a5b699338"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/audit-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 23647,
     "sha256": "17199f530960b6c7bad9f5409dabe9b40a77797a7e60f38b8bddc30dcbb0fdc0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/autorun.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 21861,
     "sha256": "1e59d3017ca4421ac4d45dc48c44b4939cd064a835728ee008b25df6adfd0a66"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/case-files.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 10021,
     "sha256": "3c611e6d2ca8ff21836191be014831a1109b56288fc20ccf5b795cd24063e9f9"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/debrief-pdf.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 3400,
     "sha256": "956f14eb190e8092fdecc19b4de4489192612a07fc18207e80f4b028cb22ea37"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/depth-advisory-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 14272,
     "sha256": "80b5a86f8db7c5d6b66ad2d3e765f0e5c5e654cfc5f76e9f0621cf587fb951e2"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/depth-advisory-full-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4197,
     "sha256": "6635de129a134b30ce18441dddea4ba05d5b927debfb99da46a384103afd4df4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/depth-advisory-runs.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 7439,
     "sha256": "56468d7fba57d9ef94199f3faee0dc4c3847354558188274319d7a442ebf8ec9"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/dosing.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 9047,
     "sha256": "a457508d8db45982aad4a584883ec778972e9d09a8e0ca885fc0dbd70b1c7feb"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/drugs.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 14164,
     "sha256": "8f4b6b5ab564742187dc90697d195aaf47cd8e3c7f6aff3f02ffd13746818dc6"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/emergency-stress-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 22301,
     "sha256": "7bb0b65f8f28f2ebc6fe9a9ac0e68dede2f4e9e6cdbc231bb79e9d151a9f38c8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/emergency-stress.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 60094,
     "sha256": "efd5cdfef74b31ab0f80a334b8a8b523aca6837c215580420949adafb841e607"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/final-check-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 31685,
     "sha256": "375b96056054ef84f144318a97bd01e3f5b067382d12a33d3f91d5299030e1c4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/fixtures/drugs.fixture.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 11824,
     "sha256": "aa0397aa0745b0dc0c4520d3ab4770d1e2cb0d38fa05fdbbbed4552c0bd2586a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/helpers.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2555,
     "sha256": "a0ea20c11e1a3381af4cd71cb3437be8f1b72f59fe15548c3fdc1faed03fb2dd"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/index.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 670,
     "sha256": "1f0bcd597288541a7c903a3652eb068841a25a55026cbf3c1baca5b3cd779d4e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/interlock-hardening-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 17819,
     "sha256": "6f6b6a62c3528cebe79db3388603e1eaf72c414870592d9cf7174242ab909100"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/lidocaine-06c.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 10100,
     "sha256": "e17a8b60395c6c44f9ebb67a2464ec3e5c42a0da3e52ccc5395d160f5e87de36"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/models.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 17557,
     "sha256": "288c3f55edc75aade891189d95397d957f1d820ed4bf14fab8b91838c6afa6c8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/monitor-summary.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1000,
     "sha256": "dd7b9c1a7c584f9a379fa170ca5fe709d167c529ae56b7601759d9d5669943b2"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/no-regimen-05r.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4973,
     "sha256": "1788463165585d4bec3e000b6c6c48568b77eff530850d252586e14bf9b8de03"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/palliative.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 25499,
     "sha256": "c9340c2b9728679721d7589312dcdc522f623508cd0784b51e59fbc86bc68107"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/parity.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 19542,
     "sha256": "013ef09bd314a14b4f05e9ba667f70c07bf9d3f1b584e1e164ea46f6f41320f9"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/patient.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5122,
     "sha256": "974b2da3ee34c3d107fa2994a08dcbe53fd2997194617f4827cc7ffdf46682df"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/published-paths.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2205,
     "sha256": "7e7e5fbbc2372cdc26f1637b17cc0e68bc2b13c3414c8e13e80e9341e0950756"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/repeat-dose-guards-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 13032,
     "sha256": "203ee308ee9115ff614174a29fd93117f99577f5b2859f8da6a629fb8f133ebb"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/rescue-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 21171,
     "sha256": "0850bf9a9750e71835abf8dbd4a706afc3278813bde42b08e61310f637bbe55a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/review-1127.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 7102,
     "sha256": "e08f795fe7f21e527ef95736f83eb1364c68ed0bb94bedb1a80c466032291b79"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/safety-diagrams-05r.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5026,
     "sha256": "06221007ea089d2f7ab062d098076bf948e63b3a980df115f56d3537a11a5eaf"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/sim.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 34462,
     "sha256": "e16db75796615118b532889b0d35a54e6e3b54c112c49ad7cc2118566d3de62b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/syntax-check.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1131,
     "sha256": "36721488bbb6ed9816536d4eaab68b5d837d326ebbd4639e76acc384fdfe72ea"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/timing-2026-11.test.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 33979,
     "sha256": "f8f2f53fd1daf22e778f0f299f6cbf4c250d509fbb1347ab011996d1eaadc9f5"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/ui.smoke.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 94684,
     "sha256": "17fa961a2d2d959a47b827f8f6579e18a6863a86997e5a1abe3bb3a0989218f8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/TIMING_EVIDENCE.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 36120,
     "sha256": "ae26ec93d1fdd7e70e1cd6a834c1caab31fe412e1bc66b511e50295334844f82"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tools/emergency-stress-report.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 39621,
     "sha256": "9dcc8589230a3fff6308a5ef7fcd7d6e50206c9862c7bfaa71951fbb012461ac"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tools/model-card-tables.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 15859,
     "sha256": "d91b66bfa23c27af275f568863cfb8f1025a8143e5a746a42a7d1552f0869200"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tools/safety-diagrams.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 18769,
     "sha256": "667c5b4b610e968fad38ef04c16fd719610b592b488cc32c30867e07886a0760"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tools/verify-live.mjs",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2093,
     "sha256": "f6bf52d6226301d286ceb5202bb63cd2ee58a7dfb01cad7bd636548a16c1299b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/advisory.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 7126,
     "sha256": "6cc2e61f2ba00b89e07afcbf58a8921599195f2e8f86d482bb8cdf1c084b1f90"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/app.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 24148,
     "sha256": "9bc4206cff0d2e945d199e51cf9a16c61a9391d60d5def72bed17a3f8e14f84b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/assessment.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 6811,
     "sha256": "02f17d45617f5989cc94157e56840ac19a62e78fca98a261b88c58ca76a74fe5"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/case-files.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5998,
     "sha256": "0164b274e2e7c691f60b09bd3dad2f5ab90dcbf51b14523d31e012bc92a1f64c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/charts.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 3073,
     "sha256": "feaa781ba456ccf7e0dc6c86fc7a5c229d4f313800607f49acded7f856e49ab7"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/clinical-tables.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 6024,
     "sha256": "c583e8062d9a887879d40843cd673e1a7ca4ac3578924c8961a8a89ca773473d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/debrief-pdf.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 13502,
     "sha256": "8a29123748be13bda770acc7372e6d7400c1d225dce7338266d5f5b911b6242f"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/debrief.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 23420,
     "sha256": "90a4fbe3ab0176c2842389e79914f8db93408567f2c83810d2fd67a831b04ff0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/dom.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5733,
     "sha256": "1fdd0162da72d3d68a4012be1d2c0fb4d0355fd984ad41ef4a77c9384284779a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/labels.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4811,
     "sha256": "f494b20c73551119d6a259f230d26d73e8f312091604f394c0727d6a617ec023"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/model-card.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 10920,
     "sha256": "004aedf7a34a655434a8a07627ee11eaf05f8c33289963495213285f50ddaeb0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/monitor.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 93748,
     "sha256": "d57c1d4a22c53486a47f01ec8fcefe472480b68cab6c275604fe2c61807b8572"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/palliative.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 63445,
     "sha256": "cf1b80f0faf0849cee1eb2503c31ecab6ffdb84f68e91d3c3706a33683ebe8c4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/patient-form.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 14755,
     "sha256": "51d665153bdc5636297cd0a7a156d6f9d98ca98416ee330bd09e71a54486214b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/plan-editor.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 48341,
     "sha256": "ff5935fb8adc35bf5818c9ab584089e0fe0169b76de01ccde597925055b58597"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/plan-model.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 34141,
     "sha256": "96ff054401d9b36985f10ca446e589c6cb3a855b99d75ce6816313429cb3c395"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/sources-page.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 296,
     "sha256": "971d36fab84c3fa1a19281dc62f7332db1c7c83e5764cf94d7ea4485142f096b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/sources.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4705,
     "sha256": "ae2adc5a7e044fac3c76a81b566db2e6bf3752df25a4cd79a38dc8e7d01f5530"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/timing-view.js",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 2560,
     "sha256": "5473c9ea0b49b8b6fd9a9c12ae745787dbc4c2dd106ad4be60f929e3d291561c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "Smart_NOA__A_Deterministic_Closed_Loop_Safety_Controller.pdf",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 55025,
     "sha256": "17ef3c49b22c55490d8ad04cfdc983dec81425ec44d6a6cbcb9c13886ac4e94b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "smart_noa_controller.py",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 55601,
     "sha256": "f109385901ab9151a37e3f32e92b98e982d0e47ebf595ac754753f70a16cd6fb"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "smartnoa_architecture.jpg",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 78318,
     "sha256": "8e58d58fb51ec8b126dc5d9ba1750d60e47fb0a2d6a7e8325b0e04fe1ffa47a6"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "smartnoa_architecture.pdf",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 74562,
     "sha256": "c36888a320d34bcdaeb6e2aa589565dcff56b1b8b02fb60687bf80f2301851ac"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "START_HERE.md",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 1368,
     "sha256": "2e2e0a93ea551391704e64d391b72b2f210ec65aee8577deccc50daf93d4e771"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_audit_05t.py",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5207,
     "sha256": "f2b3c721c3ce587562ebfa262b783719f0418bad20841c9fcb3fb1623e1f36ab"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_interlock_hardening.py",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 14041,
     "sha256": "97a0d960042e170dd13185aacd1302ca09f47d5a3077b5699b8ef5990c05896b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_revision_regressions.py",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 5563,
     "sha256": "d5edfa0d9646a3069d9522622eee0edd643f43fb044af7cb28bba09acc0e4561"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_safety_hardening.py",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 7314,
     "sha256": "b26c26ed26b4713b58f8e129abceeec3f2a6a5ee89a3153a60664571bd3f7b05"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_scripted_demo.py",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 4432,
     "sha256": "ef81a71ca794025fdc8c8c82cf1489f7aa4f4e0dd770c49177ac1915a0b60830"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_smart_noa_controller.py",
-    "commit": "51ce719b19127ad69e7ad42d94029034796e3af7",
+    "commit": "2658186",
     "bytes": 12542,
     "sha256": "ed3706c1e69d299b5fdc7257a9af7c82ce5b886a642d49d37bc8fbb61fdd5bfd"
   },
