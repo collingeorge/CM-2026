@@ -16,6 +16,10 @@ Recorded 29 October 2026. This is a maintenance process, not a claim that future
 
 Recheck affected sources when a guideline is updated, a citation is corrected or retracted, a public link fails, software behavior changes, or a reviewer identifies an unsupported claim. Before reusing a case in a new context, reassess its population and assumptions. No automated clinical surveillance is represented here.
 
+## Deploying the website (added 29 November 2026)
+
+Deploy only a folder built from pinned, integrity-checked sources (the GitHub build artifact or an equivalent local build). Keep the deploy folder's name short: Windows cannot read paths over 260 characters, and a browser upload then sends those files empty. After every deployment, clear the cache and compare every published file with the deploy folder byte for byte; roll back if any file differs. Record the deployed version, what changed and the rollback version.
+
 ## Suggesting a correction
 
 Use the repository’s evidence-correction issue form with a file/section, the disputed statement, a public source and a concise explanation. Do not submit patient information, charts, confidential material or private institutional documents. Feedback is a request for review, not independent sign-off.

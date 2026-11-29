@@ -32,3 +32,29 @@ https://developers.cloudflare.com/workers/static-assets/headers/
 https://secure-headers-project.owasp.org/response-headers/
 https://github.com/mermaid-js/mermaid/security/advisories
 https://github.com/markedjs/marked/security/advisories
+
+## Re-check — 29 November 2026
+
+Scope: the live site at collinbgeorge.com across six Cloudflare deployments on 29 November 2026 (final version `b7f9c193`, built by GitHub Actions from `374bbda`), with a focus on the Smart NOA simulator's inputs. Like the October review, this is a scoped review, not an independent penetration test. The simulator's own record is [Smart NOA Simulator audit — 29 November 2026](https://github.com/collingeorge/Smart-NOA-Controller/blob/main/simulator/AUDIT-2026-11-29.md) (also published at /simulator/audit).
+
+### Checks
+
+| Check | Result |
+|---|---|
+| Response headers on the simulator | `Content-Security-Policy` (`default-src 'self'; script-src 'self'; frame-ancestors 'none'; object-src 'none'; form-action 'none'`), `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy`, `Cross-Origin-Opener-Policy: same-origin`, HSTS 1 year: all present |
+| CSP enforcement observed in a browser | Inline scripts are refused (including Cloudflare's injected bot-check script, which is harmless to the site); `blob:` fetches are refused by `connect-src 'self'` |
+| Test hooks | The simulator's `window.__smartNoa` test interface is absent in production (enabled only on localhost with `?test=1`) |
+| Hostile input (simulator case-file import) | 1,650 oversized-dose and unit-trick files, 200-repeat files for every drug, prototype-pollution keys, forged approvals, implausible patients, degenerate timing: all refused or blocked. One gap found and fixed: no limit on repeated full doses for 11 drugs |
+| Published-file integrity | Every published file compared byte for byte with its deploy folder after each deployment: 787 of 787 checkable files match on the final release; 9 are blocked by the site firewall by design |
+| Build pipeline | Pinned-source integrity re-generated for CM-2026 `2eaab5a` and Smart-NOA-Controller `51ce719`; the GitHub build verified every pinned file, checked links and ran the security validation before producing the deployed site |
+
+### Incidents
+
+- **Empty file after upload.** One deployment served a 57 KB PDF as 0 bytes. Cause: the file's full path in the deploy folder was 263 characters, over the Windows 260-character limit, and the browser upload sent it empty. Clearing the cache did not help because the stored asset itself was empty. Fixed by redeploying from a short folder name; the maintenance process now says to use one.
+- **Hand-made page outside the build.** The simulator's audit page had been added to deploy folders by hand and was not produced by the build. It now lives in the Smart-NOA-Controller repository, so every build includes it.
+
+### Residual limitations (in addition to those above)
+
+- Not an independent penetration test; no authenticated or infrastructure testing. A user can alter their own copy of any static page with browser developer tools.
+- Automated browser tests use Chromium only.
+- The 21 clinical-source pages behind publisher bot challenges could not be re-opened automatically.
