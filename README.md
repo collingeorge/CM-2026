@@ -30,7 +30,7 @@ Perioperative analgesia, pain mechanisms, longer-term recovery and persistent po
 
 [Publication review](PUBLICATION_REVIEW.md), [provenance](PROVENANCE.md), [authorship and AI assistance](AUTHORSHIP_AND_REVIEW.md), [revision record](LEARNING_AND_REVISION_LOG.md), and [maintenance](MAINTENANCE.md) describe the documented work and remaining limits. No independent clinical sign-off is recorded. The corrected source does not certify legal compliance or authorize patient care.
 
-Author-owned material is shared under the [license](LICENSE); third-party sources retain their own rights.
+Author-owned material is shared under the [license](LICENSE); third-party sources retain their own rights. Each project's licence, including the noncommercial licences for the Smart NOA simulator and the MCAT study app, is listed in [LICENSING](LICENSING.md). Use of the site and apps is covered by the [Terms of use](TERMS.md) and the [Privacy policy](PRIVACY.md).
 
 ## Retained exports
 
