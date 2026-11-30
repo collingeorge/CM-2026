@@ -64,3 +64,24 @@
 .project-groups .library-links{font-size:14px}
 @media(max-width:1000px){.intro-hero{grid-template-columns:minmax(0,1fr) 220px;gap:40px}.now-grid{gap:28px}}
 @media(max-width:760px){.intro-hero{grid-template-columns:1fr;gap:30px;padding-top:40px;padding-bottom:56px}.hero-portrait{order:-1}.portrait,.portrait-small{width:160px;height:160px}.intro-hero h1{font-size:clamp(30px,8vw,40px)}.lead{font-size:17px}.intro-hero .button,.work-link .button{font-size:15px}.home-section{padding-top:52px;padding-bottom:56px}.now-grid,.work-grid,.standards ul{grid-template-columns:1fr;gap:28px}.work-featured{padding:24px 20px}.work-featured h3{font-size:27px}.standards{padding:52px 0 56px}.about-top{flex-direction:column;align-items:flex-start;gap:20px;padding-top:36px}.footer-row{gap:18px}}
+/* Featured simulator section (home page) */
+.sim-kicker{font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+.sim-feature>h2{margin-bottom:18px}
+.sim-lead{font-size:19px;line-height:1.7;max-width:860px;margin:0 0 34px}
+.sim-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 36px}
+.sim-grid article{border-top:2px solid var(--gold-light);padding-top:20px}
+.sim-grid h3{font:23px/1.25 var(--serif);font-weight:400;color:var(--navy);margin:0 0 12px}
+.sim-grid ul{margin:0;padding-left:20px}
+.sim-grid li{font-size:16px;line-height:1.65;margin-bottom:8px}
+.sim-grid strong{color:var(--navy)}
+.sim-cta{margin-top:40px;background:var(--navy);color:#fff;padding:30px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap}
+.sim-cta-copy{max-width:640px}
+.sim-cta p{color:#fff;margin:0;font-size:16px;line-height:1.65}
+.sim-cta .sim-cta-title{font:26px/1.25 var(--serif);margin-bottom:8px}
+.sim-cta .actions{margin-top:0;align-items:center}
+.sim-cta-button{background:#fff;color:var(--navy);border-color:#fff;font-size:13px}
+.sim-cta-button:hover,.sim-cta-button:focus-visible{background:var(--gold-light);border-color:var(--gold-light);color:var(--navy-deep)}
+.sim-cta-link{color:#fff;font-size:14px}
+.sim-cta-link:hover,.sim-cta-link:focus-visible{color:var(--gold-light)}
+@media(max-width:1000px){.sim-grid{grid-template-columns:1fr 1fr}.sim-grid article:last-child{grid-column:1/-1}}
+@media(max-width:760px){.sim-grid{grid-template-columns:1fr}.sim-lead{font-size:17px}.sim-cta{padding:24px 22px}.sim-cta .actions{width:100%}.sim-cta-button{width:100%}}
