@@ -48,7 +48,7 @@
 .footer-row{display:flex;align-items:center;gap:22px 28px;flex-wrap:wrap;font-size:16px}
 .footer-row .social-links a{background:transparent;border-color:#466071;color:#e5edf1}
 .footer-row .social-links a:hover{border-color:#d3b77d;color:#d3b77d}
-.footer-row nav{display:flex;gap:24px}
+.footer-row nav{display:flex;flex-wrap:wrap;gap:10px 24px}
 .footer-row nav a{text-decoration:none}
 .footer-row nav a:hover{color:#e6d5af;text-decoration:underline}
 .site-footer .footer-simple .footer-note{font-size:16px;color:#b8c8d1;margin:0;border-top:1px solid #385264;padding-top:18px}
