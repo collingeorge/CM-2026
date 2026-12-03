@@ -137,6 +137,14 @@ def served_headers(path:str)->dict[str,str]:
   if pattern.match(path):
    for name,value in values:merged.setdefault(name,[]).append(value)
  return {name:', '.join(values) for name,values in merged.items()}
+SITE_CSP="default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; frame-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; worker-src 'self'; form-action 'none'; upgrade-insecure-requests"
+# Every served path carries the site CSP, including an unknown URL answered with the 404 page; raw downloads add the sandbox policy.
+for path in ['/','/index.html','/library','/about','/404.html','/no-such-page','/a/b/c','/projects/smart-noa/','/simulator/','/pages/README','/search-index.json']:
+ if served_headers(path).get('content-security-policy')!=SITE_CSP:errors.append('Content-Security-Policy for '+path+' is '+repr(served_headers(path).get('content-security-policy')))
+ checks+=1
+dl=served_headers('/downloads/Smart-NOA-Controller/simulator/index.html').get('content-security-policy','')
+if SITE_CSP not in dl or 'sandbox' not in dl:errors.append('downloads CSP must include the site policy and the sandbox policy: '+repr(dl))
+checks+=1
 IMMUTABLE='public, max-age=31536000, immutable'
 REVALIDATE='public, max-age=0, must-revalidate'
 hashed=['/assets/portfolio.css','/assets/portfolio.js','/assets/reading.css','/assets/reading.js','/assets/vendor/mermaid.min.js']
