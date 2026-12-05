@@ -821,1148 +821,1176 @@
   {
     "repo": "Smart-NOA-Controller",
     "path": ".github/workflows/simulator-tests.yml",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 3356,
     "sha256": "1f37942b817e0986f1fcc8d95d9b9012a3fcb43baab4f503d4ed5ae3b535f357"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": ".gitignore",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 551,
     "sha256": "7414eeeb12f5c9bd68bb42b01a10be90fad2ba0ed038825dcdc9239e13c15b51"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "ANESTHESIA_OPTIONS_AND_CASES.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 25257,
     "sha256": "232c8885a6cd560fb9b5c71a59438dbe2642d0b242ab728cad1259976c822418"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "ANESTHESIA_SOURCE_AUDIT.json",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4088,
     "sha256": "7e6b4417f53571ef052e3fbe5b993fcab3af84a04d544b91b30191f743ee28d4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "AUTHORSHIP_AND_REVIEW.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2907,
     "sha256": "26ff1233dbca631e8d625814dac50e44edb9112e948ca3a7e3a1c240e284b2e6"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "CASE_EXAMPLE_STANDARD.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2710,
     "sha256": "48557d603c85bffca81f8abab2a365b92328f79676ebab16bbb1b1a7840c4226"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "CITATION.cff",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 512,
     "sha256": "698b0771e8241d93699980d7853cd77c871f4cbf0503da31edcb1b4d83cf1656"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "CLINICAL_EXAMPLE_INDEX.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4687,
     "sha256": "4726579f741281ef2e3d3b57636757d3e003937b06ff2ca78347a888eacb511f"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "DEVELOPMENT.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1844,
     "sha256": "cc27c40f1252e62a6bc6d8de2ece9d02fc2d1449d0788063fc5c91b67876787d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "DISCLAIMER.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 3283,
     "sha256": "098ab4cc53ab8e2cc6d588d23d67586c564d5a01a37855f1fc01c6a15716988f"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "DOCUMENT_BUILD.json",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1101,
     "sha256": "751352ad5679baf8d45c72b5962a762a57f8bdc75874f536b786b88b57de1e32"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "EXAMPLES_MANIFEST.json",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1296,
     "sha256": "52485fd8438b683e073e2e3188ef0526e869206ff3240c1ed440556d9cdf1a9b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "EXAMPLE_RESULTS.json",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 34055,
     "sha256": "b1cc19fd8e9d59072af185b31b268d1e9c13a4fb1ccebdaae49b3eae26d54928"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "GUIDELINE_INFORMED_EXAMPLES.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 17088,
     "sha256": "4dbec8e5c8415f073c490d244b9305da1a242ba64085f445bd0e8bc0e5e1bfd4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "HISTORICAL_VERSION_NOTICE.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 658,
     "sha256": "b04e71ae469d376c29544d27a155846db71d54f91fab12c9f95209d477ce489c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "LICENSE",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4981,
     "sha256": "e0a8cc1c294545a065eac75a75e679ea722f58b103ab4b09c412e9037422d14b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "MANUSCRIPT.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4806,
     "sha256": "5e953e8d91e33d915cff5e0cfd458f4a66d2b5767bb70a497e25497700482b94"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "NOTICE.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 3177,
     "sha256": "637482576e4fe11003e235f326e416c752dc810eb6859b7de29ac861bdf34ff5"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "PROVENANCE.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1599,
     "sha256": "847e8aa6077dda933bb3085417f863f675808b9ccf72592f6d912d14770e3f5e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "PUBLICATION_REVIEW.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2760,
     "sha256": "3f11528255e218994421cd3611ed897f5d34c34f76381b33e4d6f7c049223c08"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "README.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10051,
     "sha256": "6a84db4d461f8555c9fede8ddac8d6473f79ce638e8da4471622d20cc6e6fd6c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "RELEASE_MANIFEST.json",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 5848,
     "sha256": "6c8ef2a3f478666b56e9ad2d359acad0808e348ae807fbe4fff451a220b98178"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "RELEASE_NOTES.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6888,
     "sha256": "8ed01b98898ef1503729044d1f636af5d4e6a3ab0b305e1d00741f5b7e310026"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "SAFETY_DESIGN.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 37350,
     "sha256": "b220376d9d6e3b55ecf3c6b9ab1819b0eb735b5b3815e7043cd02ad9d0e87fcc"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "START_HERE.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1368,
     "sha256": "2e2e0a93ea551391704e64d391b72b2f210ec65aee8577deccc50daf93d4e771"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "Smart_NOA__A_Deterministic_Closed_Loop_Safety_Controller.pdf",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 55025,
     "sha256": "17ef3c49b22c55490d8ad04cfdc983dec81425ec44d6a6cbcb9c13886ac4e94b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "config.yaml",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2766,
     "sha256": "0c8a3940eb32034085f170db6a3026c3bb7ff8caaeb9b7305f0b83e8a0beddc7"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "docs/AIRWAY_MODULE_DESIGN.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 17689,
     "sha256": "123d80e9354ea566593c59d12ad51ac8db894988e61d1e2c0954ca11ffd166ce"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "example_walkthrough.py",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 9501,
     "sha256": "a4dad31d786943dd7e6215698a8db2261aa51f251fbedf5c12e377efd5f570a3"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "main.tex",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4878,
     "sha256": "df163bbe7ad0dd0ca8122005e922329c42760fc69c6a07a644774bf80364eb97"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "pyproject.toml",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1294,
     "sha256": "834aaf3fa26677225de89e6db95818b36b24cb5587096e26851ed4e75cf2ef5e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "requirements.txt",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 78,
     "sha256": "0d1fe1a88f28ae50c1b6ced1abde0967a46f00022a4358556ebcf10c64ea30ed"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/.gitignore",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 14,
     "sha256": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/AUDIT-07E.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2261,
     "sha256": "b41abcf1e45ef280aff559fe7d13b51a389e358d829b2b2561bad94f54c04a69"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/AUDIT-2026-11-29.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10116,
     "sha256": "2a7d347a236dfde6fc840c6c7cc9da7e4a1b40940f48085ea8f77be00be26a84"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/AUDIT-2026-12-03.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 27636,
     "sha256": "d56a1461a7d08a01a69ae3d811ad59a7a6dc98257ce9d1254779b28d1ae1f260"
   },
   {
     "repo": "Smart-NOA-Controller",
+    "path": "simulator/AUDIT-2026-12-05.md",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 19665,
+    "sha256": "9b888dc0b04886562069e2f81c3f2a9f274564058f2c59206c63fbd045ded2d0"
+  },
+  {
+    "repo": "Smart-NOA-Controller",
     "path": "simulator/AUDIT_2026-11.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 89617,
     "sha256": "7799000f791451ffb48172530a4ac799f8c81dec529f46a90e98de65712d17d3"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/EMERGENCY_STRESS.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 34380,
     "sha256": "2eabf69910e49d516381c98460a8294bd7189015aceff3c969bba06ac3238314"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/MODEL_CARD.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 182900,
-    "sha256": "13565ba50bb5d2d9c10bb32dccf2313878db378ce764996e0e8c682ef637a57e"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 186783,
+    "sha256": "13d194c6e1e81fd9b01077eda6ff17f2cd0ceea6c07710956eef1ab0dd23711d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/README.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 49978,
     "sha256": "a820ca60d2f1aadd9fa12398635c2294fd274bb39e2545e8060fec24caaaf54c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/SOURCES.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 151270,
     "sha256": "47ae1e718ab5aeb509e2db960231f5933fb273a68079f3b920849228dfb11f2a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/SPEC.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 23130,
     "sha256": "bbe0377d08b69ea3fbc52e5b84d4a8dda96ea912ba8ddcba6d474dfd42f87167"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/TESTING.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 15483,
-    "sha256": "f6d61203712603c1f5e1192bd44e5615be4fed2189062de68011ba31e4a27296"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 17402,
+    "sha256": "2c1a06888f6aa80b8a84ec7c822f321944ced084a58187c76581f2d7461b6bb4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/TIMING_EVIDENCE.md",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 36120,
     "sha256": "ae26ec93d1fdd7e70e1cd6a834c1caab31fe412e1bc66b511e50295334844f82"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/audit.html",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 35233,
-    "sha256": "4be8102ff5cbc5cd10e5333f0a661fc077d5ad8edebf8edc58ffa0f09d5847a3"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 43627,
+    "sha256": "842a498fcb161db426c41ef8898f6c818b01f460f3c9d43fb22727ed7b25e47d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/build-sheet.html",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 5181,
     "sha256": "8392e228aff0a34ca2b336a3fd8b95383ca4807931532f031c660a67acbdd323"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/clinical-tables.html",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1681,
     "sha256": "7f1032f04b47088e82931c82fd521b33b3cdce9a69c61ca53951353737548031"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/css/simulator.css",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 35321,
-    "sha256": "6675fcba6af4f613767ef4bb58194933db102114b344608a39fe6c6431c4ca15"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 36457,
+    "sha256": "66862fa9b6a58b2e598a223861c390b96b2d394f131cfe5a325bd0f316f2d406"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/airway.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 18607,
     "sha256": "d70bfa21f0d872f93923b7e159f695e10dc7a375ca362f30d8c3febb09ab113e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/drugs.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 151892,
     "sha256": "33155fd238afbf2f1324cdae1ff125e3a08becb340064be06cee050b21e6f83d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/palliative.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 49616,
     "sha256": "a69239def0dbe5d634b92a166e77484ef25633c6ef71d821cf0e9013346c1ad9"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/scenarios.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 23156,
-    "sha256": "4a2c1075483ce832f229d5717d14121f64fc10bd0d5674ce4a368dd5832472ef"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 24768,
+    "sha256": "175b589357941e06b635fce1b7f365f2bf3f64d83c505757fb72e4768ed7e7ce"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/data/templates.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 15483,
     "sha256": "e87356083d9d6e10167dc22d1144a457f49e39fa5b2d5118fa8f86965baa3504"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/airway-session.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6755,
     "sha256": "39c7a933ca5c6604c203a35e4aa56e976429fc74f8c230ee7adae7ee7c61c43e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/airway.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 13907,
     "sha256": "c1c3226b6eda8333321e6c1545b9904553b4a0b897c9946e5945a25c8a8b8648"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/alarms.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2767,
     "sha256": "091140e80cf99f93a37284245b33793611f673a40cb15a0c6fff1bdd2665f885"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/autorun-config.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 11711,
-    "sha256": "7eb0db7aca0fb390ff82b2e138e36ba6be2a06257d74015b3f3f08dc7ac1a121"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 13488,
+    "sha256": "fa2bec146deb8fcff1e5db2ed0cbb0031dc8acfe0d1305dbb2ca7230f95e08fd"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/autorun.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 42239,
-    "sha256": "74a20dda7e03b8404a51f5506d4f789ef4c6b71fd46a0ef90d81911101470bb0"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 46195,
+    "sha256": "bff2c12e9e1edd25fff6451171e8c93a9a0a30fc2039f93e7bdc2f67cf87242f"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/case-actions.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4922,
     "sha256": "13fb2239afa617d79242c58bfe39cbd8574ff89aa1b22c6cfadc152c9f7a89b8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/depth-advisory.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10057,
     "sha256": "708736a531908e27c4ad087f278cece501f4f451a382f3f14703b595134d85b4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/dosing.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 21972,
     "sha256": "a5116780f0d147699e293d2557c77c3d8ce9519ce0ded50b8ca946f4bfb518e0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/interlocks.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 27247,
     "sha256": "4788520983a2c30a6e8fc93b790cf838cb7e4c9563cb29a796d1fd163c584bc3"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/inventory.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 23169,
     "sha256": "67b669e4bf1164c75900a11c303fa68c263f31db9d2b129928744973457b86f0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/library.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2616,
     "sha256": "efd2a0527405940b53a3edee75256ad64b36f3ffcd3e0c55d59c24750c71c9ff"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/monitor-summary.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1251,
     "sha256": "da30b28ccc6b68fff24e51a3deccaad41de80e16054d607ad2aa340aece2c8ad"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/palliative.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 55088,
     "sha256": "9ce2f29d2cd2937aea8b44c7a961933867816a65b4ddc38cfdcebae06f3a3c9a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/patient.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 8958,
     "sha256": "dba06cb38c8e82fbb2f836341b26627c1163bf426e9cf4cd38c954f969158960"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/pd.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10084,
     "sha256": "caa4a541166a47eb3e6dff5e4d745e71887d3160ce80254b981cec636482bcd5"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/physiology.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10138,
     "sha256": "9abef2a9d12f56df63bbaf3dac2502eb5109a487fc0491fa59e3cfafb56ac001"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/pk.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 27053,
     "sha256": "d6319482fe130f7b76daa516eb8801ca44072039e5f08dced6b62ba046d052c2"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/plan-safety.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6245,
     "sha256": "04ba16c52db1dcb54794690be56bd452c37c9a0e86f537b62a1dd6f7042e67b4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/prophylaxis.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6484,
     "sha256": "b8b7a7d8c8f24c44dc4c46bf12b3bcc7f1c38bfb40ddfd0bf7f449539d6d41f4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/rescue-config.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 8898,
     "sha256": "56710e9e1c553e76b24c7e5d71836fbefb7bcfcb0f441333508fb32a4f50d99e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/rescue.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 16909,
     "sha256": "e6fb2ac98faca3b903635c79f14b4779986bba29b0e051e95999d3ab59d61015"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/rng.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 905,
     "sha256": "eb169234351da66503a66e16819f64f0f2ec5458763341624ce297eeb97830be"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/sim.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 132208,
     "sha256": "e45c2aae22eff65103973f1e9f472177e149e86dfda4fc170924e4d9fc4cec77"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/teaching-ceilings.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 8985,
     "sha256": "815593f9e2b5612362f169cf34e1aacd2df76b0cc2e3d18d658ce6ca217b3bcf"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/templates.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6687,
     "sha256": "93b630341da40b1878be5d41a208b1a328bcafbc58eca267e9d18431f3c9d859"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/timing.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 45535,
     "sha256": "735507535fe28f80dd5e8f6e0215ed994757e13e7073d0b860c55a4f1da01c22"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/units.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 3982,
     "sha256": "70e684703c2b8f5e50fa7a2488a6ca8ada429ef88a2dba620ba75e3e0a85d073"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/vent-modes.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 12054,
     "sha256": "2b9006eaebb15c3e62a3219734c3e7df2b34ca8ca41d5d95017a2a16524a1882"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/ventilator.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10861,
     "sha256": "0f1ee2b3db4b694d2ae1949558b6c8fa57d1861973c0d4e30acc40f8564944fd"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/engine/waveforms.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2767,
     "sha256": "540e4f17471207c6c771352183e45b33ace05584618e6d4e9ad37e00d0362512"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/eslint.config.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1685,
     "sha256": "07dc9d524e2a74da7f4d1c7ed1d77327a40b2499ea33d58e847792f620a138b7"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/index.html",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 7513,
     "sha256": "52af0a3ad34afa021839dff3964b3111f7abe4d068810188b27dd31738a76d08"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/package-lock.json",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 39249,
     "sha256": "b72ca90456d62c4faf68a7bc69cc4281fa117da8e58a44662eb8c7acf4136eb9"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/package.json",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 592,
     "sha256": "8e1ba9599c2dc2aab0bbaeca0380f13255f36e7c73f48ac71f52f769fb3df9bd"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/sources.html",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2024,
     "sha256": "19e17f4a2c7b72b31b05a330c14ceeffb0000ced9d5fc69ee9d01b222cca24c6"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/additions-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 36690,
     "sha256": "6df1dbbe490d4f812cab435c53542a2e290ed1be604efb40c1a0ed77932c8ccb"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/airway-engine.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 13557,
     "sha256": "b9f93d6ba12778f31064b9487d39fb65ae8675b241f37297a2c4bdea093b3d0b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/airway-periop.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4149,
     "sha256": "b0e9d63fa697209482e1ebc7950552b3564f5c7b11c27cc0a841fcbc1002c8e3"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/airway-safety.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10119,
     "sha256": "3ec032837ad952d39f2849a008238abd648a3331bc9da9e95be5d7997d7d2f1a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/audit-05l.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 9174,
     "sha256": "da058fd94eab263321334e43f11c0b44a22b98bab6988337cc72b3f52bd0bfcc"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/audit-05t.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 5496,
     "sha256": "6f1e2e2754ea03100b35410f3df8a69db881dd62f2c36c7bcd2a710c9df8b6d8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/audit-1126.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 11841,
     "sha256": "d351bbf62d52a6b50794fdd89590053d6bd88d11f0e58612bec99d2a5b699338"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/audit-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 23647,
     "sha256": "17199f530960b6c7bad9f5409dabe9b40a77797a7e60f38b8bddc30dcbb0fdc0"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/autorun.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 21861,
     "sha256": "1e59d3017ca4421ac4d45dc48c44b4939cd064a835728ee008b25df6adfd0a66"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/case-files.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10031,
     "sha256": "56858dabf735c5b2bf35b14417e95fc33f535f871b0c611b72a17db868900508"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/debrief-pdf.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 3400,
     "sha256": "956f14eb190e8092fdecc19b4de4489192612a07fc18207e80f4b028cb22ea37"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/depth-advisory-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 14272,
     "sha256": "80b5a86f8db7c5d6b66ad2d3e765f0e5c5e654cfc5f76e9f0621cf587fb951e2"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/depth-advisory-full-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 4197,
-    "sha256": "6635de129a134b30ce18441dddea4ba05d5b927debfb99da46a384103afd4df4"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 4466,
+    "sha256": "88cdae6d3220026aa4484f936b28ebc57889b9e7f0c464478b15b3a16327f929"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/depth-advisory-runs.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 7439,
     "sha256": "56468d7fba57d9ef94199f3faee0dc4c3847354558188274319d7a442ebf8ec9"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/dosing.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 9047,
     "sha256": "a457508d8db45982aad4a584883ec778972e9d09a8e0ca885fc0dbd70b1c7feb"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/drugs.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 14164,
     "sha256": "8f4b6b5ab564742187dc90697d195aaf47cd8e3c7f6aff3f02ffd13746818dc6"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/emergency-stress-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 22301,
     "sha256": "7bb0b65f8f28f2ebc6fe9a9ac0e68dede2f4e9e6cdbc231bb79e9d151a9f38c8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/emergency-stress.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 60094,
     "sha256": "efd5cdfef74b31ab0f80a334b8a8b523aca6837c215580420949adafb841e607"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/final-check-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 31685,
     "sha256": "375b96056054ef84f144318a97bd01e3f5b067382d12a33d3f91d5299030e1c4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/fixtures/drugs.fixture.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 11824,
     "sha256": "aa0397aa0745b0dc0c4520d3ab4770d1e2cb0d38fa05fdbbbed4552c0bd2586a"
   },
   {
     "repo": "Smart-NOA-Controller",
+    "path": "simulator/tests/gate-timeout-pause-2026-12.test.mjs",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 5736,
+    "sha256": "983e7d879720562f94f819ff93308c12d89a38d9c6690cc6a27b7148dc8c655b"
+  },
+  {
+    "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/helpers.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2555,
     "sha256": "a0ea20c11e1a3381af4cd71cb3437be8f1b72f59fe15548c3fdc1faed03fb2dd"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/index.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 670,
     "sha256": "1f0bcd597288541a7c903a3652eb068841a25a55026cbf3c1baca5b3cd779d4e"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/interlock-hardening-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 17819,
     "sha256": "6f6b6a62c3528cebe79db3388603e1eaf72c414870592d9cf7174242ab909100"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/lidocaine-06c.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10100,
     "sha256": "e17a8b60395c6c44f9ebb67a2464ec3e5c42a0da3e52ccc5395d160f5e87de36"
   },
   {
     "repo": "Smart-NOA-Controller",
+    "path": "simulator/tests/maintenance-prompt-2026-12.test.mjs",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 9588,
+    "sha256": "ead674784920355c428be01fa522864f97e398d6208e4edf44f8334f154233f5"
+  },
+  {
+    "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/models.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 17557,
     "sha256": "288c3f55edc75aade891189d95397d957f1d820ed4bf14fab8b91838c6afa6c8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/monitor-summary.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1000,
     "sha256": "dd7b9c1a7c584f9a379fa170ca5fe709d167c529ae56b7601759d9d5669943b2"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/no-regimen-05r.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4973,
     "sha256": "1788463165585d4bec3e000b6c6c48568b77eff530850d252586e14bf9b8de03"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/palliative.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 25499,
     "sha256": "c9340c2b9728679721d7589312dcdc522f623508cd0784b51e59fbc86bc68107"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/parity.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 19542,
     "sha256": "013ef09bd314a14b4f05e9ba667f70c07bf9d3f1b584e1e164ea46f6f41320f9"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/patient.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 5122,
     "sha256": "974b2da3ee34c3d107fa2994a08dcbe53fd2997194617f4827cc7ffdf46682df"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/published-paths.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2205,
     "sha256": "7e7e5fbbc2372cdc26f1637b17cc0e68bc2b13c3414c8e13e80e9341e0950756"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/repeat-dose-guards-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 13032,
     "sha256": "203ee308ee9115ff614174a29fd93117f99577f5b2859f8da6a629fb8f133ebb"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/rescue-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 21171,
     "sha256": "0850bf9a9750e71835abf8dbd4a706afc3278813bde42b08e61310f637bbe55a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/review-1127.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 7102,
     "sha256": "e08f795fe7f21e527ef95736f83eb1364c68ed0bb94bedb1a80c466032291b79"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/safety-diagrams-05r.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 5026,
     "sha256": "06221007ea089d2f7ab062d098076bf948e63b3a980df115f56d3537a11a5eaf"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/safety-fuzz-2026-12.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 11014,
     "sha256": "536c8ce7a09a9ad1be1d40ed64e5809d5ddfdca7b0efcf178f5bfaadaecf4b74"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/sim.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 34458,
     "sha256": "9854da096c5541414fce8cba3f0d9e63963833321c40a8697204ded9a7d76dbd"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/syntax-check.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1131,
     "sha256": "36721488bbb6ed9816536d4eaab68b5d837d326ebbd4639e76acc384fdfe72ea"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/timing-2026-11.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 33979,
     "sha256": "f8f2f53fd1daf22e778f0f299f6cbf4c250d509fbb1347ab011996d1eaadc9f5"
   },
   {
     "repo": "Smart-NOA-Controller",
+    "path": "simulator/tests/tiva-realism-2026-12.test.mjs",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 4626,
+    "sha256": "cb4a773a1d8932060a591ef7573d0e034813dc509db03bd0fd0ab6f22fd8abd7"
+  },
+  {
+    "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/ui.smoke.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 106173,
-    "sha256": "f731aa94ce31ca2dadc1e702dd7c72fcf4f3d239e3210c53814947c3b8de02f3"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 111707,
+    "sha256": "625d79690ad37d8d2667da2a5c95cadb9b1b57d5b12090bd0bdc1ae3a155c562"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tests/vent-modes.test.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 7827,
     "sha256": "4b616a865c1c54e67c5e1fc05c3aba8b81d61306621bfe208dc7cafb17a0a09d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tools/emergency-stress-report.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 39621,
     "sha256": "9dcc8589230a3fff6308a5ef7fcd7d6e50206c9862c7bfaa71951fbb012461ac"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tools/model-card-tables.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 15859,
     "sha256": "d91b66bfa23c27af275f568863cfb8f1025a8143e5a746a42a7d1552f0869200"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tools/safety-diagrams.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 18769,
     "sha256": "667c5b4b610e968fad38ef04c16fd719610b592b488cc32c30867e07886a0760"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/tools/verify-live.mjs",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2093,
     "sha256": "f6bf52d6226301d286ceb5202bb63cd2ee58a7dfb01cad7bd636548a16c1299b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/advisory.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 7126,
     "sha256": "6cc2e61f2ba00b89e07afcbf58a8921599195f2e8f86d482bb8cdf1c084b1f90"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/airway-view.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 12044,
-    "sha256": "b7424327ada011442cd5e72ac52e7cc1ff31731ff2d9f840f60beee61f8e2065"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 12081,
+    "sha256": "911f5a68276f7176db7ef811f4c76ae0445d8d125f7a2f1bd531e0bb9ea9cde8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/airway.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 22501,
     "sha256": "bc174b74a1e0b68bf53ed4402e975cabef0e01d374f769df08b385eb27c2ac9b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/app.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 25077,
-    "sha256": "e87d015420a94bce1be591456c75673fac4564918f15d14a341235e01af22dc3"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 25078,
+    "sha256": "d57b5eebc64586fb32136dd1b0877dc99949784ad1a2a40ac349e2f4a2b08a3c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/assessment.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6811,
     "sha256": "02f17d45617f5989cc94157e56840ac19a62e78fca98a261b88c58ca76a74fe5"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/case-files.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6028,
     "sha256": "2f5504e0ab4fb8fa77438b94d9dfa5f00334c9b64ca5937b0481c4db3c4a1aae"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/charts.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 3073,
     "sha256": "feaa781ba456ccf7e0dc6c86fc7a5c229d4f313800607f49acded7f856e49ab7"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/clinical-tables.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6024,
     "sha256": "c583e8062d9a887879d40843cd673e1a7ca4ac3578924c8961a8a89ca773473d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/debrief-pdf.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 13502,
     "sha256": "8a29123748be13bda770acc7372e6d7400c1d225dce7338266d5f5b911b6242f"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/debrief.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 23952,
     "sha256": "176f7bc5985e2675e600fe92c818f5ac86c09153d416664400f99c10c3454707"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/dom.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 5733,
     "sha256": "1fdd0162da72d3d68a4012be1d2c0fb4d0355fd984ad41ef4a77c9384284779a"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/labels.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4811,
     "sha256": "f494b20c73551119d6a259f230d26d73e8f312091604f394c0727d6a617ec023"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/model-card.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 10896,
     "sha256": "40d549bcaf36bf63f8a1a0a8e9d7f33e6804e72dd1827e7b010ecc7fcf7b4d39"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/monitor.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
-    "bytes": 95260,
-    "sha256": "b33a6508cd51f6e1ac740819825e9c8dadf144d19cda7f30c2c66391a7f89a6d"
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
+    "bytes": 97880,
+    "sha256": "af1a8464fac2b55ee33a6742b90719e11ddfbcde70850e3131fef90c62235715"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/palliative.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 63445,
     "sha256": "cf1b80f0faf0849cee1eb2503c31ecab6ffdb84f68e91d3c3706a33683ebe8c4"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/patient-form.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 14755,
     "sha256": "51d665153bdc5636297cd0a7a156d6f9d98ca98416ee330bd09e71a54486214b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/plan-editor.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 48341,
     "sha256": "ff5935fb8adc35bf5818c9ab584089e0fe0169b76de01ccde597925055b58597"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/plan-model.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 34129,
     "sha256": "db6775e84941127eb79322923a05c82a6f9a949a6a6593537c8e0ac5ca8ad3cd"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/sources-page.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 1889,
     "sha256": "976f03f6ca5643e6d39496efaf89396005b6f495143dc591b34950c16ffa4ab8"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/sources.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4705,
     "sha256": "ae2adc5a7e044fac3c76a81b566db2e6bf3752df25a4cd79a38dc8e7d01f5530"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/timing-view.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 2560,
     "sha256": "5473c9ea0b49b8b6fd9a9c12ae745787dbc4c2dd106ad4be60f929e3d291561c"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "simulator/ui/vent-mode-panel.js",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 6826,
     "sha256": "3b0e11cbf407493660609550f6ad26a146b1fb5b7193ccae53b86d861557613d"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "smart_noa_controller.py",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 55601,
     "sha256": "f109385901ab9151a37e3f32e92b98e982d0e47ebf595ac754753f70a16cd6fb"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "smartnoa_architecture.jpg",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 78318,
     "sha256": "8e58d58fb51ec8b126dc5d9ba1750d60e47fb0a2d6a7e8325b0e04fe1ffa47a6"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "smartnoa_architecture.pdf",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 74562,
     "sha256": "c36888a320d34bcdaeb6e2aa589565dcff56b1b8b02fb60687bf80f2301851ac"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_audit_05t.py",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 5207,
     "sha256": "f2b3c721c3ce587562ebfa262b783719f0418bad20841c9fcb3fb1623e1f36ab"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_interlock_hardening.py",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 14041,
     "sha256": "97a0d960042e170dd13185aacd1302ca09f47d5a3077b5699b8ef5990c05896b"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_revision_regressions.py",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 5563,
     "sha256": "d5edfa0d9646a3069d9522622eee0edd643f43fb044af7cb28bba09acc0e4561"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_safety_hardening.py",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 7314,
     "sha256": "b26c26ed26b4713b58f8e129abceeec3f2a6a5ee89a3153a60664571bd3f7b05"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_scripted_demo.py",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 4432,
     "sha256": "ef81a71ca794025fdc8c8c82cf1489f7aa4f4e0dd770c49177ac1915a0b60830"
   },
   {
     "repo": "Smart-NOA-Controller",
     "path": "test_smart_noa_controller.py",
-    "commit": "9d0e77a4a567c039b729a2ca5c66912e3ac2ab9f",
+    "commit": "6fecbdcff89e2b863d54da1b3e776fea033ed78c",
     "bytes": 12542,
     "sha256": "ed3706c1e69d299b5fdc7257a9af7c82ce5b886a642d49d37bc8fbb61fdd5bfd"
   },
