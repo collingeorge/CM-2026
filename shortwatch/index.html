@@ -1,0 +1,2566 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShortWatch — US drug shortage supply exposure</title>
+<style>
+:root{--bg:#fbfbfa;--fg:#1a1a18;--dim:#6b6b66;--line:#e2e2dd;--card:#fff;
+--red:#9f1239;--amber:#92400e;--ochre:#854d0e;--gray:#44403c;--slate:#57534e}
+@media(prefers-color-scheme:dark){:root{--bg:#141413;--fg:#f0efea;--dim:#a1a19a;
+--line:#2c2c29;--card:#1c1c1a;--red:#fb7185;--amber:#fbbf24;--ochre:#d6b35c;--gray:#d6d3d1;--slate:#a8a29e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:40px 24px 80px}
+h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}
+h2{font-size:19px;margin:44px 0 12px;letter-spacing:-.01em}
+.lede{color:var(--dim);margin:0 0 4px;font-size:16px}
+.meta{color:var(--dim);font-size:13px;margin:14px 0 0;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px;margin:26px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:14px 16px}
+.kpi .v{font-size:25px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.kpi .l{color:var(--dim);font-size:12px;margin-top:3px;line-height:1.35}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);
+border:1px solid var(--line);border-radius:9px;overflow:hidden}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.055em;
+color:var(--dim);background:var(--bg);position:sticky;top:0}
+tr:last-child td{border-bottom:none}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dim{color:var(--dim)}
+.mol{font-weight:500;max-width:300px}
+.sub{color:var(--dim);font-size:11.5px;font-weight:400;margin-top:2px}
+.parents{color:var(--dim);font-size:11.5px;max-width:330px}
+.band,.conf{display:inline-block;padding:1px 7px;border-radius:4px;font-size:11.5px;
+font-weight:600;white-space:nowrap;border:1px solid currentColor}
+.b-single{color:var(--red)}.b-two{color:var(--amber)}.b-conc{color:var(--ochre)}
+.b-div{color:var(--slate)}.b-unres{color:var(--dim)}
+.conf{font-weight:500;border-color:var(--line);color:var(--dim)}
+.c-high{color:var(--fg)}
+.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--amber);
+border-radius:7px;padding:14px 17px;margin:20px 0;font-size:13.5px}
+.note strong{display:block;margin-bottom:5px}
+.note ul{margin:7px 0 0;padding-left:19px}.note li{margin:4px 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:780px){.cols{grid-template-columns:1fr}.parents,.sub{display:none}}
+.scroll{max-height:620px;overflow:auto;border-radius:9px}
+code{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);
+padding:1px 4px;border-radius:3px;border:1px solid var(--line)}
+footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);
+color:var(--dim);font-size:12.5px}
+</style></head><body><div class="wrap">
+
+<h1>ShortWatch</h1>
+<p class="lede">Supply exposure behind every drug currently in shortage in the United States.</p>
+<p class="meta">Built 2026-12-06 from openFDA <code>drug/shortages</code> (dataset updated 2026-12-04)
+and <code>drug/ndc</code>. 1597 shortage records · 205 molecules · labeler rules v2026-12-06</p>
+
+<div class="grid">
+  <div class="kpi"><div class="v">1116</div><div class="l">drugs currently in shortage</div></div>
+  <div class="kpi"><div class="v">422</div><div class="l">to be discontinued</div></div>
+  <div class="kpi"><div class="v">989</div><div class="l">injectable records (62% of all)</div></div>
+  <div class="kpi"><div class="v">40%</div><div class="l">of all records from just 5 companies</div></div>
+  <div class="kpi"><div class="v">126</div><div class="l">distinct companies in total</div></div>
+  <div class="kpi"><div class="v">31</div><div class="l">molecules resolving to a single supplier</div></div>
+  <div class="kpi"><div class="v">68</div><div class="l">manufacturing plants identified by name and DUNS</div></div>
+  <div class="kpi"><div class="v">13</div><div class="l">molecules traced to a single plant</div></div>
+</div>
+
+<div class="note">
+<strong>What this is, and what it is not</strong>
+This is an <em>exposure map</em>, not a forecast. It shows how concentrated the supply behind each
+shortage drug appears to be, from public FDA data. It does not predict when a shortage will
+start or end, does not know anyone's inventory, and is not clinical or purchasing advice.
+A band is a <em>review priority, not a verdict</em>.
+</div>
+
+<h2>Supply concentration</h2>
+<p class="lede" style="font-size:14px">Independent corporate suppliers per molecule, after removing repackagers,
+private labels, bulk ingredient listings, expired listings, and non-matching dosage forms,
+then collapsing legal entities to corporate parents.</p>
+<table><thead><tr><th>Band</th><th class="num">Molecules</th><th class="num">Share</th></tr></thead>
+<tbody><tr><td>Single supplier</td><td class="num">31</td><td class="num dim">15.1%</td></tr>
+<tr><td>Two suppliers</td><td class="num">13</td><td class="num dim">6.3%</td></tr>
+<tr><td>Concentrated</td><td class="num">19</td><td class="num dim">9.3%</td></tr>
+<tr><td>Diversified</td><td class="num">102</td><td class="num dim">49.8%</td></tr>
+<tr><td>Unresolved</td><td class="num">40</td><td class="num dim">19.5%</td></tr></tbody></table>
+
+<div class="note">
+<strong>Why the raw labeler count is not the answer</strong>
+Counting NDC labelers directly overstates supply diversity by 22.5
+entries per molecule on average. Three examples found in this run:
+<ul>
+<li><strong>Lidocaine hydrochloride</strong> returns 609 NDC products, but only 222 are injections —
+the rest are over-the-counter creams, gels and sprays. Counting those as supply for an
+injectable shortage inverts the answer.</li>
+<li><strong>Dr. Reddy's</strong> appears as both <code>Dr.Reddy's Laboratories Limited</code> and
+<code>Dr. Reddy's Laboratories Inc.</code> — one company, counted twice.</li>
+<li><strong>Bryant Ranch Prepack</strong>, <strong>Henry Schein</strong> and
+<strong>Medical Purchasing Solutions</strong> hold labeler codes but repackage someone else's
+product. They add no manufacturing capacity.</li>
+</ul>
+</div>
+
+<h2>Every molecule</h2>
+<p class="lede" style="font-size:14px">Sorted most concentrated first. <code>Suppliers</code> is the resolved count;
+<code>Raw</code> is the unreduced NDC labeler count, shown so the reduction is visible.</p>
+<div class="scroll">
+<table><thead><tr>
+<th>Molecule</th><th>Band</th><th class="num">Suppliers</th><th class="num">Raw</th>
+<th class="num">Plants</th><th class="num">Recalls 3y</th>
+<th>Resolution</th><th class="num">Current</th><th>Parents</th>
+</tr></thead><tbody>
+<tr>
+  <td class="mol">Quinapril Hydrochloride<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">6</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">23 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">16</td>
+  <td class="parents">Aurobindo</td>
+</tr>
+<tr>
+  <td class="mol">Methotrexate Sodium<div class="sub">Rheumatology, Oncology · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">8</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">34 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">15</td>
+  <td class="parents">Fresenius Kabi</td>
+</tr>
+<tr>
+  <td class="mol">Dobutamine Hydrochloride<div class="sub">Cardiovascular, Pediatric, Renal · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">23 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">10</td>
+  <td class="parents">Baxter</td>
+</tr>
+<tr>
+  <td class="mol">Flurazepam Hydrochloride<div class="sub">Neurology, Other · Capsule</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">6</td>
+  <td class="parents">Chartwell RX</td>
+</tr>
+<tr>
+  <td class="mol">Penicillin G Benzathine<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">5</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">12 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">4</td>
+  <td class="parents">Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Riluzole<div class="sub">Neurology · Oral Suspension</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">14</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">4</td>
+  <td class="parents">Italfarmaco SPA</td>
+</tr>
+<tr>
+  <td class="mol">Sufentanil Citrate<div class="sub">Analgesia/Addiction, Pediatric · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">7</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">12 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">4</td>
+  <td class="parents">Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Olipudase alfa-rpcp<div class="sub">Endocrinology/Metabolism · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">1</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">2</td>
+  <td class="parents">Genzyme</td>
+</tr>
+<tr>
+  <td class="mol">Isocarboxazid<div class="sub">Psychiatry · Tablet</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">1</td>
+  <td class="parents">Lifsa Drugs</td>
+</tr>
+<tr>
+  <td class="mol">Pentostatin<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">12 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">1</td>
+  <td class="parents">Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Triamcinolone Hexacetonide<div class="sub">Rheumatology · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">1</td>
+  <td class="parents">Medexus Pharma</td>
+</tr>
+<tr>
+  <td class="mol">Activated Charcoal<div class="sub">Other · Oral Suspension</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">16</td>
+  <td class="num">3</td>
+  <td class="num"><span class="dim">3 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Padagis</td>
+</tr>
+<tr>
+  <td class="mol">Alteplase<div class="sub">Cardiovascular, Hematology, Neurology · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">4</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">1 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Genentech</td>
+</tr>
+<tr>
+  <td class="mol">Aspirin<div class="sub">Analgesia/Addiction, Cardiovascular · Suppository</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">263</td>
+  <td class="num">17</td>
+  <td class="num"><span class="dim">3 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Padagis</td>
+</tr>
+<tr>
+  <td class="mol">Belladonna and Opium<div class="sub">Analgesia/Addiction · Suppository</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">3 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Padagis</td>
+</tr>
+<tr>
+  <td class="mol">Chlorothiazide<div class="sub">Cardiovascular · Oral Suspension</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">11</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Salix Pharmaceuticals, Inc</td>
+</tr>
+<tr>
+  <td class="mol">Dacomitinib<div class="sub">Oncology · Tablet</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">12 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Dehydrated Alcohol<div class="sub">Cardiovascular · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Ingenus Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Icatibant Acetate<div class="sub">Hematology · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">13</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Takeda</td>
+</tr>
+<tr>
+  <td class="mol">Idelalisib<div class="sub">Oncology · Tablet</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">4</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">0 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Gilead Sciences</td>
+</tr>
+<tr>
+  <td class="mol">Imipenem Anhydrous, Cilastatin, and Relebactam Anhydrous<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">1</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="dim">2 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Merck Sharp &amp; Dohme</td>
+</tr>
+<tr>
+  <td class="mol">Insulin Glargine-aglr<div class="sub">Endocrinology/Metabolism · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Eli Lilly and Company</td>
+</tr>
+<tr>
+  <td class="mol">Ivabradine<div class="sub">Cardiovascular · Solution</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">19</td>
+  <td class="num">2</td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amgen Inc</td>
+</tr>
+<tr>
+  <td class="mol">Mirikizumab-mrkz<div class="sub">Gastroenterology, Other · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">1</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Eli Lilly and Company</td>
+</tr>
+<tr>
+  <td class="mol">Palbociclib<div class="sub">Oncology · Capsule</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">18</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">12 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Palovarotene<div class="sub">Musculoskeletal · Capsule</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Ipsen Biopharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Peginterferon alfa-2a<div class="sub">Antiviral · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">pharmaand GmbH</td>
+</tr>
+<tr>
+  <td class="mol">Podofilox<div class="sub">Dermatology, Other · Topical Gel</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="dim">3 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Padagis</td>
+</tr>
+<tr>
+  <td class="mol">Progesterone<div class="sub">Urology · Vaginal Gel</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">90</td>
+  <td class="num">5</td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Allergan</td>
+</tr>
+<tr>
+  <td class="mol">Semaglutide<div class="sub">Endocrinology/Metabolism · Tablet</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">49</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Novo Nordisk Pharmaceutical Industries, LP</td>
+</tr>
+<tr>
+  <td class="mol">Tobramycin Sulfate<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">8</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">34 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Kabi</td>
+</tr>
+<tr>
+  <td class="mol">Promethazine Hydrochloride<div class="sub">Analgesia/Addiction, Gastroenterology, Pediatric, Pulmonary/Allergy · Injection</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">59</td>
+  <td class="num">7</td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">9 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">10</td>
+  <td class="parents">Hikma &#183; XGen Pharmaceuticals DJB</td>
+</tr>
+<tr>
+  <td class="mol">Meperidine Hydrochloride<div class="sub">Analgesia/Addiction · Injection</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">8</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">21 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">6</td>
+  <td class="parents">Hikma &#183; Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Desmopressin Acetate<div class="sub">Hematology · Spray</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">34</td>
+  <td class="num">4</td>
+  <td class="num"><span class="dim">15 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">4</td>
+  <td class="parents">Apotex &#183; Ferring Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Adalimumab-adaz<div class="sub">Rheumatology · Injection</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">2 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Cordavis &#183; Sandoz</td>
+</tr>
+<tr>
+  <td class="mol">Demeclocycline Hydrochloride<div class="sub">Anti-Infective · Tablet</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Epic Pharma &#183; PuraCap Laboratories</td>
+</tr>
+<tr>
+  <td class="mol">Dextrose Monohydrate, Sodium Chloride, Sodium Lactate, Calcium Chloride, Magnesium Chloride<div class="sub">Renal · Solution</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">5 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Medical Care de Mexico, S.A. de C.V. &#183; Fresenius Medical Care Renal Therapies Group</td>
+</tr>
+<tr>
+  <td class="mol">Insulin Lispro<div class="sub">Endocrinology/Metabolism · Injection</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">7</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Eli Lilly and Company &#183; Sanofi</td>
+</tr>
+<tr>
+  <td class="mol">Lorlatinib<div class="sub">Oncology · Tablet</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">3</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">12 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Pfizer &#183; U.S. Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Potassium Chloride, Sodium Chloride, Calcium Chloride, and Magnesium Chloride<div class="sub">Cardiovascular · Injection</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">46 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Kabi &#183; Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Somatropin<div class="sub">Endocrinology/Metabolism · Injection</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">16</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">4 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Novo Nordisk &#183; Sandoz</td>
+</tr>
+<tr>
+  <td class="mol">Sulconazole Nitrate<div class="sub">Dermatology · Solution</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">4</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">JG Pharma &#183; Journey Medical</td>
+</tr>
+<tr>
+  <td class="mol">Tiagabine Hydrochloride<div class="sub">Neurology · Tablet</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">5</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">45 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">MSN Laboratories &#183; Sun Pharmaceutical</td>
+</tr>
+<tr>
+  <td class="mol">Valrubicin<div class="sub">Oncology · Solution</div></td>
+  <td><span class="band b-two">Two suppliers</span></td>
+  <td class="num">2</td>
+  <td class="num dim">4</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">8 &middot; I</span> <span class="dim">10 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Endo &#183; Hikma</td>
+</tr>
+<tr>
+  <td class="mol">Clindamycin Phosphate<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">52</td>
+  <td class="num">8</td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">55 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">17</td>
+  <td class="parents">Baxter &#183; Nichi-Iko / Sagent &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Dopamine Hydrochloride<div class="sub">Cardiovascular · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">17</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">44 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">11</td>
+  <td class="parents">Baxter &#183; Hikma &#183; Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Remifentanil Hydrochloride<div class="sub">Analgesia/Addiction · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">7</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">73 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">9</td>
+  <td class="parents">Fresenius Kabi &#183; Hikma &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Ifosfamide<div class="sub">Oncology, Pediatric · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">4</td>
+  <td class="num dim">8</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">67 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">8</td>
+  <td class="parents">Baxter &#183; Fresenius Kabi &#183; Hengrui / Meitheal &#183; Hikma</td>
+</tr>
+<tr>
+  <td class="mol">Hydroxocobalamin<div class="sub">Other · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">13</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">29 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">2</td>
+  <td class="parents">BTG INTERNATIONAL &#183; Teva &#183; Xseer Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Valproate Sodium<div class="sub">Neurology · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">5</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">45 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">2</td>
+  <td class="parents">Fresenius Kabi &#183; Hikma &#183; Nichi-Iko / Sagent</td>
+</tr>
+<tr>
+  <td class="mol">Abacavir Sulfate<div class="sub">Antiviral · Oral Solution</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">16</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">34 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Aurobindo &#183; Rising &#183; ViiV Healthcare Company</td>
+</tr>
+<tr>
+  <td class="mol">Benztropine Mesylate<div class="sub">Neurology · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">4</td>
+  <td class="num dim">29</td>
+  <td class="num">2</td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">77 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Kabi &#183; Hikma &#183; Navinta &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Disopyramide Phosphate<div class="sub">Cardiovascular · Capsule, Extended Release</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">4</td>
+  <td class="num dim">7</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">85 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Dr. Reddy&#39;s &#183; Pfizer &#183; Teva &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Emtricitabine<div class="sub">Anti-Infective · Capsule, Oral Solution</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">43</td>
+  <td class="num">8</td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">43 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Aurobindo &#183; Cipla &#183; Gilead Sciences</td>
+</tr>
+<tr>
+  <td class="mol">Fluocinonide<div class="sub">Dermatology · Ointment</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">31</td>
+  <td class="num">7</td>
+  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">73 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Sun Pharmaceutical &#183; Teva &#183; Xiromed</td>
+</tr>
+<tr>
+  <td class="mol">Fluvastatin Sodium<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">7</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">37 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Lannett Company &#183; Sandoz &#183; Teva</td>
+</tr>
+<tr>
+  <td class="mol">Frovatriptan Succinate<div class="sub">Neurology · Tablet</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">4</td>
+  <td class="num dim">9</td>
+  <td class="num">2</td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">111 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Glenmark Pharmaceuticals Inc., &#183; Ingenus Pharmaceuticals &#183; Leading Pharma</td>
+</tr>
+<tr>
+  <td class="mol">Gadoterate Meglumine<div class="sub">Medical Imaging · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">4</td>
+  <td class="num dim">7</td>
+  <td class="num">3</td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">36 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Kabi &#183; GE Healthcare &#183; Guerbet &#183; Slate Run Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Imipenem and Cilastatin<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">4</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">36 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Kabi &#183; Merck Sharp &amp; Dohme &#183; WG Critical Care</td>
+</tr>
+<tr>
+  <td class="mol">Leuprolide Acetate<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">3</td>
+  <td class="num dim">29</td>
+  <td class="num">3</td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">1 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Endo &#183; TOLMAR &#183; URONOVA PHARMACEUTICALS</td>
+</tr>
+<tr>
+  <td class="mol">Lopinavir and Ritonavir<div class="sub">Antiviral · Oral Solution, Tablet</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">4</td>
+  <td class="num dim">5</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">3 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">AbbVie &#183; Hetero / Camber &#183; Laurus Labs &#183; Macleods Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Micafungin Sodium<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">4</td>
+  <td class="num dim">14</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">46 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Kabi &#183; Hengrui / Meitheal &#183; Hikma &#183; Nichi-Iko / Sagent</td>
+</tr>
+<tr>
+  <td class="mol">Pentamidine Isethionate<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-conc">Concentrated</span></td>
+  <td class="num">4</td>
+  <td class="num dim">7</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">34 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Kabi &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; PAI Holdings, LLC dba PAI Pharma &#183; Seton Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Lisdexamfetamine Dimesylate<div class="sub">Psychiatry · Capsule, Tablet, Chewable</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">16</td>
+  <td class="num dim">27</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">117 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">108</td>
+  <td class="parents">Alvogen &#183; American Health Packaging &#183; Apotex &#183; Elite Laboratories &#183; Granules Pharmaceuticals &#183; Hetero / Camber &#183; Hikma &#183; Lannett Company &#183; MSN Laboratories &#183; Rhodes Pharmaceuticals &#183; Sandoz &#183; Solco Healthcare US,LLC &#183; SpecGx &#183; Sun Pharmaceutical &#183; Takeda &#183; Teva</td>
+</tr>
+<tr>
+  <td class="mol">Lidocaine Hydrochloride<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">25</td>
+  <td class="num dim">214</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">17 &middot; I</span> <span class="dim">112 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">65</td>
+  <td class="parents">Advanced Rx Pharmacy of Tennessee &#183; Anthea Pharma Private &#183; Aurobindo &#183; Avenacy &#183; B. Braun Medical &#183; Baxter &#183; Benco Dental &#183; Civica &#183; Darby Dental Supply &#183; Dentsply Pharmaceutical &#183; Fresenius Kabi &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Hetero / Camber &#183; Hikma &#183; International Medication Systems, &#183; Lifestar Pharma &#183; NDC &#183; Novocol Pharmaceutical of Canada &#183; Patterson Dental &#183; Pfizer &#183; Safco Dental Supply Co &#183; Sandoz &#183; Septodont &#183; Spectra Medical Devices &#183; The Atlanta Dental Supply Company DBA Advanced Dental Products</td>
+</tr>
+<tr>
+  <td class="mol">Bupivacaine Hydrochloride<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">15</td>
+  <td class="num dim">41</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">12 &middot; I</span> <span class="dim">137 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">57</td>
+  <td class="parents">Anthea Pharma Private &#183; Aurobindo &#183; B. Braun Medical &#183; Brookfield Pharmaceuticals, LLC. &#183; Fresenius Kabi &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Huons Co. &#183; ONESOURCE SPECIALTY PHARMA &#183; Pfizer &#183; Septodont &#183; Somerset &#183; Sun Pharmaceutical &#183; Xellia</td>
+</tr>
+<tr>
+  <td class="mol">Dexmedetomidine Hydrochloride<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">18</td>
+  <td class="num dim">35</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">31 &middot; I</span> <span class="dim">215 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">56</td>
+  <td class="parents">Amneal &#183; Aurobindo &#183; Baxter &#183; Civica &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hikma &#183; Nichi-Iko / Sagent &#183; Par Health &#183; Pfizer &#183; Piramal &#183; Precision Dose &#183; Sandoz &#183; Somerset &#183; Sun Pharmaceutical &#183; Viatris &#183; Wilshire Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Dextrose Monohydrate<div class="sub">Endocrinology/Metabolism, Gastroenterology, Other, Pediatric · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">25</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">13 &middot; I</span> <span class="dim">69 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">56</td>
+  <td class="parents">B. Braun Medical &#183; Baxter &#183; Becton Dickinson and Company &#183; Fresenius Kabi &#183; ICU Medical &#183; International Medication Systems, &#183; Pfizer &#183; Terumo BCT &#183; Terumo BCT Ltd &#183; Terumo BCT, Ltd</td>
+</tr>
+<tr>
+  <td class="mol">Ropivacaine Hydrochloride<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">16</td>
+  <td class="num dim">32</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">19 &middot; I</span> <span class="dim">239 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">49</td>
+  <td class="parents">Amneal &#183; Anthea Pharma Private &#183; Armas &#183; Aurobindo &#183; Baxter &#183; Caplin Steriles &#183; Civica &#183; Fresenius Kabi &#183; Gland Pharma &#183; Glenmark Pharmaceuticals Inc., &#183; Hengrui / Meitheal &#183; Hikma &#183; Nichi-Iko / Sagent &#183; SOLA Pharmaceuticals &#183; Somerset &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Methylphenidate Hydrochloride<div class="sub">Psychiatry · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">24</td>
+  <td class="num dim">51</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">204 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">34</td>
+  <td class="parents">American Health Packaging &#183; Amneal &#183; Ascend Laboratories &#183; Aurolife Pharma &#183; Golden State Medical Supply &#183; Granules Pharmaceuticals &#183; Hetero / Camber &#183; Intas &#183; Janssen Pharmaceuticals &#183; KVK-Tech &#183; Lannett Company &#183; Lupin &#183; NextWave Pharmaceuticals, Inc &#183; Nivagen &#183; Rising &#183; Sandoz &#183; Solco Healthcare US,LLC &#183; SpecGx &#183; Sun Pharmaceutical &#183; Teva &#183; Trigen Laboratories &#183; Vertical Pharmaceuticals &#183; XLCare Pharmaceuticals &#183; XLCare Pharmaceuticals Inc</td>
+</tr>
+<tr>
+  <td class="mol">Furosemide<div class="sub">Cardiovascular · Injection, Oral Solution</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">22</td>
+  <td class="num dim">81</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">21 &middot; I</span> <span class="dim">150 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">30</td>
+  <td class="parents">Amneal &#183; Aurobindo &#183; Avenacy &#183; Baxter &#183; Civica &#183; Devatis &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Hetero / Camber &#183; Hikma &#183; Intas &#183; Lifestar Pharma &#183; Maiva Pharma Private &#183; Micro Labs &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Phlow &#183; Precision Dose &#183; scPharmaceuticals Inc., a wholly owned subsidiary of MannKind &#183; SQ Innovation</td>
+</tr>
+<tr>
+  <td class="mol">Midazolam Hydrochloride<div class="sub">Anesthesia, Neurology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">9</td>
+  <td class="num dim">20</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">56 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">30</td>
+  <td class="parents">Belcher Pharmaceuticals &#183; Fresenius Kabi &#183; Gland Pharma &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Jvet Pharmaceuticals &#183; Nichi-Iko / Sagent &#183; Onesource Specialty Pharma &#183; Pfizer &#183; Somerset</td>
+</tr>
+<tr>
+  <td class="mol">Carboplatin<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">11</td>
+  <td class="num dim">18</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">145 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">29</td>
+  <td class="parents">Apotex &#183; Aurobindo &#183; AVYXA &#183; BPI Labs &#183; Fresenius Kabi &#183; Gland Pharma &#183; Intas &#183; Natco &#183; Pfizer &#183; Teva &#183; Teyro</td>
+</tr>
+<tr>
+  <td class="mol">Hydromorphone Hydrochloride<div class="sub">Analgesia/Addiction · Injection, Suppository</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">29</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">87 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">26</td>
+  <td class="parents">Fresenius Kabi &#183; Hikma &#183; Padagis &#183; Pfizer &#183; Teva</td>
+</tr>
+<tr>
+  <td class="mol">Rocuronium Bromide<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">19</td>
+  <td class="num dim">36</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">19 &middot; I</span> <span class="dim">136 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">26</td>
+  <td class="parents">Aurobindo &#183; B. Braun Medical &#183; Baxter &#183; BE Pharmaceuticals &#183; Caplin Steriles &#183; Civica &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hikma &#183; Lifestar Pharma &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Phlow &#183; Sandoz &#183; Shandong New Time Pharmaceutical Co. &#183; Solco Healthcare &#183; STERISCIENCE SPECIALTIES PRIVATE &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Ketorolac Tromethamine<div class="sub">Analgesia/Addiction · Injection, Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">35</td>
+  <td class="num dim">76</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">24 &middot; I</span> <span class="dim">376 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">25</td>
+  <td class="parents">Advanced Rx of Tennessee &#183; Advanced Rx Pharmacy of Tennessee &#183; Ajanta Pharma &#183; Alembic Pharmaceuticals &#183; American Health Packaging &#183; Amerisyn &#183; Amici Pharma &#183; Anthea Pharma Private &#183; ATNAHS PHARMA &#183; Aurobindo &#183; Baxter &#183; Bionpharma &#183; Caplin Steriles &#183; Chartwell RX &#183; Civica &#183; Direct_Rx &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; Gland Pharma &#183; GLENMARK PHARMACEUTICALS INC., &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Hikma &#183; Injecta Medcial &#183; Leading Pharma &#183; Nephron Pharmaceuticals &#183; Nichi-Iko / Sagent &#183; Northwind Health Company &#183; Onesource Specialty Pharma &#183; Pfizer &#183; SOLA Pharmaceuticals &#183; Sun Pharmaceutical &#183; Teva &#183; Viatris &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Morphine Sulfate<div class="sub">Analgesia/Addiction · Injection, Suppository, Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">14</td>
+  <td class="num dim">38</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">152 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">24</td>
+  <td class="parents">American Health Packaging &#183; Ascend Laboratories &#183; Civica &#183; Fresenius Kabi &#183; Hikma &#183; International Medication Systems, &#183; Lupin &#183; Padagis &#183; Pfizer &#183; Piramal &#183; Rhodes Pharmaceuticals &#183; SpecGx &#183; Sun Pharmaceutical &#183; Upsher-Smith</td>
+</tr>
+<tr>
+  <td class="mol">Methylprednisolone Acetate<div class="sub">Rheumatology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">6</td>
+  <td class="num dim">28</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">8 &middot; I</span> <span class="dim">67 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">23</td>
+  <td class="parents">Amneal &#183; Aurobindo &#183; Caplin Steriles &#183; Gland Pharma &#183; Nichi-Iko / Sagent &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Sterile Water<div class="sub">Other · Injection, Irrigant</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">6</td>
+  <td class="num dim">10</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">11 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">22</td>
+  <td class="parents">B. Braun Medical &#183; Chartwell RX &#183; Hikma &#183; Medefil &#183; Merck Sharp &amp; Dohme &#183; Nephron Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Fentanyl Citrate<div class="sub">Analgesia/Addiction, Pediatric · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">16</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">55 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">20</td>
+  <td class="parents">Civica &#183; Fresenius Kabi &#183; Hikma &#183; Pfizer &#183; Phlow</td>
+</tr>
+<tr>
+  <td class="mol">Dexamethasone Sodium Phosphate<div class="sub">Dermatology, Endocrinology/Metabolism, Gastroenterology, Hematology, Neurology, Oncology, Ophthalmology, Other, Pulmonary/Allergy, Rheumatology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">14</td>
+  <td class="num dim">38</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">13 &middot; I</span> <span class="dim">119 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">19</td>
+  <td class="parents">Advanced Rx of Tennessee &#183; Advanced Rx Pharmacy of Tennessee &#183; Amneal &#183; Armas &#183; Aurobindo &#183; Civica &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hikma &#183; Micro Labs &#183; Nichi-Iko / Sagent &#183; Phlow &#183; Somerset &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Etomidate<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">8</td>
+  <td class="num dim">16</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">11 &middot; I</span> <span class="dim">108 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">18</td>
+  <td class="parents">Armas &#183; Aurobindo &#183; Caplin Steriles &#183; Civica &#183; Fresenius Kabi &#183; Hikma &#183; Pfizer &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Atropine Sulfate<div class="sub">Anesthesia, Neurology, Pediatric · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">9</td>
+  <td class="num dim">68</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">15 &middot; I</span> <span class="dim">117 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">17</td>
+  <td class="parents">American Regent &#183; Amneal &#183; Fresenius Kabi &#183; Hikma &#183; Intas &#183; International Medication Systems, &#183; Medefil &#183; Pfizer &#183; Rafa Laboratories</td>
+</tr>
+<tr>
+  <td class="mol">Sodium Acetate<div class="sub">Endocrinology/Metabolism, Gastroenterology, Pediatric, Total Parenteral Nutrition · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">8</td>
+  <td class="num dim">15</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">19 &middot; I</span> <span class="dim">90 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">15</td>
+  <td class="parents">Amneal &#183; B. Braun Medical &#183; Baxter &#183; Fresenius Kabi &#183; Hikma &#183; ICU Medical &#183; MILLA PHARMACEUTICALS &#183; Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Rifampin<div class="sub">Anti-Infective · Capsule, Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">22</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">102 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">13</td>
+  <td class="parents">American Health Packaging &#183; ANI Pharmaceuticals &#183; Chartwell RX &#183; Coupler &#183; EPIC PHARMA &#183; Fresenius Kabi &#183; Hikma &#183; Lupin &#183; PURACAP LABORATORIES LLC DBA BLU PHARMACEUTICALS &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Lorazepam<div class="sub">Neurology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">52</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">55 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">11</td>
+  <td class="parents">Civica &#183; Fresenius Kabi &#183; Hikma &#183; International Medication Systems, &#183; Pfizer</td>
+</tr>
+<tr>
+  <td class="mol">Sodium Bicarbonate<div class="sub">Endocrinology/Metabolism, Gastroenterology, Pediatric · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">15</td>
+  <td class="num dim">137</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">18 &middot; I</span> <span class="dim">225 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">11</td>
+  <td class="parents">Amneal &#183; Anthea Pharma Private &#183; Baxter &#183; Civica &#183; Exela &#183; Fresenius Kabi &#183; Glenmark Pharmaceuticals Inc., &#183; International Medication Systems, &#183; Lukare Medical &#183; Milla Pharmaceuticals &#183; OMNIVIUM PHARMACEUTICALS LLC. &#183; Pfizer &#183; Steriscience Specialties Private &#183; Sun Pharmaceutical &#183; Vantive US Healthcare</td>
+</tr>
+<tr>
+  <td class="mol">Azacitidine<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">18</td>
+  <td class="num dim">37</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">16 &middot; I</span> <span class="dim">153 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">9</td>
+  <td class="parents">Amneal &#183; Apotex &#183; Armas &#183; Aurobindo &#183; Celgene &#183; Civica &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Intas &#183; MSN Laboratories &#183; Panacea Biotec &#183; Pilnova Pharma Inc &#183; Reliance Life Sciences Private &#183; Sandoz &#183; Somerset</td>
+</tr>
+<tr>
+  <td class="mol">Liraglutide<div class="sub">Endocrinology/Metabolism · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">36</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">87 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">9</td>
+  <td class="parents">Biocon Pharma &#183; Cipla &#183; Hengrui / Meitheal &#183; Hikma &#183; Hybio Pharmaceutical Co., Ltd. (Pingshan Factory) &#183; Lupin &#183; Novo Nordisk &#183; Novo Nordisk Pharmaceutical Industries, LP &#183; Orbicular Pharmaceutical Technologies Private &#183; Teva</td>
+</tr>
+<tr>
+  <td class="mol">Heparin Sodium<div class="sub">Hematology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">14</td>
+  <td class="num dim">46</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">17 &middot; I</span> <span class="dim">83 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">8</td>
+  <td class="parents">B. Braun Medical &#183; Baxter &#183; BE Pharmaceuticals &#183; Civica &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hepalink &#183; Hikma &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Phlow &#183; Plano Pharmaceuticals &#183; Sandoz</td>
+</tr>
+<tr>
+  <td class="mol">Metronidazole<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">8</td>
+  <td class="num dim">89</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">15 &middot; I</span> <span class="dim">93 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">4</td>
+  <td class="parents">Amneal &#183; Baxter &#183; Civica &#183; Gland Pharma &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Sun Pharmaceutical &#183; WG Critical Care</td>
+</tr>
+<tr>
+  <td class="mol">Propranolol Hydrochloride<div class="sub">Cardiovascular · Capsule, Extended Release, Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">9</td>
+  <td class="num dim">49</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">107 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">2</td>
+  <td class="parents">American Health Packaging &#183; ANI Pharmaceuticals &#183; Breckenridge Pharmaceutical &#183; Creekwood Pharmaceuticals &#183; Fresenius Kabi &#183; Golden State Medical Supply &#183; Hikma &#183; Lannett Company &#183; Teva</td>
+</tr>
+<tr>
+  <td class="mol">Bacitracin<div class="sub">Anti-Infective, Ophthalmology · Ophthalmic Ointment</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">124</td>
+  <td class="num dim">161</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">117 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">1</td>
+  <td class="parents">4 Visions &#183; Acme United &#183; Aldermed &#183; ALLIED TRADE LINK &#183; Amazon.com Services &#183; American Sales Company &#183; Amerisource Bergen &#183; AmerisourceBergen &#183; Army &amp; Air Force Exchange Service &#183; ASTONEA LABS &#183; Bausch &amp; Lomb Incorporated &#183; Bellegrove Medical Supply &#183; Bi-Mart &#183; BJWC &#183; Chain Drug Consortium &#183; Chain Drug Marketing Association &#183; CMC Group &#183; Cosette Pharmaceuticals &#183; Cosmuses Cosmetics (Ningbo) Co. &#183; Crane Safety &#183; CVS Pharmacy &#183; CVS PHARMACY, INC &#183; Dabur India &#183; Dealmed Medical Supplies, LLC. &#183; Dolgencorp &#183; Dollar General &#183; Dynarex &#183; Ecolabs Food Safety Specialties &#183; ELIXIR HEALTHCARE USA, LLC. &#183; Encube Ethicals &#183; EVER READY FIRST AID &#183; EVERLIT GLOBAL &#183; FOURSTAR GROUP &#183; Fourstar Group USA, Inc &#183; Fred&#39;s &#183; FRONT PHARMACEUTICAL PLC &#183; FSA Store Inc. (Caring Mills) &#183; GENOMMA LAB &#183; Gentell &#183; Geri-Care Pharmaceuticals &#183; Geri-Care Pharmaceuticals, Corp &#183; Geri-Gentle &#183; H E B &#183; HARRIS TEETER &#183; HART Health &#183; HyVee Inc &#183; Intas &#183; JHK Inc dba American Safety &amp; First Aid &#183; Kenvue Brands &#183; Kroger &#183; Kroger Company &#183; L. Perrigo Company &#183; Lidl &#183; Meijer Distribution Inc &#183; Melaleuca &#183; Nantong Health &amp; Beyond Hygienic Products &#183; Natureplex &#183; New World Imports, Inc &#183; NINGBO TIANBO FIRST AID PRODUCT CO. &#183; NuCare Pharmaceutical &#183; O&amp;M HALYARD &#183; OL PHARMA TECH &#183; OL PHARMA TECH, LLC Drs PHARMACY &#183; OPMX &#183; Orazen Inc &#183; Padagis Israel Pharmaceuticals Ltd &#183; Pharmacy Value Alliance &#183; Pharmadel &#183; Planet (Anhui) Pharmaceutical Co. &#183; Premier Value Alliance LLC. &#183; ProMex &#183; ProStat First Aid, LLC. &#183; Provision Medical &#183; PUBLIX SUPER MARKETS &#183; Publix Super Markets Inc &#183; Randob Labs &#183; Rugby Laboratories &#183; Safetec of America &#183; Safeway &#183; Salado Sales, Inc &#183; Sam&#39;s West Inc &#183; Savvy Care &amp; Cosmetics Pvt. &#183; Sheffield Pharmaceuticals &#183; Shield Line &#183; Shopko Stores Operating Co. &#183; Sion Biotext Medical Ltd &#183; Sled Distribution &#183; STRATEGIC SOURCING SERVICES &#183; STRATUS PHARMACEUTICALS INC &#183; Sun Pharmaceutical &#183; Taisho Pharmaceutical California &#183; Target &#183; The Great Atlantic &amp; Pacific Tea Company &#183; Thompson &#183; Topco Associates &#183; Total Resources International, Inc &#183; Trifecta Pharmaceutical &#183; Trifecta Pharmaceuticals &#183; Trifecta Pharmaceuticals USA LLC. &#183; Trifecta Pharmaceuticals USA, LLC. &#183; Twin Med &#183; UMENDRA LIFE SCIENCES PRIVATE &#183; Unifirst First Aid &#183; Unishield &#183; United Exchange &#183; United Natural Foods, Inc. dba UNFI &#183; Universal Distribution Center &#183; Veridian Healthcare &#183; ViaDerma Distribution &#183; Viaderma Distribution Inc &#183; ViaDerma Distribution, Inc &#183; Vive Health &#183; Wal-Mart Stores &#183; Wal-Mart Stores Inc &#183; Walgreen Company &#183; Walgreens &#183; Walgreens Co. &#183; Walmart &#183; Water-Jel Technologies &#183; WeCare Products &#183; Welly Health PBC &#183; Wildeman Business Group &#183; WinCo Foods &#183; Yiwu Ori-Power Medtech Co.</td>
+</tr>
+<tr>
+  <td class="mol">Albuterol Sulfate<div class="sub">Pulmonary/Allergy, Pediatric · Solution</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">13</td>
+  <td class="num dim">60</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">142 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">American Health Packaging &#183; Aurobindo &#183; Chartwell RX &#183; Chartwell RX, LLC. &#183; Cipla &#183; Golden State Medical Supply &#183; Ingenus Pharmaceuticals &#183; Luoxin Aurovitas Pharma (Chengdu) Co. &#183; Nephron Pharmaceuticals &#183; Rising &#183; Ritedose Pharmaceuticals &#183; Sun Pharmaceutical &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Allopurinol<div class="sub">Oncology, Renal, Rheumatology · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">25</td>
+  <td class="num dim">63</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">221 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advanced Rx of Tennessee &#183; Advanced Rx Pharmacy of Tennessee &#183; American Health Packaging &#183; Aurobindo &#183; Chartwell RX &#183; Coupler &#183; Direct_Rx &#183; Dr. Reddy&#39;s &#183; Florida Pharmaceutical Products &#183; Harman Finochem &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Hetero / Camber &#183; Indoco Remedies &#183; Intas &#183; Leading Pharma &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; Par Health &#183; Rising &#183; Sun Pharmaceutical &#183; Teva &#183; Unichem Pharmaceuticals (USA) &#183; Viatris &#183; XLCare Pharmaceuticals &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Ampicillin Sodium<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">18</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">63 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Armas &#183; Aurobindo &#183; Avenacy &#183; Civica &#183; Fresenius Kabi &#183; Hengrui / Meitheal &#183; Nichi-Iko / Sagent &#183; ONESOURCE SPECIALTY PHARMA &#183; Roerig &#183; Sandoz</td>
+</tr>
+<tr>
+  <td class="mol">Arsenic Trioxide<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">15</td>
+  <td class="num dim">44</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">13 &middot; I</span> <span class="dim">108 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Aurobindo &#183; Cephalon &#183; Fresenius Kabi &#183; Gland Pharma &#183; Heritage Pharma Labs Inc. d/b/a Avet Pharmaceuticals Inc &#183; Ingenus Pharmaceuticals &#183; MSN Laboratories &#183; Nexus &#183; Nichi-Iko / Sagent &#183; Nordic Pharma &#183; Orbicular Pharmaceutical Technologies Private &#183; Sandoz &#183; Sintetica &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Azithromycin<div class="sub">Anti-Infective · Injection, Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">24</td>
+  <td class="num dim">72</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">15 &middot; I</span> <span class="dim">198 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advanced Rx of Tennessee &#183; Advanced Rx Pharmacy of Tennessee &#183; Alembic Pharmaceuticals &#183; American Health Packaging &#183; Athenex &#183; Aurobindo &#183; Bionpharma &#183; Coupler &#183; Direct_Rx &#183; Doc Rx &#183; Fresenius Kabi &#183; Gland Pharma &#183; Health Department, Oklahoma State &#183; Lannett Company &#183; Lupin &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; PharmPak &#183; Precision Dose &#183; Rising &#183; Sandoz &#183; Slate Run Pharmaceuticals &#183; Sun Pharmaceutical &#183; Teva</td>
+</tr>
+<tr>
+  <td class="mol">Bendamustine Hydrochloride<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">23</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">120 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Apotex &#183; Aurobindo &#183; AVYXA &#183; Azurity Pharmaceuticals &#183; Baxter &#183; Cephalon &#183; Eagle Pharmaceuticals, Inc &#183; Intas &#183; Slayback Pharma &#183; Teva</td>
+</tr>
+<tr>
+  <td class="mol">Bumetanide<div class="sub">Cardiovascular · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">12</td>
+  <td class="num dim">48</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">171 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Anthea Pharma Private &#183; Civica &#183; Fresenius Kabi &#183; Gland Pharma &#183; GLENMARK PHARMACEUTICALS INC., &#183; Hetero / Camber &#183; Hikma &#183; Lupin &#183; MSN Laboratories &#183; Mullan Pharmaceutical &#183; Nichi-Iko / Sagent &#183; Qilu</td>
+</tr>
+<tr>
+  <td class="mol">Carbamazepine<div class="sub">Neurology · Capsule, Extended Release</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">60</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">16 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">ANI Pharmaceuticals &#183; Apotex &#183; Coupler &#183; Takeda &#183; Validus Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Caspofungin Acetate<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">7</td>
+  <td class="num dim">15</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">8 &middot; I</span> <span class="dim">84 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Fresenius Kabi &#183; Gland Pharma &#183; Hangzhou Zhongmei Huadong Pharmaceutical Co. &#183; Merck Sharp &amp; Dohme &#183; Nichi-Iko / Sagent &#183; Sandoz &#183; Sun Pharmaceutical</td>
+</tr>
+<tr>
+  <td class="mol">Cefepime Hydrochloride<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">7</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">11 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">B. Braun Medical &#183; Hikma &#183; Nichi-Iko / Sagent &#183; Qilu &#183; Wockhardt Suisse</td>
+</tr>
+<tr>
+  <td class="mol">Ceftriaxone Sodium<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">6</td>
+  <td class="num dim">15</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">52 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Apotex &#183; Baxter &#183; Pfizer &#183; Qilu &#183; Samson Medical Technologies &#183; Sandoz</td>
+</tr>
+<tr>
+  <td class="mol">Cisatracurium Besylate<div class="sub">Analgesia/Addiction · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">14</td>
+  <td class="num dim">21</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">13 &middot; I</span> <span class="dim">125 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Armas &#183; Aurobindo &#183; Avenacy &#183; Caplin Steriles &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Pfizer &#183; Sandoz &#183; Slate Run Pharmaceuticals &#183; Somerset &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Clindamycin Hydrochloride<div class="sub">Anti-Infective · Capsule</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">16</td>
+  <td class="num dim">45</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">223 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advanced Rx of Tennessee &#183; American Health Packaging &#183; Amneal &#183; Aurobindo &#183; Brisk Pharmaceuticals &#183; Chartwell RX &#183; Coupler &#183; GLENMARK PHARMACEUTICALS INC., &#183; Golden State Medical Supply &#183; HAWAII REPACK &#183; Micro Labs &#183; Northwind Health Company &#183; Sun Pharmaceutical &#183; Unit Dose Solutions &#183; VERITYRX &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Clonazepam<div class="sub">Neurology, Pediatric, Psychiatry · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">17</td>
+  <td class="num dim">39</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">89 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advagen Pharma Ltd &#183; Advanced Rx of Tennessee &#183; Advanced Rx Pharmacy of Tennessee &#183; Alembic Pharmaceuticals &#183; American Health Packaging &#183; Aurobindo &#183; Chartwell RX &#183; Coupler &#183; Direct_Rx &#183; H2-Pharma &#183; Intas &#183; Par Health &#183; Solco Healthcare &#183; St Marys Medical Park Pharmacy &#183; Teva &#183; TruPharma &#183; Unit Dose Solutions</td>
+</tr>
+<tr>
+  <td class="mol">Cyclosporine<div class="sub">Transplant · Capsule</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">43</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">86 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">AbbVie &#183; American Health Packaging &#183; Apotex &#183; Aurobindo &#183; Dr. Reddy&#39;s &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Novartis Pharmaceuticals &#183; Qilu &#183; Strides Pharma Science &#183; Teva</td>
+</tr>
+<tr>
+  <td class="mol">Dapsone<div class="sub">Dermatology · Gel</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">15</td>
+  <td class="num dim">42</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">152 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; Almirall &#183; Amneal &#183; Aurobindo &#183; Cosette Pharmaceuticals &#183; Encube Ethicals &#183; Mayne Pharma &#183; Mayne Pharma Commercial &#183; Pacific Pharma &#183; Sun Pharmaceutical &#183; Torrent Pharmaceuticals &#183; Trupharma &#183; Viatris &#183; Viona Pharmaceuticals Inc &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Daptomycin<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">23</td>
+  <td class="num dim">37</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">24 &middot; I</span> <span class="dim">199 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Apotex &#183; Aspiro Pharma &#183; Aurobindo &#183; Baxter &#183; BE Pharmaceuticals &#183; Biocon Pharma &#183; Civica &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; Hainan Poly Pharm., Co. &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Intas &#183; MAIA Pharmaceuticals &#183; Nichi-Iko / Sagent &#183; Par Health &#183; Pfizer &#183; Qilu &#183; Sintetica &#183; Slate Run Pharmaceuticals &#183; Viatris &#183; Xellia</td>
+</tr>
+<tr>
+  <td class="mol">Decitabine<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">13</td>
+  <td class="num dim">34</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">13 &middot; I</span> <span class="dim">124 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Aurobindo &#183; Dr. Reddy&#39;s &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Intas &#183; MSN Laboratories &#183; Nichi-Iko / Sagent &#183; Nivagen &#183; Qilu &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Diltiazem Hydrochloride<div class="sub">Cardiovascular · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">67</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">46 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Aurobindo &#183; Hikma &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; WG Critical Care</td>
+</tr>
+<tr>
+  <td class="mol">Docetaxel<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">21</td>
+  <td class="num dim">35</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">24 &middot; I</span> <span class="dim">268 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; Amneal &#183; Aurobindo &#183; AVYXA &#183; Baxter &#183; Dr. Reddy&#39;s &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Hikma &#183; Intas &#183; Jiangsu Hengrui &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Sandoz &#183; Sanofi &#183; Sun Pharmaceutical &#183; Teva &#183; Viatris &#183; Zhuhai Beihai Biotech Co. &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Doxercalciferol<div class="sub">Endocrinology/Metabolism · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">14</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">41 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; Aurobindo &#183; Dr. Reddy&#39;s &#183; Gland Pharma &#183; Hengrui / Meitheal</td>
+</tr>
+<tr>
+  <td class="mol">Doxycycline Hyclate<div class="sub">Anti-Infective · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">31</td>
+  <td class="num dim">72</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">170 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Acella Pharmaceuticals &#183; Ajanta Pharma &#183; Alembic Pharmaceuticals &#183; American Health Packaging &#183; Chartwell Governmental &amp; Specialty RX &#183; Chartwell RX &#183; Cranbury Pharmaceuticals &#183; Direct_Rx &#183; Epic Pharma &#183; Golden State Medical Supply &#183; Health Department, Oklahoma State &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Hikma &#183; JG Pharma &#183; Journey Medical &#183; Larken Laboratories &#183; Lupin &#183; Macleods Pharmaceuticals &#183; Mayne Pharma Commercial &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; Novel Laboratories &#183; PURACAP LABORATORIES LLC DBA BLU PHARMACEUTICALS &#183; QPharma &#183; Solco Healthcare &#183; Sonoma Pharmaceuticals &#183; Strides Pharma Science &#183; Sun Pharmaceutical &#183; Teva &#183; Viona Pharmaceuticals Inc &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Enoxaparin Sodium<div class="sub">Hematology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">14</td>
+  <td class="num dim">26</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">8 &middot; I</span> <span class="dim">117 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amphastar Pharmaceuticals &#183; BE Pharmaceuticals &#183; Civica &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hebei Changshan Biochemical Pharmaceutical Co. &#183; Hengrui / Meitheal &#183; Hepalink &#183; Italfarmaco SpA &#183; Nichi-Iko / Sagent &#183; Sandoz &#183; Sanofi &#183; Sun Pharmaceutical &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Etravirine<div class="sub">Antiviral · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">6</td>
+  <td class="num dim">10</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">14 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Bionpharma &#183; Carnegie Pharmaceuticals &#183; Janssen Products LP &#183; Leading Pharma &#183; Patriot Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Everolimus<div class="sub">Transplant · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">13</td>
+  <td class="num dim">25</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">13 &middot; I</span> <span class="dim">82 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; ANI Pharmaceuticals &#183; Ascend Laboratories &#183; Aurobindo &#183; Biocon Pharma &#183; Breckenridge Pharmaceutical &#183; Civica &#183; Hikma &#183; i3 Pharmaceuticals &#183; Novartis Pharmaceuticals &#183; Novugen Pharma (USA) LLC. &#183; Par Health &#183; Upsher-Smith</td>
+</tr>
+<tr>
+  <td class="mol">Felodipine<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">11</td>
+  <td class="num dim">19</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">8 &middot; I</span> <span class="dim">148 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Aurobindo &#183; Carlsbad Technology &#183; Chartwell RX &#183; Glenmark Pharmaceuticals Inc., &#183; Golden State Medical Supply &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Par Health &#183; Rising &#183; Torrent Pharmaceuticals &#183; Westminster Pharmaceuticals &#183; Yiling Pharmaceutical</td>
+</tr>
+<tr>
+  <td class="mol">Fosaprepitant Dimeglumine<div class="sub">Gastroenterology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">25</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">12 &middot; I</span> <span class="dim">70 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Aurobindo &#183; Avenacy &#183; Baxter &#183; Chia Tai Tianqing Pharmaceutical Group Co. &#183; Hetero / Camber &#183; Hikma &#183; Merck Sharp &amp; Dohme &#183; Qilu &#183; Steriscience Specialties Private</td>
+</tr>
+<tr>
+  <td class="mol">Fulvestrant<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">18</td>
+  <td class="num dim">35</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">20 &middot; I</span> <span class="dim">262 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; Amneal &#183; AstraZeneca Pharmaceuticals LP &#183; Athenex &#183; Aurobindo &#183; Avenacy &#183; AVYXA &#183; Chia Tai Tianqing Pharmaceutical Group Co. &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; GLENMARK PHARMACEUTICALS INC., &#183; Hengrui / Meitheal &#183; Hikma &#183; Intas &#183; Nichi-Iko / Sagent &#183; Sandoz &#183; Xiromed &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Gadobutrol<div class="sub">Medical Imaging · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">6</td>
+  <td class="num dim">11</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">70 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Bayer HealthCare Pharmaceuticals &#183; Fresenius Kabi &#183; GE Healthcare &#183; Slate Run Pharmaceuticals &#183; Viwit Pharmaceutical Co. &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Gemfibrozil<div class="sub">Endocrinology/Metabolism · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">13</td>
+  <td class="num dim">30</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">99 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">American Health Packaging &#183; Aurobindo &#183; Chartwell RX &#183; Cipla &#183; Coupler &#183; Exela &#183; Hetero / Camber &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; Rising &#183; Viona Pharmaceuticals Inc &#183; XLCare Pharmaceuticals &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Glyburide<div class="sub">Endocrinology/Metabolism · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">9</td>
+  <td class="num dim">24</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">97 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Aurobindo &#183; Chartwell RX &#183; Coupler &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Modavar Pharmaceuticals &#183; Northwind Health Company &#183; Rising &#183; Teva &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Glycopyrrolate<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">23</td>
+  <td class="num dim">79</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">23 &middot; I</span> <span class="dim">147 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; American Regent &#183; Amneal &#183; Aurobindo &#183; BE Pharmaceuticals &#183; Caplin Steriles &#183; Civica &#183; Endo &#183; Exela &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hikma &#183; Intas &#183; Jvet Pharmaceuticals &#183; Lifestar Pharma &#183; Nichi-Iko / Sagent &#183; Nivagen &#183; Piramal &#183; Sandoz &#183; Solco Healthcare &#183; Somerset &#183; Xiromed</td>
+</tr>
+<tr>
+  <td class="mol">Haloperidol Decanoate<div class="sub">Psychiatry · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">12</td>
+  <td class="num dim">20</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">117 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Armas &#183; Caplin Steriles &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hikma &#183; Lifestar Pharma &#183; Nichi-Iko / Sagent &#183; Patriot Pharmaceuticals &#183; Somerset &#183; Viatris &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Hydrocortisone Acetate<div class="sub">Analgesia/Addiction, Other · Suppository</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">12</td>
+  <td class="num dim">66</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">29 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">AARNA &#183; APNAR PHARMA LP &#183; Cosette Pharmaceuticals &#183; Golden State Medical Supply &#183; Laser Pharmaceuticals &#183; Nivagen &#183; Padagis &#183; Patrin Pharma &#183; QUAGEN PHARMACEUTICALS &#183; Rising &#183; Salix Pharmaceuticals, Inc &#183; Westminster Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Hydroxychloroquine Sulfate<div class="sub">Anti-Infective, Other, Rheumatology · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">16</td>
+  <td class="num dim">41</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">171 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advanz Pharma (US) &#183; American Health Packaging &#183; Amneal &#183; ANI Pharmaceuticals &#183; Aurobindo &#183; Coupler &#183; Creekwood Pharmaceuticals &#183; Dr. Reddy&#39;s &#183; Intas &#183; Ipca Laboratories &#183; Laurus Labs &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Quallent Pharmaceuticals Health &#183; Rising &#183; Sun Pharmaceutical &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Icosapent Ethyl<div class="sub">Cardiovascular · Capsule</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">16</td>
+  <td class="num dim">29</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">11 &middot; I</span> <span class="dim">151 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amarin Pharma &#183; American Health Packaging &#183; Amneal &#183; Apotex &#183; Aurobindo &#183; Dr. Reddy&#39;s &#183; EPIC PHARMA &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Hikma &#183; Qilu &#183; Softgel Healthcare Private &#183; Teva &#183; Vitruvias Therapeutics &#183; XLCare Pharmaceuticals &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Irinotecan Hydrochloride<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">11</td>
+  <td class="num dim">23</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">11 &middot; I</span> <span class="dim">152 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Apotex &#183; Aurobindo &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hikma &#183; Ipsen Biopharmaceuticals &#183; Pfizer &#183; Qilu &#183; Teva &#183; Viatris &#183; Xiromed</td>
+</tr>
+<tr>
+  <td class="mol">Iron Sucrose<div class="sub">Hematology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">23</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">57 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">American Regent &#183; Fresenius Medical Care Holdings &#183; International Medication Systems, &#183; Sandoz &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Itraconazole<div class="sub">Anti-Infective, Other · Capsule</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">8</td>
+  <td class="num dim">34</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">48 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; American Health Packaging &#183; Amneal &#183; Ascend Laboratories &#183; Mayne Pharma Commercial &#183; Patriot Pharmaceuticals &#183; Rising &#183; Torrent Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Ivermectin<div class="sub">Anti-Infective · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">8</td>
+  <td class="num dim">62</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">59 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advagen Pharma Ltd &#183; Ajanta Pharma &#183; Dr. Reddy&#39;s &#183; Edenbridge Pharmaceuticals LLC. &#183; EPIC PHARMA &#183; Merck Sharp &amp; Dohme &#183; Viona Pharmaceuticals Inc &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Lamivudine<div class="sub">Antiviral · Oral Solution, Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">20</td>
+  <td class="num dim">38</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">144 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">American Health Packaging &#183; Apotex &#183; Aurobindo &#183; Chartwell Govermental &amp; Specialty RX, LLC. &#183; Chartwell RX &#183; Cipla &#183; Coupler &#183; Exela &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Ingenus Pharmaceuticals &#183; Laurus Labs &#183; Lupin &#183; Macleods Pharmaceuticals &#183; Merck Sharp &amp; Dohme &#183; Rising &#183; Strides Pharma Science &#183; Viatris &#183; ViiV Healthcare Company &#183; XLCare Pharmaceuticals, Inc</td>
+</tr>
+<tr>
+  <td class="mol">Lamotrigine<div class="sub">Neurology · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">30</td>
+  <td class="num dim">68</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">16 &middot; I</span> <span class="dim">309 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advagen Pharma &#183; Advanced Rx Pharmacy of Tennessee &#183; Ajanta Pharma &#183; Alembic Pharmaceuticals &#183; American Health Packaging &#183; Amneal &#183; Ascend Laboratories &#183; Aurobindo &#183; Coupler &#183; Direct_rx &#183; Dr. Reddy&#39;s &#183; GlaxoSmithKline &#183; Glenmark Pharmaceuticals Inc., &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Jubilant Cadista Pharmaceuticals &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Nordic Pharma &#183; Northwind Health Company &#183; OWP Pharmaceuticals &#183; Par Health &#183; Quallent Pharmaceuticals Health &#183; Rising &#183; ScieGen Pharmaceuticals &#183; Sun Pharmaceutical &#183; Teva &#183; Torrent Pharmaceuticals &#183; Unichem Pharmaceuticals (USA) &#183; Yiling Pharmaceutical &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Leflunomide<div class="sub">Rheumatology · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">26</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">101 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; Apotex &#183; Aurobindo &#183; Burel Pharmaceuticals &#183; Chartwell RX &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; KVK-Tech &#183; Lupin &#183; Sanofi &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Lincomycin Hydrochloride<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">9</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">32 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Gland Pharma &#183; Nichi-Iko / Sagent &#183; PAI Holdings, LLC dba PAI Pharma &#183; Viatris &#183; XGen Pharmaceuticals DJB</td>
+</tr>
+<tr>
+  <td class="mol">Medroxyprogesterone Acetate<div class="sub">Urology · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">6</td>
+  <td class="num dim">37</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">73 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">American Health Packaging &#183; Coupler &#183; Northwind Health Company &#183; Pfizer &#183; Teva &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Mesalamine<div class="sub">Gastroenterology · Capsule, Extended Release</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">15</td>
+  <td class="num dim">58</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">200 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; American Health Packaging &#183; Ascend Laboratories &#183; Aurobindo &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Ingenus Pharmaceuticals &#183; Salix Pharmaceuticals &#183; Sandoz &#183; Sun Pharmaceutical &#183; Takeda &#183; Teva &#183; Upsher-Smith &#183; Viatris &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Metformin Hydrochloride<div class="sub">Endocrinology/Metabolism · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">69</td>
+  <td class="num dim">124</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">18 &middot; I</span> <span class="dim">399 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">ACI Healthcare &#183; Advanced Rx of Tennessee &#183; AiPing Pharmaceutical &#183; Ajanta Pharma &#183; American Health Packaging &#183; Amneal &#183; Apotex &#183; Ascend Laboratories &#183; AstraZeneca Pharmaceuticals LP &#183; Aurobindo &#183; Boehringer Ingelheim Pharmaceuticals &#183; Calvin Scott &amp; Co. &#183; Chartwell RX &#183; Coupler &#183; Dr. Reddy&#39;s &#183; EPIC PHARMA &#183; GLENMARK PHARMACEUTICALS INC., &#183; Golden State Medical Supply &#183; Granules India Ltd &#183; Granules Pharmaceuticals &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Janssen Pharmaceuticals &#183; Laurus Labs &#183; Leading Pharma &#183; Legacy Pharmaceutical Packaging &#183; Lifestar Pharma &#183; Lifsa Drugs &#183; Lupin &#183; Macleods Pharmaceuticals &#183; MARKSANS PHARMA &#183; Marlex Pharmaceuticals &#183; Merck Sharp &amp; Dohme &#183; Metcure Pharmaceuticals &#183; Method Pharmaceuticals, LLC. &#183; Micro Labs &#183; MSN Laboratories &#183; Mullan Pharmaceutical &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; NuCare Pharmaceuticcals,Inc. &#183; Oceanside Pharmaceuticals &#183; Padagis Israel Pharmaceuticals Ltd &#183; Par Health &#183; Prasco Laboratories &#183; Precision Dose &#183; Preferred Pharmaceutical &#183; PuraCap Laboratories LLC dba Blu Pharmaceuticals &#183; Qingdao BAHEAL Pharmaceutical Co. &#183; QPharma Inc &#183; QPharma,Inc. &#183; Quallent Pharmaceuticals Health &#183; Rising &#183; Sandoz &#183; Santarus &#183; ScieGen Pharmaceuticals &#183; ScieGen Pharmaceuticals Inc &#183; Solco Healthcare US, LLC. &#183; Sun Pharmaceutical &#183; Takeda &#183; Teva &#183; TIME CAP LABORATORIES, INC &#183; Torrent Pharmaceuticals &#183; Unichem Pharmaceuticals (USA) &#183; Unit Dose Solutions &#183; VGYAAN Pharmaceuticals &#183; Viatris &#183; Viona Pharmaceuticals Inc &#183; Westminster Pharmaceuticals &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Metoprolol Succinate<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">25</td>
+  <td class="num dim">60</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">139 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">American Health Packaging &#183; Ascend Laboratories &#183; Cipla &#183; Coupler &#183; Cranbury Pharmaceuticals &#183; Direct_Rx &#183; Dr. Reddy&#39;s &#183; Epic Pharma &#183; Golden State Medical Supply &#183; Granules India Ltd &#183; Granules Pharmaceuticals &#183; Hetero / Camber &#183; Ingenus Pharmaceuticals &#183; Melinta Therapeutics &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; NuCare Pharmaceutcals &#183; Oryza pharmaceuticals &#183; Oryza Pharmaceuticals, Inc &#183; Quallent Pharmaceuticals Health &#183; Slate Run Pharmaceuticals &#183; St Mary&#39;s Medical Park Pharmacy &#183; Teva &#183; Zhejiang Jutai Pharamceutical Co., Ltd &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Nebivolol Hydrochloride<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">12</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">98 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Allergan &#183; Apnar Pharma LP &#183; Chartwell RX &#183; Glenmark Pharmaceuticals Inc., &#183; Unichem Pharmaceuticals (USA)</td>
+</tr>
+<tr>
+  <td class="mol">Neostigmine Methylsulfate<div class="sub">Analgesia/Addiction · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">20</td>
+  <td class="num dim">31</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">24 &middot; I</span> <span class="dim">106 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Amphastar Pharmaceuticals &#183; Aurobindo &#183; BE Pharmaceuticals &#183; Caplin Steriles &#183; Civica &#183; Dr. Reddy&#39;s &#183; Endo &#183; Exela &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Hetero / Camber &#183; Hikma &#183; Indoco Remedies &#183; Par Health &#183; Somerset &#183; Xellia &#183; Xiromed</td>
+</tr>
+<tr>
+  <td class="mol">Nitrofurantoin<div class="sub">Anti-Infective, Other · Oral Suspension</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">9</td>
+  <td class="num dim">59</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">82 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; ANI Pharmaceuticals &#183; Aurobindo &#183; Biocon Pharma Inc &#183; Hetero / Camber &#183; Lupin &#183; Novel Laboratories &#183; Rising &#183; Somerset</td>
+</tr>
+<tr>
+  <td class="mol">Nitroglycerin<div class="sub">Analgesia/Addiction · Ointment</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">7</td>
+  <td class="num dim">50</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Allergan &#183; Cosette Pharmaceuticals &#183; Encube Ethicals &#183; Padagis Israel Pharmaceuticals Ltd &#183; Savage Laboratories a division of Fougera Pharmaceuticals &#183; Solaris Pharma &#183; Trupharma</td>
+</tr>
+<tr>
+  <td class="mol">Oseltamivir Phosphate<div class="sub">Antiviral · Powder, For Suspension</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">9</td>
+  <td class="num dim">55</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">81 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Ajanta Pharma &#183; Alembic Pharmaceuticals &#183; Amneal &#183; Cipla &#183; Exela &#183; HEC Pharm &#183; Lannett Company &#183; Leading Pharma &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Oxaliplatin<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">14</td>
+  <td class="num dim">25</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">15 &middot; I</span> <span class="dim">183 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Apotex &#183; Aurobindo &#183; Baxter &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Intas &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Qilu &#183; Sandoz &#183; Shandong New Time Pharmaceutical Co. &#183; Sun Pharmaceutical &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Pilocarpine Hydrochloride<div class="sub">Ophthalmology · Ophthalmic Solution</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">18</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">22 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Leading Pharma &#183; Orasis Pharmaceuticals &#183; Sandoz &#183; Somerset</td>
+</tr>
+<tr>
+  <td class="mol">Pindolol<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">10</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">47 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">ANI Pharmaceuticals &#183; Marlex Pharmaceuticals &#183; Sun Pharmaceutical &#183; Unichem Pharmaceuticals (USA) &#183; Westminster Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Piperacillin and Tazobactam<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">12</td>
+  <td class="num dim">14</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">64 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Apotex &#183; Armas &#183; Avenacy &#183; B. Braun Medical &#183; Civica &#183; Fresenius Kabi &#183; MILLA PHARMACEUTICALS &#183; ONESOURCE SPECIALTY PHARMA &#183; Pfizer &#183; Sandoz &#183; Shandong Anxin Pharmaceutical Co. &#183; WG Critical Care</td>
+</tr>
+<tr>
+  <td class="mol">Plerixafor<div class="sub">Hematology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">8</td>
+  <td class="num dim">19</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">84 &middot; II</span></td>
+  <td><span class="conf c-high">high</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hetero / Camber &#183; MSN Laboratories &#183; Nichi-Iko / Sagent &#183; Sanofi &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Prazosin Hydrochloride<div class="sub">Cardiovascular · Capsule</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">16</td>
+  <td class="num dim">41</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">96 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; American Health Packaging &#183; ANI Pharmaceuticals &#183; Aurobindo &#183; Biocon Pharma &#183; Coupler &#183; Exela &#183; Granules Pharmaceuticals &#183; Lifestar Pharma &#183; Marlex Pharmaceuticals Inc &#183; MSN Laboratories &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Prasco Laboratories &#183; Teva &#183; Unit Dose Solutions &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Raloxifene Hydrochloride<div class="sub">Endocrinology/Metabolism · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">9</td>
+  <td class="num dim">27</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">114 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Aurobindo &#183; Dr. Reddy&#39;s &#183; Eli Lilly and Company &#183; Exela &#183; Modavar Pharmaceuticals &#183; ScieGen Pharmaceuticals Inc &#183; Teva &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Ramelteon<div class="sub">Psychiatry · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">17</td>
+  <td class="num dim">36</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">107 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advanced Rx of Tennessee &#183; Advanced Rx Pharmacy of Tennessee &#183; American Health Packaging &#183; Aurobindo &#183; Direct_Rx &#183; Golden State Medical Supply &#183; Granules Pharmaceuticals &#183; i3 Pharmaceuticals &#183; Kanchan Healthcare Inc &#183; Marlex Pharmaceuticals &#183; Micro Labs &#183; Takeda &#183; Teva &#183; TruPharma &#183; Upsher-Smith &#183; Xiromed &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Ritonavir<div class="sub">Antiviral · Oral Powder, Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">8</td>
+  <td class="num dim">20</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">60 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">AbbVie &#183; American Health Packaging &#183; Amneal &#183; Aurobindo &#183; Cipla &#183; Hetero / Camber &#183; Laurus Labs &#183; Macleods Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Sodium Oxybate<div class="sub">Psychiatry · Solution</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">5</td>
+  <td class="num dim">13</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">22 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Amneal &#183; Hetero / Camber &#183; Hikma &#183; Jazz Pharmaceuticals &#183; XLCare Pharmaceuticals</td>
+</tr>
+<tr>
+  <td class="mol">Spironolactone<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">19</td>
+  <td class="num dim">57</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">11 &middot; I</span> <span class="dim">200 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advagen Pharma &#183; American Health Packaging &#183; Amneal &#183; Aurobindo &#183; Coupler &#183; Direct_Rx &#183; Hetero / Camber &#183; Intas &#183; Jubilant Cadista Pharmacuticals &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; Oxford Pharmaceuticals &#183; Pfizer &#183; PharmPak &#183; Prasco Laboratories &#183; Rising &#183; Sun Pharmaceutical &#183; Viatris &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Succinylcholine Chloride<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">20</td>
+  <td class="num dim">33</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">17 &middot; I</span> <span class="dim">148 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Aurobindo &#183; Baxter &#183; BE Pharmaceuticals &#183; Civica &#183; Devatis &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Indoco Remedies &#183; Lifestar Pharma &#183; Micro Labs &#183; Nordic Pharma &#183; Pfizer &#183; Piramal &#183; Sandoz &#183; Somerset &#183; STERISCIENCE SPECIALTIES PRIVATE &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Tadalafil<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">34</td>
+  <td class="num dim">90</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">241 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">Actelion Pharmaceuticals &#183; Advanced Rx of Tennessee &#183; Ajanta Pharma &#183; Alembic Pharmaceuticals &#183; Amneal &#183; ANI Pharmaceuticals &#183; Aurobindo &#183; Bostal &#183; Burel Pharmaceuticals &#183; Cipla &#183; Dr. Reddy&#39;s &#183; Eli Lilly and Company &#183; FOURRTS (INDIA) LABORATORIES PRIVATE &#183; HEC Pharm &#183; Hetero / Camber &#183; Intas &#183; Lupin &#183; Macleods Pharmaceuticals &#183; Nivagen &#183; Northwind Health Company &#183; NuCare Pharmaceutical,Inc. &#183; Qilu &#183; Quallent Pharmaceuticals Health &#183; Solco Healthcare &#183; Sun Pharmaceutical &#183; Teva &#183; Torrent Pharmaceuticals &#183; Umedica Laboratories &#183; Unichem Pharmaceuticals (USA) &#183; United Therapeutics &#183; Upsher-Smith &#183; VKT Pharma Private &#183; XLCare Pharmaceuticals &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Travoprost<div class="sub">Ophthalmology · Ophthalmic Solution</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">10</td>
+  <td class="num dim">25</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">73 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Alembic Pharmaceuticals &#183; Apotex &#183; Gland Pharma &#183; GLENMARK PHARMACEUTICALS INC &#183; Golden State Medical Supply &#183; Micro Labs &#183; Nichi-Iko / Sagent &#183; Sandoz &#183; Somerset &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Triamcinolone Acetonide<div class="sub">Ophthalmology · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">13</td>
+  <td class="num dim">114</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">14 &middot; I</span> <span class="dim">124 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Advanced Rx Pharmacy of Tennessee &#183; Alembic Pharmaceuticals &#183; Amneal &#183; Aurobindo &#183; Bausch &amp; Lomb Incorporated &#183; Dr. Reddy&#39;s &#183; E.R. Squibb &amp; Sons, L.L.C. &#183; Harrow Eye &#183; Hikma &#183; Nichi-Iko / Sagent &#183; Novartis Pharmaceuticals &#183; Teva &#183; Viatris</td>
+</tr>
+<tr>
+  <td class="mol">Ursodiol<div class="sub">Other · Capsule</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">16</td>
+  <td class="num dim">40</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">118 &middot; II</span></td>
+  <td><span class="conf c-low">low</span></td>
+  <td class="num">0</td>
+  <td class="parents">American Health Packaging &#183; Amneal &#183; Aurobindo &#183; Chartwell RX &#183; Epic Pharma &#183; FH2 Pharma &#183; Golden State Medical Supply &#183; Intra-Sana Laboratories &#183; Lannett Company &#183; Laurus Labs &#183; Pangea Pharmaceuticals &#183; PuraCap Laboratories &#183; Strides Pharma Science &#183; Teva &#183; VGYAAN Pharmaceuticals &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Vancomycin Hydrochloride<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">21</td>
+  <td class="num dim">50</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">19 &middot; I</span> <span class="dim">235 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Aurobindo &#183; Avenacy &#183; Baxter &#183; Civica &#183; Eurofarma &#183; Fresenius Kabi &#183; Gland Pharma &#183; GLENMARK PHARMACEUTICALS INC., &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Plano Pharmaceuticals &#183; SAMSON MEDICAL TECHNOLOGIES &#183; Slate Run Pharmaceuticals &#183; STERISCIENCE SPECIALTIES PRIVATE &#183; Viatris &#183; Xellia &#183; XGen Pharmaceuticals DJB &#183; Zhejiang Novus Pharma Co.</td>
+</tr>
+<tr>
+  <td class="mol">Vigabatrin<div class="sub">Neurology · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">8</td>
+  <td class="num dim">24</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">100 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">Aurobindo &#183; Carnegie Pharmaceuticals &#183; Dr. Reddy&#39;s &#183; Edenbridge Pharmaceuticals LLC. &#183; Lundbeck Pharmaceuticals &#183; Teva &#183; Upsher-Smith &#183; Zydus</td>
+</tr>
+<tr>
+  <td class="mol">Warfarin Sodium<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-div">Diversified</span></td>
+  <td class="num">7</td>
+  <td class="num dim">20</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">87 &middot; II</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">0</td>
+  <td class="parents">American Health Packaging &#183; Direct_Rx &#183; Golden State Medical Supply &#183; Northwind Health Company &#183; Sun Pharmaceutical &#183; Teva &#183; Upsher-Smith</td>
+</tr>
+<tr>
+  <td class="mol">Amino Acid<div class="sub">Gastroenterology · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">16</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Cefotaxime Sodium<div class="sub">Anti-Infective, Pediatric · Powder, For Solution</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">1</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">6</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Cromolyn Sodium<div class="sub">Pulmonary/Allergy · Concentrate</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">26</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">6</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Methylphenidate<div class="sub">Psychiatry · Film, Extended Release</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">60</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">4</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Streptozocin<div class="sub">Oncology · Powder, For Solution</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">2</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Echothiophate Iodide<div class="sub">Ophthalmology · Ophthalmic Solution</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">1</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate<div class="sub">Psychiatry · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Aprepitant Oral Powder for Suspension<div class="sub">Gastroenterology · </div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Bupivacaine Hydrochloride, Epinephrine Bitartrate<div class="sub">Anesthesia · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Calcium Chloride; Dextrose; Magnesium Chloride; Sodium Chloride; Sodium Lactate Intraperitoneal<div class="sub">Renal · Solution</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Cefazolin in Dextrose<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Ciprofloxacin Hydrochloride and Hydrocortisone Otic Suspension/Drops<div class="sub">Anti-Infective · </div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Clindamycin Palmitate Hydrochloride<div class="sub">Anti-Infective · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">11</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Conivaptan Hydrochloride<div class="sub">Cardiovascular · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Crinecerfont<div class="sub">Endocrinology/Metabolism · Capsule</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">2</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Desflurane Liquid for Inhalation<div class="sub">Anesthesia · </div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Diclofenac Sodium Tablet, Delayed Release<div class="sub">Musculoskeletal, Rheumatology · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Donepezil Hydrochloride; Memantine Hydrochloride<div class="sub">Neurology · Capsule, Extended Release</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Doxycycline Hyclate Tablet, Delayed Release<div class="sub">Anti-Infective · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Doxylamine Succinate and Pyridoxine Hydrochloride Tablet, Delayed Release<div class="sub">Other · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Epinephrine Bitartrate, Lidocaine Hydrochloride<div class="sub">Anesthesia, Pediatric · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Felodipine Tablet, Film Coated, Extended Release<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Fluticasone Propionate and Salmeterol Xinafoate Aerosol, Metered<div class="sub">Pulmonary/Allergy · </div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Glycerol Phenylbutyrate Oral Liquid<div class="sub">Inborn Errors · </div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Insulin Lispro Protamine and Insulin Lispro<div class="sub">Endocrinology/Metabolism · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Ivabradine Hydrochloride<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">6</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Maraviroc<div class="sub">Antiviral · Solution</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">15</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Melphalan Hydrochloride<div class="sub">Oncology · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">25</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Molnupiravir<div class="sub">Antiviral · Capsule</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">11</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Mycophenolate Mofetil Injectable<div class="sub">Transplant · </div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Peritoneal Dialysis<div class="sub">Renal · Solution</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Podophyllum Resin Topical Tincture<div class="sub">Dermatology · </div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Polyethylene glycol 3350, Sodium Ascorbate, Sodium Sulfate Anhydrous, Ascorbic Acid, Sodium Chloride, and Potassium Chloride<div class="sub">Gastroenterology · Oral Solution</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Quinapril/Hydrochlorothiazide<div class="sub">Cardiovascular · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Riboflavin 5-phosphate<div class="sub">Ophthalmology · Ophthalmic Solution</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">15</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Rifapentine Tablet, Film Coated<div class="sub">Anti-Infective · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Rivaroxaban For Suspension<div class="sub">Hematology · </div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Rivastigmine<div class="sub">Neurology · Film, Extended Release</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">30</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Tazemetostat Hydrobromide<div class="sub">Oncology · Tablet</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">1</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+<tr>
+  <td class="mol">Technetium TC-99M Pyrophosphate Kit<div class="sub">Medical Imaging · Injection</div></td>
+  <td><span class="band b-unres">Unresolved</span></td>
+  <td class="num">0</td>
+  <td class="num dim">0</td>
+  <td class="num"><span class="dim">—</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-unresolved">unresolved</span></td>
+  <td class="num">0</td>
+  <td class="parents">—</td>
+</tr>
+</tbody></table></div>
+
+<h2>Plant dependency</h2>
+<p class="lede" style="font-size:14px">Which physical establishments the shortage supply actually runs through,
+resolved via <code>NDC &rarr; SPL set_id &rarr; DailyMed establishment records</code>, counting only sites with a
+<strong>MANUFACTURE</strong> or <strong>API MANUFACTURE</strong> operation. Sites that only pack, label or
+relabel are excluded. <em>This is the view that does not otherwise exist publicly.</em></p>
+<div class="note">
+<strong>Labeler is not manufacturer — worked example</strong>
+Hospira's carboplatin injection, a current US shortage drug, is labelled by
+<strong>Hospira, Inc.</strong> of Lake Forest, Illinois and manufactured at
+<strong>Hospira Australia Pty Ltd</strong>, DUNS 758967652. Reading the labeler name tells you
+nothing about where the supply physically comes from, or what else depends on the same plant.
+</div>
+<div class="scroll" style="max-height:460px">
+<table><thead><tr><th>Establishment</th><th class="num">Shortage molecules</th><th>Role</th><th>Molecules</th></tr></thead>
+<tbody><tr><td class="mol">Zydus Pharmaceuticals USA Inc.<div class="sub">DUNS 156861945</div></td>
+<td class="num">6</td><td><span class="band b-single">chokepoint</span></td>
+<td class="parents">Clindamycin Phosphate &#183; Emtricitabine &#183; Fluocinonide &#183; Ivabradine &#183; Leuprolide Acetate &#183; Promethazine Hydrochloride</td></tr>
+<tr><td class="mol">Epic Pharma, LLC<div class="sub">DUNS 827915443</div></td>
+<td class="num">3</td><td><span class="band b-single">chokepoint</span></td>
+<td class="parents">Aspirin &#183; Demeclocycline Hydrochloride &#183; Meperidine Hydrochloride</td></tr>
+<tr><td class="mol">QUAGEN PHARMACEUTICALS LLC<div class="sub">DUNS 073645339</div></td>
+<td class="num">3</td><td><span class="band b-single">chokepoint</span></td>
+<td class="parents">Benztropine Mesylate &#183; Fluocinonide &#183; Promethazine Hydrochloride</td></tr>
+<tr><td class="mol">Apotheca Company<div class="sub">DUNS 844330915</div></td>
+<td class="num">2</td><td><span class="band b-conc">shared</span></td>
+<td class="parents">Dopamine Hydrochloride &#183; Progesterone</td></tr>
+<tr><td class="mol">Aurobindo Pharma Limited<div class="sub">DUNS 650082092</div></td>
+<td class="num">2</td><td><span class="band b-conc">shared</span></td>
+<td class="parents">Abacavir Sulfate &#183; Emtricitabine</td></tr>
+<tr><td class="mol">Cosette Pharmaceuticals, Inc.<div class="sub">DUNS 116918230</div></td>
+<td class="num">2</td><td><span class="band b-conc">shared</span></td>
+<td class="parents">Fluocinonide &#183; Promethazine Hydrochloride</td></tr>
+<tr><td class="mol">Hikma Pharmaceuticals USA Inc.<div class="sub">DUNS 001230762</div></td>
+<td class="num">2</td><td><span class="band b-conc">shared</span></td>
+<td class="parents">Promethazine Hydrochloride &#183; Valproate Sodium</td></tr>
+<tr><td class="mol">Xiromed Pharma Espa&#241;a, S.L<div class="sub">DUNS 468835741</div></td>
+<td class="num">2</td><td><span class="band b-conc">shared</span></td>
+<td class="parents">Fluocinonide &#183; Progesterone</td></tr>
+<tr><td class="mol">Zydus Lifesciences Limited<div class="sub">DUNS 918596198</div></td>
+<td class="num">2</td><td><span class="band b-conc">shared</span></td>
+<td class="parents">Clindamycin Phosphate &#183; Promethazine Hydrochloride</td></tr>
+<tr><td class="mol">Zydus Lifesciences Limited<div class="sub">DUNS 650650802</div></td>
+<td class="num">2</td><td><span class="band b-conc">shared</span></td>
+<td class="parents">Clindamycin Phosphate &#183; Fluocinonide</td></tr>
+<tr><td class="mol">ABHAI, LLC.<div class="sub">DUNS 079385868</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Desmopressin Acetate</td></tr>
+<tr><td class="mol">Advance Pharmaceutical Inc.<div class="sub">DUNS 078301063</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">Advanced Rx LLC<div class="sub">DUNS 042795108</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">Alembic Pharmaceuticals Limited<div class="sub">DUNS 650574663</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Clindamycin Phosphate</td></tr>
+<tr><td class="mol">Apotex Inc<div class="sub">DUNS 209429182</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Desmopressin Acetate</td></tr>
+<tr><td class="mol">Aurohealth LLC<div class="sub">DUNS 078728447</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">AVET LIFESCIENCES PRIVATE LIMITED<div class="sub">DUNS 853181664</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Pentamidine Isethionate</td></tr>
+<tr><td class="mol">Bi-Mart<div class="sub">DUNS 027630078</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">Bionpharma Inc.<div class="sub">DUNS 079637826</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Ivabradine</td></tr>
+<tr><td class="mol">Boiron, Inc.<div class="sub">DUNS 014892269</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Activated Charcoal</td></tr>
+<tr><td class="mol">Carnegie Pharmaceuticals, LLC<div class="sub">DUNS 079839141</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Clindamycin Phosphate</td></tr>
+<tr><td class="mol">Cipla Patalganga<div class="sub">DUNS 916940208</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Emtricitabine</td></tr>
+<tr><td class="mol">Cipla USA Inc.<div class="sub">DUNS 078719707</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Emtricitabine</td></tr>
+<tr><td class="mol">Elite Laboratories,  Inc.<div class="sub">DUNS 785398728</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Methotrexate Sodium</td></tr>
+<tr><td class="mol">Elysium Pharmaceuticals Ltd<div class="sub">DUNS 915664486</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">Encube Ethicals Private Limited<div class="sub">DUNS 915834105</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Clindamycin Phosphate</td></tr>
+<tr><td class="mol">Eton Pharmaceuticals, Inc.<div class="sub">DUNS 080870465</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Desmopressin Acetate</td></tr>
+<tr><td class="mol">Exelan Pharmaceuticals, Inc.<div class="sub">DUNS 967795266</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Emtricitabine</td></tr>
+<tr><td class="mol">Genentech, Inc.<div class="sub">DUNS 080129000</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Alteplase</td></tr>
+<tr><td class="mol">Guerbet LLC<div class="sub">DUNS 037876096</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Gadoterate Meglumine</td></tr>
+<tr><td class="mol">Hainan Poly Pharm. Co., Ltd.<div class="sub">DUNS 654561638</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Gadoterate Meglumine</td></tr>
+<tr><td class="mol">HART Health<div class="sub">DUNS 069560969</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">Health Pharma USA, LLC<div class="sub">DUNS 080804485</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">Heritage Pharma Labs Inc. d/b/a Avet Pharmaceuticals Labs Inc.<div class="sub">DUNS 189630168</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Desmopressin Acetate</td></tr>
+<tr><td class="mol">HHH Pharmaceuticals<div class="sub">DUNS 144848997</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">Hi-Tech Nutraceuticals, LLC<div class="sub">DUNS 606221443</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Aspirin</td></tr>
+<tr><td class="mol">Homeocare Laboratories<div class="sub">DUNS 088248828</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Activated Charcoal</td></tr>
+<tr><td class="mol">Jiangsu Hengrui Pharmaceuticals Co., Ltd.<div class="sub">DUNS 654147255</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Gadoterate Meglumine</td></tr>
+<tr><td class="mol">Journey Medical Corporation<div class="sub">DUNS 079640860</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Sulconazole Nitrate</td></tr>
+<tr><td class="mol">KVK-Tech, Inc.<div class="sub">DUNS 173360061</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Promethazine Hydrochloride</td></tr></tbody></table></div>
+
+<div class="cols">
+<div><h2>Most-affected companies</h2>
+<table><thead><tr><th>Company</th><th class="num">Records</th><th class="num">Share</th></tr></thead>
+<tbody><tr><td>Hospira, Inc., a Pfizer Company</td><td class="num">205</td><td class="num dim">12.8%</td></tr>
+<tr><td>Fresenius Kabi USA, LLC</td><td class="num">183</td><td class="num dim">11.5%</td></tr>
+<tr><td>Hikma Pharmaceuticals USA, Inc.</td><td class="num">98</td><td class="num dim">6.1%</td></tr>
+<tr><td>Teva Pharmaceuticals USA, Inc.</td><td class="num">81</td><td class="num dim">5.1%</td></tr>
+<tr><td>Baxter Healthcare</td><td class="num">72</td><td class="num dim">4.5%</td></tr>
+<tr><td>Eugia US LLC</td><td class="num">42</td><td class="num dim">2.6%</td></tr>
+<tr><td>Sanofi-Aventis U.S. LLC</td><td class="num">42</td><td class="num dim">2.6%</td></tr>
+<tr><td>Pfizer Inc.</td><td class="num">36</td><td class="num dim">2.3%</td></tr>
+<tr><td>Upsher-Smith Laboratories, LLC</td><td class="num">27</td><td class="num dim">1.7%</td></tr>
+<tr><td>Accord Healthcare Inc.</td><td class="num">26</td><td class="num dim">1.6%</td></tr></tbody></table></div>
+<div><h2>Therapeutic category</h2>
+<table><thead><tr><th>Category</th><th class="num">Records</th></tr></thead>
+<tbody><tr><td>{Analgesia/Addiction}</td><td class="num">1597</td></tr></tbody></table></div>
+</div>
+
+<h2>What this cannot tell you</h2>
+<div class="note">
+<strong>Known limits of this build, stated rather than hidden</strong>
+<ul>
+<li><strong>Establishment coverage is partial, and that is a property of the source.</strong>
+Manufacturing sites are read from SPL documents, but many SPLs name only a packager or
+relabeler and never disclose who made the drug. Across the documents fetched here the
+commonest declared operations were <code>repack</code> and <code>RELABEL</code>, not
+<code>manufacture</code>. Where no site is shown, the data did not say — not that the
+supply is diverse.</li>
+<li><strong>Plant resolution covers the concentrated bands only</strong>
+(Single supplier, Two suppliers, Concentrated), not all 205 molecules. Running it
+across everything is a matter of time, not technique.</li>
+<li><strong>FDA inspection classifications are missing, and could not be obtained.</strong>
+An Official Action Indicated finding at a plant is the strongest public predictor of a supply
+interruption, but FDA's Data Dashboard API requires credentials from its OII Unified Logon and
+its bulk download is a session-bound Qlik export. Recalls are used instead: they are a real
+signal but a <em>downstream</em> one, visible after a problem rather than before it.</li>
+<li><strong>Recall counts are per corporate parent, not per plant or per product.</strong>
+A Class I recall against a parent does not mean this molecule was recalled.</li>
+<li><strong>Corporate parent mapping is curated judgment</strong>, held in
+<code>reference/labeler-rules.json</code>. Only 24
+of 205 molecules resolve with every labeler matched to a known parent; treat
+<code>low</code> rows as unverified.</li>
+<li><strong>40 molecules are unresolved</strong>,
+mostly multi-ingredient combination products whose shortage name has no clean NDC equivalent.
+They are shown rather than dropped.</li>
+<li><strong>Route is not filtered.</strong> An ophthalmic ointment shortage matches all ointments,
+so topical products can inflate the count. Bacitracin is the clearest case in this run.</li>
+<li><strong>Salt names split molecules.</strong> <code>Methylphenidate</code> and
+<code>Methylphenidate Hydrochloride</code> are counted separately, as FDA reports them.</li>
+<li><strong>Oral solids are matched loosely</strong> on the form noun, so extended- and
+immediate-release products are not distinguished.</li>
+<li><strong>A shortage record is a report</strong> filed by a company under a reporting duty,
+not a measurement of what is on a shelf.</li>
+</ul>
+</div>
+
+<footer>
+Source data: openFDA, US Food and Drug Administration. Shortage dataset last updated
+2026-12-04; retrieved 2026-12-06. No API key, contact details or
+patient data are used. Reproduce with <code>Get-Shortages.ps1</code>,
+<code>Resolve-Suppliers.ps1</code>, <code>Build-Report.ps1</code>.
+</footer>
+</div></body></html>
