@@ -56,7 +56,7 @@ color:var(--dim);font-size:12.5px}
 
 <h1>ShortWatch</h1>
 <p class="lede">Supply exposure behind every drug currently in shortage in the United States.</p>
-<p class="meta">Built 2026-12-06 from openFDA <code>drug/shortages</code> (dataset updated 2026-12-04)
+<p class="meta">Built 2026-12-07 from openFDA <code>drug/shortages</code> (dataset updated 2026-12-04)
 and <code>drug/ndc</code>. 1597 shortage records · 205 molecules · labeler rules v2026-12-06</p>
 
 <div class="grid">
@@ -65,9 +65,9 @@ and <code>drug/ndc</code>. 1597 shortage records · 205 molecules · labeler rul
   <div class="kpi"><div class="v">989</div><div class="l">injectable records (62% of all)</div></div>
   <div class="kpi"><div class="v">40%</div><div class="l">of all records from just 5 companies</div></div>
   <div class="kpi"><div class="v">126</div><div class="l">distinct companies in total</div></div>
-  <div class="kpi"><div class="v">31</div><div class="l">molecules resolving to a single supplier</div></div>
-  <div class="kpi"><div class="v">68</div><div class="l">manufacturing plants identified by name and DUNS</div></div>
-  <div class="kpi"><div class="v">13</div><div class="l">molecules traced to a single plant</div></div>
+  <div class="kpi"><div class="v">32</div><div class="l">molecules resolving to a single supplier</div></div>
+  <div class="kpi"><div class="v">15</div><div class="l">manufacturing plants identified by name and DUNS</div></div>
+  <div class="kpi"><div class="v">11</div><div class="l">molecules traced to a single plant</div></div>
 </div>
 
 <div class="note">
@@ -80,18 +80,18 @@ A band is a <em>review priority, not a verdict</em>.
 
 <h2>Supply concentration</h2>
 <p class="lede" style="font-size:14px">Independent corporate suppliers per molecule, after removing repackagers,
-private labels, bulk ingredient listings, expired listings, and non-matching dosage forms,
-then collapsing legal entities to corporate parents.</p>
+private labels, bulk ingredient listings, expired listings, and products whose dosage form and
+route do not match the shortage, then collapsing legal entities to corporate parents.</p>
 <table><thead><tr><th>Band</th><th class="num">Molecules</th><th class="num">Share</th></tr></thead>
-<tbody><tr><td>Single supplier</td><td class="num">31</td><td class="num dim">15.1%</td></tr>
+<tbody><tr><td>Single supplier</td><td class="num">32</td><td class="num dim">15.6%</td></tr>
 <tr><td>Two suppliers</td><td class="num">13</td><td class="num dim">6.3%</td></tr>
 <tr><td>Concentrated</td><td class="num">19</td><td class="num dim">9.3%</td></tr>
-<tr><td>Diversified</td><td class="num">102</td><td class="num dim">49.8%</td></tr>
+<tr><td>Diversified</td><td class="num">101</td><td class="num dim">49.3%</td></tr>
 <tr><td>Unresolved</td><td class="num">40</td><td class="num dim">19.5%</td></tr></tbody></table>
 
 <div class="note">
 <strong>Why the raw labeler count is not the answer</strong>
-Counting NDC labelers directly overstates supply diversity by 22.5
+Counting NDC labelers directly overstates supply diversity by 23.2
 entries per molecule on average. Three examples found in this run:
 <ul>
 <li><strong>Lidocaine hydrochloride</strong> returns 609 NDC products, but only 222 are injections —
@@ -130,7 +130,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">8</td>
-  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">packager only</span></td>
   <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">34 &middot; II</span></td>
   <td><span class="conf c-high">high</span></td>
   <td class="num">15</td>
@@ -174,7 +174,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">14</td>
-  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">packager only</span></td>
   <td class="num"><span class="dim">none</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">4</td>
@@ -201,6 +201,17 @@ product. They add no manufacturing capacity.</li>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">2</td>
   <td class="parents">Genzyme</td>
+</tr>
+<tr>
+  <td class="mol">Bacitracin<div class="sub">Anti-Infective, Ophthalmology · Ophthalmic Ointment</div></td>
+  <td><span class="band b-single">Single supplier</span></td>
+  <td class="num">1</td>
+  <td class="num dim">161</td>
+  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">none</span></td>
+  <td><span class="conf c-medium">medium</span></td>
+  <td class="num">1</td>
+  <td class="parents">Bausch &amp; Lomb Incorporated</td>
 </tr>
 <tr>
   <td class="mol">Isocarboxazid<div class="sub">Psychiatry · Tablet</div></td>
@@ -240,7 +251,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">16</td>
-  <td class="num">3</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
   <td class="num"><span class="dim">3 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -262,7 +273,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">263</td>
-  <td class="num">17</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
   <td class="num"><span class="dim">3 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -273,7 +284,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">2</td>
-  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">not disclosed</span></td>
   <td class="num"><span class="dim">3 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -350,7 +361,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">2</td>
-  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">not disclosed</span></td>
   <td class="num"><span class="dim">none</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -361,7 +372,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">19</td>
-  <td class="num">2</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
   <td class="num"><span class="dim">none</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -427,7 +438,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">90</td>
-  <td class="num">5</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
   <td class="num"><span class="dim">none</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -438,7 +449,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-single">Single supplier</span></td>
   <td class="num">1</td>
   <td class="num dim">49</td>
-  <td class="num"><span class="dim">packager only</span></td>
+  <td class="num"><span class="dim">not disclosed</span></td>
   <td class="num"><span class="dim">none</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -460,7 +471,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-two">Two suppliers</span></td>
   <td class="num">2</td>
   <td class="num dim">59</td>
-  <td class="num">7</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
   <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">9 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">10</td>
@@ -471,7 +482,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-two">Two suppliers</span></td>
   <td class="num">2</td>
   <td class="num dim">8</td>
-  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">packager only</span></td>
   <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">21 &middot; II</span></td>
   <td><span class="conf c-high">high</span></td>
   <td class="num">6</td>
@@ -482,8 +493,8 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-two">Two suppliers</span></td>
   <td class="num">2</td>
   <td class="num dim">34</td>
-  <td class="num">4</td>
-  <td class="num"><span class="dim">15 &middot; II</span></td>
+  <td class="num"><span class="dim">not disclosed</span></td>
+  <td class="num"><span class="dim">11 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">4</td>
   <td class="parents">Apotex &#183; Ferring Pharmaceuticals</td>
@@ -570,7 +581,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-two">Two suppliers</span></td>
   <td class="num">2</td>
   <td class="num dim">4</td>
-  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">packager only</span></td>
   <td class="num"><span class="dim">none</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
@@ -603,7 +614,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-conc">Concentrated</span></td>
   <td class="num">3</td>
   <td class="num dim">52</td>
-  <td class="num">8</td>
+  <td class="num"><span class="dim">packager only</span></td>
   <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">55 &middot; II</span></td>
   <td><span class="conf c-high">high</span></td>
   <td class="num">17</td>
@@ -614,7 +625,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-conc">Concentrated</span></td>
   <td class="num">3</td>
   <td class="num dim">17</td>
-  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">packager only</span></td>
   <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">44 &middot; II</span></td>
   <td><span class="conf c-high">high</span></td>
   <td class="num">11</td>
@@ -636,7 +647,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-conc">Concentrated</span></td>
   <td class="num">4</td>
   <td class="num dim">8</td>
-  <td class="num"><span class="band b-single">1 plant</span></td>
+  <td class="num"><span class="dim">packager only</span></td>
   <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">67 &middot; II</span></td>
   <td><span class="conf c-high">high</span></td>
   <td class="num">8</td>
@@ -680,7 +691,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-conc">Concentrated</span></td>
   <td class="num">4</td>
   <td class="num dim">29</td>
-  <td class="num">2</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
   <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">77 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -702,7 +713,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-conc">Concentrated</span></td>
   <td class="num">3</td>
   <td class="num dim">43</td>
-  <td class="num">8</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
   <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">43 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -713,7 +724,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-conc">Concentrated</span></td>
   <td class="num">3</td>
   <td class="num dim">31</td>
-  <td class="num">7</td>
+  <td class="num"><span class="band b-single">1 plant</span></td>
   <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">73 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -736,7 +747,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">4</td>
   <td class="num dim">9</td>
   <td class="num">2</td>
-  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">111 &middot; II</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">109 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">Amneal &#183; Glenmark Pharmaceuticals Inc., &#183; Ingenus Pharmaceuticals &#183; Leading Pharma</td>
@@ -768,7 +779,7 @@ product. They add no manufacturing capacity.</li>
   <td><span class="band b-conc">Concentrated</span></td>
   <td class="num">3</td>
   <td class="num dim">29</td>
-  <td class="num">3</td>
+  <td class="num"><span class="dim">not disclosed</span></td>
   <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">1 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
@@ -813,7 +824,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">16</td>
   <td class="num dim">27</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">117 &middot; II</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">113 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">108</td>
   <td class="parents">Alvogen &#183; American Health Packaging &#183; Apotex &#183; Elite Laboratories &#183; Granules Pharmaceuticals &#183; Hetero / Camber &#183; Hikma &#183; Lannett Company &#183; MSN Laboratories &#183; Rhodes Pharmaceuticals &#183; Sandoz &#183; Solco Healthcare US,LLC &#183; SpecGx &#183; Sun Pharmaceutical &#183; Takeda &#183; Teva</td>
@@ -868,7 +879,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">16</td>
   <td class="num dim">32</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">19 &middot; I</span> <span class="dim">239 &middot; II</span></td>
+  <td class="num"><span class="band b-single">19 &middot; I</span> <span class="dim">237 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">49</td>
   <td class="parents">Amneal &#183; Anthea Pharma Private &#183; Armas &#183; Aurobindo &#183; Baxter &#183; Caplin Steriles &#183; Civica &#183; Fresenius Kabi &#183; Gland Pharma &#183; Glenmark Pharmaceuticals Inc., &#183; Hengrui / Meitheal &#183; Hikma &#183; Nichi-Iko / Sagent &#183; SOLA Pharmaceuticals &#183; Somerset &#183; Viatris</td>
@@ -879,7 +890,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">24</td>
   <td class="num dim">51</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">204 &middot; II</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">201 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">34</td>
   <td class="parents">American Health Packaging &#183; Amneal &#183; Ascend Laboratories &#183; Aurolife Pharma &#183; Golden State Medical Supply &#183; Granules Pharmaceuticals &#183; Hetero / Camber &#183; Intas &#183; Janssen Pharmaceuticals &#183; KVK-Tech &#183; Lannett Company &#183; Lupin &#183; NextWave Pharmaceuticals, Inc &#183; Nivagen &#183; Rising &#183; Sandoz &#183; Solco Healthcare US,LLC &#183; SpecGx &#183; Sun Pharmaceutical &#183; Teva &#183; Trigen Laboratories &#183; Vertical Pharmaceuticals &#183; XLCare Pharmaceuticals &#183; XLCare Pharmaceuticals Inc</td>
@@ -912,7 +923,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">11</td>
   <td class="num dim">18</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">145 &middot; II</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">141 &middot; II</span></td>
   <td><span class="conf c-high">high</span></td>
   <td class="num">29</td>
   <td class="parents">Apotex &#183; Aurobindo &#183; AVYXA &#183; BPI Labs &#183; Fresenius Kabi &#183; Gland Pharma &#183; Intas &#183; Natco &#183; Pfizer &#183; Teva &#183; Teyro</td>
@@ -945,7 +956,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">35</td>
   <td class="num dim">76</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">24 &middot; I</span> <span class="dim">376 &middot; II</span></td>
+  <td class="num"><span class="band b-single">24 &middot; I</span> <span class="dim">371 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">25</td>
   <td class="parents">Advanced Rx of Tennessee &#183; Advanced Rx Pharmacy of Tennessee &#183; Ajanta Pharma &#183; Alembic Pharmaceuticals &#183; American Health Packaging &#183; Amerisyn &#183; Amici Pharma &#183; Anthea Pharma Private &#183; ATNAHS PHARMA &#183; Aurobindo &#183; Baxter &#183; Bionpharma &#183; Caplin Steriles &#183; Chartwell RX &#183; Civica &#183; Direct_Rx &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; Gland Pharma &#183; GLENMARK PHARMACEUTICALS INC., &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Hikma &#183; Injecta Medcial &#183; Leading Pharma &#183; Nephron Pharmaceuticals &#183; Nichi-Iko / Sagent &#183; Northwind Health Company &#183; Onesource Specialty Pharma &#183; Pfizer &#183; SOLA Pharmaceuticals &#183; Sun Pharmaceutical &#183; Teva &#183; Viatris &#183; Zydus</td>
@@ -1066,7 +1077,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">15</td>
   <td class="num dim">137</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">18 &middot; I</span> <span class="dim">225 &middot; II</span></td>
+  <td class="num"><span class="band b-single">18 &middot; I</span> <span class="dim">223 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">11</td>
   <td class="parents">Amneal &#183; Anthea Pharma Private &#183; Baxter &#183; Civica &#183; Exela &#183; Fresenius Kabi &#183; Glenmark Pharmaceuticals Inc., &#183; International Medication Systems, &#183; Lukare Medical &#183; Milla Pharmaceuticals &#183; OMNIVIUM PHARMACEUTICALS LLC. &#183; Pfizer &#183; Steriscience Specialties Private &#183; Sun Pharmaceutical &#183; Vantive US Healthcare</td>
@@ -1077,7 +1088,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">18</td>
   <td class="num dim">37</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">16 &middot; I</span> <span class="dim">153 &middot; II</span></td>
+  <td class="num"><span class="band b-single">16 &middot; I</span> <span class="dim">149 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">9</td>
   <td class="parents">Amneal &#183; Apotex &#183; Armas &#183; Aurobindo &#183; Celgene &#183; Civica &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Intas &#183; MSN Laboratories &#183; Panacea Biotec &#183; Pilnova Pharma Inc &#183; Reliance Life Sciences Private &#183; Sandoz &#183; Somerset</td>
@@ -1121,21 +1132,10 @@ product. They add no manufacturing capacity.</li>
   <td class="num">9</td>
   <td class="num dim">49</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">107 &middot; II</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">104 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">2</td>
   <td class="parents">American Health Packaging &#183; ANI Pharmaceuticals &#183; Breckenridge Pharmaceutical &#183; Creekwood Pharmaceuticals &#183; Fresenius Kabi &#183; Golden State Medical Supply &#183; Hikma &#183; Lannett Company &#183; Teva</td>
-</tr>
-<tr>
-  <td class="mol">Bacitracin<div class="sub">Anti-Infective, Ophthalmology · Ophthalmic Ointment</div></td>
-  <td><span class="band b-div">Diversified</span></td>
-  <td class="num">124</td>
-  <td class="num dim">161</td>
-  <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">117 &middot; II</span></td>
-  <td><span class="conf c-low">low</span></td>
-  <td class="num">1</td>
-  <td class="parents">4 Visions &#183; Acme United &#183; Aldermed &#183; ALLIED TRADE LINK &#183; Amazon.com Services &#183; American Sales Company &#183; Amerisource Bergen &#183; AmerisourceBergen &#183; Army &amp; Air Force Exchange Service &#183; ASTONEA LABS &#183; Bausch &amp; Lomb Incorporated &#183; Bellegrove Medical Supply &#183; Bi-Mart &#183; BJWC &#183; Chain Drug Consortium &#183; Chain Drug Marketing Association &#183; CMC Group &#183; Cosette Pharmaceuticals &#183; Cosmuses Cosmetics (Ningbo) Co. &#183; Crane Safety &#183; CVS Pharmacy &#183; CVS PHARMACY, INC &#183; Dabur India &#183; Dealmed Medical Supplies, LLC. &#183; Dolgencorp &#183; Dollar General &#183; Dynarex &#183; Ecolabs Food Safety Specialties &#183; ELIXIR HEALTHCARE USA, LLC. &#183; Encube Ethicals &#183; EVER READY FIRST AID &#183; EVERLIT GLOBAL &#183; FOURSTAR GROUP &#183; Fourstar Group USA, Inc &#183; Fred&#39;s &#183; FRONT PHARMACEUTICAL PLC &#183; FSA Store Inc. (Caring Mills) &#183; GENOMMA LAB &#183; Gentell &#183; Geri-Care Pharmaceuticals &#183; Geri-Care Pharmaceuticals, Corp &#183; Geri-Gentle &#183; H E B &#183; HARRIS TEETER &#183; HART Health &#183; HyVee Inc &#183; Intas &#183; JHK Inc dba American Safety &amp; First Aid &#183; Kenvue Brands &#183; Kroger &#183; Kroger Company &#183; L. Perrigo Company &#183; Lidl &#183; Meijer Distribution Inc &#183; Melaleuca &#183; Nantong Health &amp; Beyond Hygienic Products &#183; Natureplex &#183; New World Imports, Inc &#183; NINGBO TIANBO FIRST AID PRODUCT CO. &#183; NuCare Pharmaceutical &#183; O&amp;M HALYARD &#183; OL PHARMA TECH &#183; OL PHARMA TECH, LLC Drs PHARMACY &#183; OPMX &#183; Orazen Inc &#183; Padagis Israel Pharmaceuticals Ltd &#183; Pharmacy Value Alliance &#183; Pharmadel &#183; Planet (Anhui) Pharmaceutical Co. &#183; Premier Value Alliance LLC. &#183; ProMex &#183; ProStat First Aid, LLC. &#183; Provision Medical &#183; PUBLIX SUPER MARKETS &#183; Publix Super Markets Inc &#183; Randob Labs &#183; Rugby Laboratories &#183; Safetec of America &#183; Safeway &#183; Salado Sales, Inc &#183; Sam&#39;s West Inc &#183; Savvy Care &amp; Cosmetics Pvt. &#183; Sheffield Pharmaceuticals &#183; Shield Line &#183; Shopko Stores Operating Co. &#183; Sion Biotext Medical Ltd &#183; Sled Distribution &#183; STRATEGIC SOURCING SERVICES &#183; STRATUS PHARMACEUTICALS INC &#183; Sun Pharmaceutical &#183; Taisho Pharmaceutical California &#183; Target &#183; The Great Atlantic &amp; Pacific Tea Company &#183; Thompson &#183; Topco Associates &#183; Total Resources International, Inc &#183; Trifecta Pharmaceutical &#183; Trifecta Pharmaceuticals &#183; Trifecta Pharmaceuticals USA LLC. &#183; Trifecta Pharmaceuticals USA, LLC. &#183; Twin Med &#183; UMENDRA LIFE SCIENCES PRIVATE &#183; Unifirst First Aid &#183; Unishield &#183; United Exchange &#183; United Natural Foods, Inc. dba UNFI &#183; Universal Distribution Center &#183; Veridian Healthcare &#183; ViaDerma Distribution &#183; Viaderma Distribution Inc &#183; ViaDerma Distribution, Inc &#183; Vive Health &#183; Wal-Mart Stores &#183; Wal-Mart Stores Inc &#183; Walgreen Company &#183; Walgreens &#183; Walgreens Co. &#183; Walmart &#183; Water-Jel Technologies &#183; WeCare Products &#183; Welly Health PBC &#183; Wildeman Business Group &#183; WinCo Foods &#183; Yiwu Ori-Power Medtech Co.</td>
 </tr>
 <tr>
   <td class="mol">Albuterol Sulfate<div class="sub">Pulmonary/Allergy, Pediatric · Solution</div></td>
@@ -1143,7 +1143,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">13</td>
   <td class="num dim">60</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">142 &middot; II</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">139 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">American Health Packaging &#183; Aurobindo &#183; Chartwell RX &#183; Chartwell RX, LLC. &#183; Cipla &#183; Golden State Medical Supply &#183; Ingenus Pharmaceuticals &#183; Luoxin Aurovitas Pharma (Chengdu) Co. &#183; Nephron Pharmaceuticals &#183; Rising &#183; Ritedose Pharmaceuticals &#183; Sun Pharmaceutical &#183; Viatris</td>
@@ -1198,7 +1198,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">10</td>
   <td class="num dim">23</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">120 &middot; II</span></td>
+  <td class="num"><span class="band b-single">7 &middot; I</span> <span class="dim">116 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Apotex &#183; Aurobindo &#183; AVYXA &#183; Azurity Pharmaceuticals &#183; Baxter &#183; Cephalon &#183; Eagle Pharmaceuticals, Inc &#183; Intas &#183; Slayback Pharma &#183; Teva</td>
@@ -1209,7 +1209,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">12</td>
   <td class="num dim">48</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">171 &middot; II</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">169 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Anthea Pharma Private &#183; Civica &#183; Fresenius Kabi &#183; Gland Pharma &#183; GLENMARK PHARMACEUTICALS INC., &#183; Hetero / Camber &#183; Hikma &#183; Lupin &#183; MSN Laboratories &#183; Mullan Pharmaceutical &#183; Nichi-Iko / Sagent &#183; Qilu</td>
@@ -1220,7 +1220,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">5</td>
   <td class="num dim">60</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="dim">16 &middot; II</span></td>
+  <td class="num"><span class="dim">12 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">ANI Pharmaceuticals &#183; Apotex &#183; Coupler &#183; Takeda &#183; Validus Pharmaceuticals</td>
@@ -1253,7 +1253,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">6</td>
   <td class="num dim">15</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">52 &middot; II</span></td>
+  <td class="num"><span class="band b-single">10 &middot; I</span> <span class="dim">48 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Apotex &#183; Baxter &#183; Pfizer &#183; Qilu &#183; Samson Medical Technologies &#183; Sandoz</td>
@@ -1275,7 +1275,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">16</td>
   <td class="num dim">45</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">223 &middot; II</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">218 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">Advanced Rx of Tennessee &#183; American Health Packaging &#183; Amneal &#183; Aurobindo &#183; Brisk Pharmaceuticals &#183; Chartwell RX &#183; Coupler &#183; GLENMARK PHARMACEUTICALS INC., &#183; Golden State Medical Supply &#183; HAWAII REPACK &#183; Micro Labs &#183; Northwind Health Company &#183; Sun Pharmaceutical &#183; Unit Dose Solutions &#183; VERITYRX &#183; Viatris</td>
@@ -1297,7 +1297,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">10</td>
   <td class="num dim">43</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">86 &middot; II</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">82 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">AbbVie &#183; American Health Packaging &#183; Apotex &#183; Aurobindo &#183; Dr. Reddy&#39;s &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Novartis Pharmaceuticals &#183; Qilu &#183; Strides Pharma Science &#183; Teva</td>
@@ -1319,7 +1319,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">23</td>
   <td class="num dim">37</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">24 &middot; I</span> <span class="dim">199 &middot; II</span></td>
+  <td class="num"><span class="band b-single">24 &middot; I</span> <span class="dim">195 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Apotex &#183; Aspiro Pharma &#183; Aurobindo &#183; Baxter &#183; BE Pharmaceuticals &#183; Biocon Pharma &#183; Civica &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; Hainan Poly Pharm., Co. &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Intas &#183; MAIA Pharmaceuticals &#183; Nichi-Iko / Sagent &#183; Par Health &#183; Pfizer &#183; Qilu &#183; Sintetica &#183; Slate Run Pharmaceuticals &#183; Viatris &#183; Xellia</td>
@@ -1374,7 +1374,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">31</td>
   <td class="num dim">72</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">170 &middot; II</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">167 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">Acella Pharmaceuticals &#183; Ajanta Pharma &#183; Alembic Pharmaceuticals &#183; American Health Packaging &#183; Chartwell Governmental &amp; Specialty RX &#183; Chartwell RX &#183; Cranbury Pharmaceuticals &#183; Direct_Rx &#183; Epic Pharma &#183; Golden State Medical Supply &#183; Health Department, Oklahoma State &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Hikma &#183; JG Pharma &#183; Journey Medical &#183; Larken Laboratories &#183; Lupin &#183; Macleods Pharmaceuticals &#183; Mayne Pharma Commercial &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; Novel Laboratories &#183; PURACAP LABORATORIES LLC DBA BLU PHARMACEUTICALS &#183; QPharma &#183; Solco Healthcare &#183; Sonoma Pharmaceuticals &#183; Strides Pharma Science &#183; Sun Pharmaceutical &#183; Teva &#183; Viona Pharmaceuticals Inc &#183; Zydus</td>
@@ -1418,7 +1418,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">11</td>
   <td class="num dim">19</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">8 &middot; I</span> <span class="dim">148 &middot; II</span></td>
+  <td class="num"><span class="band b-single">8 &middot; I</span> <span class="dim">143 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">Aurobindo &#183; Carlsbad Technology &#183; Chartwell RX &#183; Glenmark Pharmaceuticals Inc., &#183; Golden State Medical Supply &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Par Health &#183; Rising &#183; Torrent Pharmaceuticals &#183; Westminster Pharmaceuticals &#183; Yiling Pharmaceutical</td>
@@ -1440,7 +1440,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">18</td>
   <td class="num dim">35</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">20 &middot; I</span> <span class="dim">262 &middot; II</span></td>
+  <td class="num"><span class="band b-single">20 &middot; I</span> <span class="dim">260 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Alembic Pharmaceuticals &#183; Amneal &#183; AstraZeneca Pharmaceuticals LP &#183; Athenex &#183; Aurobindo &#183; Avenacy &#183; AVYXA &#183; Chia Tai Tianqing Pharmaceutical Group Co. &#183; Dr. Reddy&#39;s &#183; Fresenius Kabi &#183; GLENMARK PHARMACEUTICALS INC., &#183; Hengrui / Meitheal &#183; Hikma &#183; Intas &#183; Nichi-Iko / Sagent &#183; Sandoz &#183; Xiromed &#183; Zydus</td>
@@ -1451,7 +1451,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">6</td>
   <td class="num dim">11</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">70 &middot; II</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">70 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">Bayer HealthCare Pharmaceuticals &#183; Fresenius Kabi &#183; GE Healthcare &#183; Slate Run Pharmaceuticals &#183; Viwit Pharmaceutical Co. &#183; Zydus</td>
@@ -1506,7 +1506,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">12</td>
   <td class="num dim">66</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="dim">29 &middot; II</span></td>
+  <td class="num"><span class="dim">26 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">AARNA &#183; APNAR PHARMA LP &#183; Cosette Pharmaceuticals &#183; Golden State Medical Supply &#183; Laser Pharmaceuticals &#183; Nivagen &#183; Padagis &#183; Patrin Pharma &#183; QUAGEN PHARMACEUTICALS &#183; Rising &#183; Salix Pharmaceuticals, Inc &#183; Westminster Pharmaceuticals</td>
@@ -1528,7 +1528,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">16</td>
   <td class="num dim">29</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">11 &middot; I</span> <span class="dim">151 &middot; II</span></td>
+  <td class="num"><span class="band b-single">11 &middot; I</span> <span class="dim">144 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Amarin Pharma &#183; American Health Packaging &#183; Amneal &#183; Apotex &#183; Aurobindo &#183; Dr. Reddy&#39;s &#183; EPIC PHARMA &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Hikma &#183; Qilu &#183; Softgel Healthcare Private &#183; Teva &#183; Vitruvias Therapeutics &#183; XLCare Pharmaceuticals &#183; Zydus</td>
@@ -1539,7 +1539,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">11</td>
   <td class="num dim">23</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">11 &middot; I</span> <span class="dim">152 &middot; II</span></td>
+  <td class="num"><span class="band b-single">11 &middot; I</span> <span class="dim">148 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Apotex &#183; Aurobindo &#183; Fresenius Kabi &#183; Gland Pharma &#183; Hikma &#183; Ipsen Biopharmaceuticals &#183; Pfizer &#183; Qilu &#183; Teva &#183; Viatris &#183; Xiromed</td>
@@ -1583,7 +1583,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">20</td>
   <td class="num dim">38</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">144 &middot; II</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">137 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">American Health Packaging &#183; Apotex &#183; Aurobindo &#183; Chartwell Govermental &amp; Specialty RX, LLC. &#183; Chartwell RX &#183; Cipla &#183; Coupler &#183; Exela &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Ingenus Pharmaceuticals &#183; Laurus Labs &#183; Lupin &#183; Macleods Pharmaceuticals &#183; Merck Sharp &amp; Dohme &#183; Rising &#183; Strides Pharma Science &#183; Viatris &#183; ViiV Healthcare Company &#183; XLCare Pharmaceuticals, Inc</td>
@@ -1594,7 +1594,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">30</td>
   <td class="num dim">68</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">16 &middot; I</span> <span class="dim">309 &middot; II</span></td>
+  <td class="num"><span class="band b-single">16 &middot; I</span> <span class="dim">304 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">Advagen Pharma &#183; Advanced Rx Pharmacy of Tennessee &#183; Ajanta Pharma &#183; Alembic Pharmaceuticals &#183; American Health Packaging &#183; Amneal &#183; Ascend Laboratories &#183; Aurobindo &#183; Coupler &#183; Direct_rx &#183; Dr. Reddy&#39;s &#183; GlaxoSmithKline &#183; Glenmark Pharmaceuticals Inc., &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Jubilant Cadista Pharmaceuticals &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Nordic Pharma &#183; Northwind Health Company &#183; OWP Pharmaceuticals &#183; Par Health &#183; Quallent Pharmaceuticals Health &#183; Rising &#183; ScieGen Pharmaceuticals &#183; Sun Pharmaceutical &#183; Teva &#183; Torrent Pharmaceuticals &#183; Unichem Pharmaceuticals (USA) &#183; Yiling Pharmaceutical &#183; Zydus</td>
@@ -1605,7 +1605,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">10</td>
   <td class="num dim">26</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">101 &middot; II</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">97 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Alembic Pharmaceuticals &#183; Apotex &#183; Aurobindo &#183; Burel Pharmaceuticals &#183; Chartwell RX &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; KVK-Tech &#183; Lupin &#183; Sanofi &#183; Zydus</td>
@@ -1638,7 +1638,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">15</td>
   <td class="num dim">58</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">200 &middot; II</span></td>
+  <td class="num"><span class="band b-single">5 &middot; I</span> <span class="dim">197 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Alembic Pharmaceuticals &#183; American Health Packaging &#183; Ascend Laboratories &#183; Aurobindo &#183; Golden State Medical Supply &#183; Hetero / Camber &#183; Ingenus Pharmaceuticals &#183; Salix Pharmaceuticals &#183; Sandoz &#183; Sun Pharmaceutical &#183; Takeda &#183; Teva &#183; Upsher-Smith &#183; Viatris &#183; Zydus</td>
@@ -1649,7 +1649,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">69</td>
   <td class="num dim">124</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">18 &middot; I</span> <span class="dim">399 &middot; II</span></td>
+  <td class="num"><span class="band b-single">18 &middot; I</span> <span class="dim">390 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">ACI Healthcare &#183; Advanced Rx of Tennessee &#183; AiPing Pharmaceutical &#183; Ajanta Pharma &#183; American Health Packaging &#183; Amneal &#183; Apotex &#183; Ascend Laboratories &#183; AstraZeneca Pharmaceuticals LP &#183; Aurobindo &#183; Boehringer Ingelheim Pharmaceuticals &#183; Calvin Scott &amp; Co. &#183; Chartwell RX &#183; Coupler &#183; Dr. Reddy&#39;s &#183; EPIC PHARMA &#183; GLENMARK PHARMACEUTICALS INC., &#183; Golden State Medical Supply &#183; Granules India Ltd &#183; Granules Pharmaceuticals &#183; Heritage Pharmaceuticals Inc. d/b/a Avet Pharmaceuticals &#183; Janssen Pharmaceuticals &#183; Laurus Labs &#183; Leading Pharma &#183; Legacy Pharmaceutical Packaging &#183; Lifestar Pharma &#183; Lifsa Drugs &#183; Lupin &#183; Macleods Pharmaceuticals &#183; MARKSANS PHARMA &#183; Marlex Pharmaceuticals &#183; Merck Sharp &amp; Dohme &#183; Metcure Pharmaceuticals &#183; Method Pharmaceuticals, LLC. &#183; Micro Labs &#183; MSN Laboratories &#183; Mullan Pharmaceutical &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; NuCare Pharmaceuticcals,Inc. &#183; Oceanside Pharmaceuticals &#183; Padagis Israel Pharmaceuticals Ltd &#183; Par Health &#183; Prasco Laboratories &#183; Precision Dose &#183; Preferred Pharmaceutical &#183; PuraCap Laboratories LLC dba Blu Pharmaceuticals &#183; Qingdao BAHEAL Pharmaceutical Co. &#183; QPharma Inc &#183; QPharma,Inc. &#183; Quallent Pharmaceuticals Health &#183; Rising &#183; Sandoz &#183; Santarus &#183; ScieGen Pharmaceuticals &#183; ScieGen Pharmaceuticals Inc &#183; Solco Healthcare US, LLC. &#183; Sun Pharmaceutical &#183; Takeda &#183; Teva &#183; TIME CAP LABORATORIES, INC &#183; Torrent Pharmaceuticals &#183; Unichem Pharmaceuticals (USA) &#183; Unit Dose Solutions &#183; VGYAAN Pharmaceuticals &#183; Viatris &#183; Viona Pharmaceuticals Inc &#183; Westminster Pharmaceuticals &#183; Zydus</td>
@@ -1660,7 +1660,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">25</td>
   <td class="num dim">60</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">139 &middot; II</span></td>
+  <td class="num"><span class="band b-single">3 &middot; I</span> <span class="dim">136 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">American Health Packaging &#183; Ascend Laboratories &#183; Cipla &#183; Coupler &#183; Cranbury Pharmaceuticals &#183; Direct_Rx &#183; Dr. Reddy&#39;s &#183; Epic Pharma &#183; Golden State Medical Supply &#183; Granules India Ltd &#183; Granules Pharmaceuticals &#183; Hetero / Camber &#183; Ingenus Pharmaceuticals &#183; Melinta Therapeutics &#183; NCS HealthCare of KY, LLC dba Vangard Labs &#183; Northwind Health Company &#183; NuCare Pharmaceutcals &#183; Oryza pharmaceuticals &#183; Oryza Pharmaceuticals, Inc &#183; Quallent Pharmaceuticals Health &#183; Slate Run Pharmaceuticals &#183; St Mary&#39;s Medical Park Pharmacy &#183; Teva &#183; Zhejiang Jutai Pharamceutical Co., Ltd &#183; Zydus</td>
@@ -1671,7 +1671,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">5</td>
   <td class="num dim">12</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">98 &middot; II</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">96 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">Allergan &#183; Apnar Pharma LP &#183; Chartwell RX &#183; Glenmark Pharmaceuticals Inc., &#183; Unichem Pharmaceuticals (USA)</td>
@@ -1726,7 +1726,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">14</td>
   <td class="num dim">25</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">15 &middot; I</span> <span class="dim">183 &middot; II</span></td>
+  <td class="num"><span class="band b-single">15 &middot; I</span> <span class="dim">179 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Apotex &#183; Aurobindo &#183; Baxter &#183; Gland Pharma &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Intas &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Qilu &#183; Sandoz &#183; Shandong New Time Pharmaceutical Co. &#183; Sun Pharmaceutical &#183; Viatris</td>
@@ -1759,7 +1759,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">12</td>
   <td class="num dim">14</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">64 &middot; II</span></td>
+  <td class="num"><span class="band b-single">9 &middot; I</span> <span class="dim">60 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Apotex &#183; Armas &#183; Avenacy &#183; B. Braun Medical &#183; Civica &#183; Fresenius Kabi &#183; MILLA PHARMACEUTICALS &#183; ONESOURCE SPECIALTY PHARMA &#183; Pfizer &#183; Sandoz &#183; Shandong Anxin Pharmaceutical Co. &#183; WG Critical Care</td>
@@ -1803,7 +1803,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">17</td>
   <td class="num dim">36</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">107 &middot; II</span></td>
+  <td class="num"><span class="band b-single">2 &middot; I</span> <span class="dim">104 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">Advanced Rx of Tennessee &#183; Advanced Rx Pharmacy of Tennessee &#183; American Health Packaging &#183; Aurobindo &#183; Direct_Rx &#183; Golden State Medical Supply &#183; Granules Pharmaceuticals &#183; i3 Pharmaceuticals &#183; Kanchan Healthcare Inc &#183; Marlex Pharmaceuticals &#183; Micro Labs &#183; Takeda &#183; Teva &#183; TruPharma &#183; Upsher-Smith &#183; Xiromed &#183; Zydus</td>
@@ -1869,7 +1869,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">10</td>
   <td class="num dim">25</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">73 &middot; II</span></td>
+  <td class="num"><span class="band b-single">4 &middot; I</span> <span class="dim">66 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Alembic Pharmaceuticals &#183; Apotex &#183; Gland Pharma &#183; GLENMARK PHARMACEUTICALS INC &#183; Golden State Medical Supply &#183; Micro Labs &#183; Nichi-Iko / Sagent &#183; Sandoz &#183; Somerset &#183; Viatris</td>
@@ -1891,7 +1891,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">16</td>
   <td class="num dim">40</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">118 &middot; II</span></td>
+  <td class="num"><span class="band b-single">6 &middot; I</span> <span class="dim">115 &middot; II</span></td>
   <td><span class="conf c-low">low</span></td>
   <td class="num">0</td>
   <td class="parents">American Health Packaging &#183; Amneal &#183; Aurobindo &#183; Chartwell RX &#183; Epic Pharma &#183; FH2 Pharma &#183; Golden State Medical Supply &#183; Intra-Sana Laboratories &#183; Lannett Company &#183; Laurus Labs &#183; Pangea Pharmaceuticals &#183; PuraCap Laboratories &#183; Strides Pharma Science &#183; Teva &#183; VGYAAN Pharmaceuticals &#183; Zydus</td>
@@ -1902,7 +1902,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">21</td>
   <td class="num dim">50</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">19 &middot; I</span> <span class="dim">235 &middot; II</span></td>
+  <td class="num"><span class="band b-single">19 &middot; I</span> <span class="dim">233 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">Aurobindo &#183; Avenacy &#183; Baxter &#183; Civica &#183; Eurofarma &#183; Fresenius Kabi &#183; Gland Pharma &#183; GLENMARK PHARMACEUTICALS INC., &#183; Hengrui / Meitheal &#183; Hetero / Camber &#183; Hikma &#183; Nichi-Iko / Sagent &#183; Pfizer &#183; Plano Pharmaceuticals &#183; SAMSON MEDICAL TECHNOLOGIES &#183; Slate Run Pharmaceuticals &#183; STERISCIENCE SPECIALTIES PRIVATE &#183; Viatris &#183; Xellia &#183; XGen Pharmaceuticals DJB &#183; Zhejiang Novus Pharma Co.</td>
@@ -1924,7 +1924,7 @@ product. They add no manufacturing capacity.</li>
   <td class="num">7</td>
   <td class="num dim">20</td>
   <td class="num"><span class="dim">—</span></td>
-  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">87 &middot; II</span></td>
+  <td class="num"><span class="band b-single">1 &middot; I</span> <span class="dim">84 &middot; II</span></td>
   <td><span class="conf c-medium">medium</span></td>
   <td class="num">0</td>
   <td class="parents">American Health Packaging &#183; Direct_Rx &#183; Golden State Medical Supply &#183; Northwind Health Company &#183; Sun Pharmaceutical &#183; Teva &#183; Upsher-Smith</td>
@@ -2385,90 +2385,21 @@ nothing about where the supply physically comes from, or what else depends on th
 </div>
 <div class="scroll" style="max-height:460px">
 <table><thead><tr><th>Establishment</th><th class="num">Shortage molecules</th><th>Role</th><th>Molecules</th></tr></thead>
-<tbody><tr><td class="mol">Zydus Pharmaceuticals USA Inc.<div class="sub">DUNS 156861945</div></td>
-<td class="num">6</td><td><span class="band b-single">chokepoint</span></td>
-<td class="parents">Clindamycin Phosphate &#183; Emtricitabine &#183; Fluocinonide &#183; Ivabradine &#183; Leuprolide Acetate &#183; Promethazine Hydrochloride</td></tr>
-<tr><td class="mol">Epic Pharma, LLC<div class="sub">DUNS 827915443</div></td>
-<td class="num">3</td><td><span class="band b-single">chokepoint</span></td>
-<td class="parents">Aspirin &#183; Demeclocycline Hydrochloride &#183; Meperidine Hydrochloride</td></tr>
-<tr><td class="mol">QUAGEN PHARMACEUTICALS LLC<div class="sub">DUNS 073645339</div></td>
-<td class="num">3</td><td><span class="band b-single">chokepoint</span></td>
-<td class="parents">Benztropine Mesylate &#183; Fluocinonide &#183; Promethazine Hydrochloride</td></tr>
-<tr><td class="mol">Apotheca Company<div class="sub">DUNS 844330915</div></td>
-<td class="num">2</td><td><span class="band b-conc">shared</span></td>
-<td class="parents">Dopamine Hydrochloride &#183; Progesterone</td></tr>
-<tr><td class="mol">Aurobindo Pharma Limited<div class="sub">DUNS 650082092</div></td>
-<td class="num">2</td><td><span class="band b-conc">shared</span></td>
-<td class="parents">Abacavir Sulfate &#183; Emtricitabine</td></tr>
-<tr><td class="mol">Cosette Pharmaceuticals, Inc.<div class="sub">DUNS 116918230</div></td>
-<td class="num">2</td><td><span class="band b-conc">shared</span></td>
-<td class="parents">Fluocinonide &#183; Promethazine Hydrochloride</td></tr>
-<tr><td class="mol">Hikma Pharmaceuticals USA Inc.<div class="sub">DUNS 001230762</div></td>
+<tbody><tr><td class="mol">Hikma Pharmaceuticals USA Inc.<div class="sub">DUNS 001230762</div></td>
 <td class="num">2</td><td><span class="band b-conc">shared</span></td>
 <td class="parents">Promethazine Hydrochloride &#183; Valproate Sodium</td></tr>
-<tr><td class="mol">Xiromed Pharma Espa&#241;a, S.L<div class="sub">DUNS 468835741</div></td>
-<td class="num">2</td><td><span class="band b-conc">shared</span></td>
-<td class="parents">Fluocinonide &#183; Progesterone</td></tr>
-<tr><td class="mol">Zydus Lifesciences Limited<div class="sub">DUNS 918596198</div></td>
-<td class="num">2</td><td><span class="band b-conc">shared</span></td>
-<td class="parents">Clindamycin Phosphate &#183; Promethazine Hydrochloride</td></tr>
-<tr><td class="mol">Zydus Lifesciences Limited<div class="sub">DUNS 650650802</div></td>
-<td class="num">2</td><td><span class="band b-conc">shared</span></td>
-<td class="parents">Clindamycin Phosphate &#183; Fluocinonide</td></tr>
-<tr><td class="mol">ABHAI, LLC.<div class="sub">DUNS 079385868</div></td>
+<tr><td class="mol">Aurobindo Pharma Limited<div class="sub">DUNS 650082092</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Desmopressin Acetate</td></tr>
-<tr><td class="mol">Advance Pharmaceutical Inc.<div class="sub">DUNS 078301063</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
-<tr><td class="mol">Advanced Rx LLC<div class="sub">DUNS 042795108</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
-<tr><td class="mol">Alembic Pharmaceuticals Limited<div class="sub">DUNS 650574663</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Clindamycin Phosphate</td></tr>
-<tr><td class="mol">Apotex Inc<div class="sub">DUNS 209429182</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Desmopressin Acetate</td></tr>
-<tr><td class="mol">Aurohealth LLC<div class="sub">DUNS 078728447</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
+<td class="parents">Abacavir Sulfate</td></tr>
 <tr><td class="mol">AVET LIFESCIENCES PRIVATE LIMITED<div class="sub">DUNS 853181664</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
 <td class="parents">Pentamidine Isethionate</td></tr>
-<tr><td class="mol">Bi-Mart<div class="sub">DUNS 027630078</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
-<tr><td class="mol">Bionpharma Inc.<div class="sub">DUNS 079637826</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Ivabradine</td></tr>
-<tr><td class="mol">Boiron, Inc.<div class="sub">DUNS 014892269</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Activated Charcoal</td></tr>
-<tr><td class="mol">Carnegie Pharmaceuticals, LLC<div class="sub">DUNS 079839141</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Clindamycin Phosphate</td></tr>
-<tr><td class="mol">Cipla Patalganga<div class="sub">DUNS 916940208</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Emtricitabine</td></tr>
 <tr><td class="mol">Cipla USA Inc.<div class="sub">DUNS 078719707</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
 <td class="parents">Emtricitabine</td></tr>
-<tr><td class="mol">Elite Laboratories,  Inc.<div class="sub">DUNS 785398728</div></td>
+<tr><td class="mol">Epic Pharma, LLC<div class="sub">DUNS 827915443</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Methotrexate Sodium</td></tr>
-<tr><td class="mol">Elysium Pharmaceuticals Ltd<div class="sub">DUNS 915664486</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
-<tr><td class="mol">Encube Ethicals Private Limited<div class="sub">DUNS 915834105</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Clindamycin Phosphate</td></tr>
-<tr><td class="mol">Eton Pharmaceuticals, Inc.<div class="sub">DUNS 080870465</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Desmopressin Acetate</td></tr>
-<tr><td class="mol">Exelan Pharmaceuticals, Inc.<div class="sub">DUNS 967795266</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Emtricitabine</td></tr>
+<td class="parents">Demeclocycline Hydrochloride</td></tr>
 <tr><td class="mol">Genentech, Inc.<div class="sub">DUNS 080129000</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
 <td class="parents">Alteplase</td></tr>
@@ -2478,33 +2409,27 @@ nothing about where the supply physically comes from, or what else depends on th
 <tr><td class="mol">Hainan Poly Pharm. Co., Ltd.<div class="sub">DUNS 654561638</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
 <td class="parents">Gadoterate Meglumine</td></tr>
-<tr><td class="mol">HART Health<div class="sub">DUNS 069560969</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
-<tr><td class="mol">Health Pharma USA, LLC<div class="sub">DUNS 080804485</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
-<tr><td class="mol">Heritage Pharma Labs Inc. d/b/a Avet Pharmaceuticals Labs Inc.<div class="sub">DUNS 189630168</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Desmopressin Acetate</td></tr>
-<tr><td class="mol">HHH Pharmaceuticals<div class="sub">DUNS 144848997</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
-<tr><td class="mol">Hi-Tech Nutraceuticals, LLC<div class="sub">DUNS 606221443</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Aspirin</td></tr>
-<tr><td class="mol">Homeocare Laboratories<div class="sub">DUNS 088248828</div></td>
-<td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Activated Charcoal</td></tr>
 <tr><td class="mol">Jiangsu Hengrui Pharmaceuticals Co., Ltd.<div class="sub">DUNS 654147255</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
 <td class="parents">Gadoterate Meglumine</td></tr>
-<tr><td class="mol">Journey Medical Corporation<div class="sub">DUNS 079640860</div></td>
+<tr><td class="mol">Lannett Company, Inc.<div class="sub">DUNS 002277481</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Sulconazole Nitrate</td></tr>
-<tr><td class="mol">KVK-Tech, Inc.<div class="sub">DUNS 173360061</div></td>
+<td class="parents">Fluvastatin Sodium</td></tr>
+<tr><td class="mol">Leading Pharma, LLC<div class="sub">DUNS 079575060</div></td>
 <td class="num">1</td><td><span class="dim">single use</span></td>
-<td class="parents">Promethazine Hydrochloride</td></tr></tbody></table></div>
+<td class="parents">Frovatriptan Succinate</td></tr>
+<tr><td class="mol">Meitheal Pharmaceuticals Inc.<div class="sub">DUNS 080548348</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Micafungin Sodium</td></tr>
+<tr><td class="mol">Navinta LLC<div class="sub">DUNS 130443810</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Benztropine Mesylate</td></tr>
+<tr><td class="mol">RENATA PLC<div class="sub">DUNS 731490439</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Frovatriptan Succinate</td></tr>
+<tr><td class="mol">Xiromed Pharma Espa&#241;a, S.L<div class="sub">DUNS 468835741</div></td>
+<td class="num">1</td><td><span class="dim">single use</span></td>
+<td class="parents">Fluocinonide</td></tr></tbody></table></div>
 
 <div class="cols">
 <div><h2>Most-affected companies</h2>
@@ -2551,8 +2476,11 @@ of 205 molecules resolve with every labeler matched to a known parent; treat
 <li><strong>40 molecules are unresolved</strong>,
 mostly multi-ingredient combination products whose shortage name has no clean NDC equivalent.
 They are shown rather than dropped.</li>
-<li><strong>Route is not filtered.</strong> An ophthalmic ointment shortage matches all ointments,
-so topical products can inflate the count. Bacitracin is the clearest case in this run.</li>
+<li><strong>Route is matched only where the shortage names one.</strong> An
+<em>Ophthalmic</em> Ointment shortage is now held to ophthalmic products &mdash; which is what
+takes bacitracin from 124 apparent suppliers to 1 &mdash; but a form such as <em>Injection</em> or
+<em>Tablet</em> names no route and is constrained by form alone. A product that records no route
+at all is kept rather than dropped, since absent data is not evidence of the wrong route.</li>
 <li><strong>Salt names split molecules.</strong> <code>Methylphenidate</code> and
 <code>Methylphenidate Hydrochloride</code> are counted separately, as FDA reports them.</li>
 <li><strong>Oral solids are matched loosely</strong> on the form noun, so extended- and
@@ -2564,7 +2492,7 @@ not a measurement of what is on a shelf.</li>
 
 <footer>
 Source data: openFDA, US Food and Drug Administration. Shortage dataset last updated
-2026-12-04; retrieved 2026-12-06. No API key, contact details or
+2026-12-04; retrieved 2026-12-07. No API key, contact details or
 patient data are used. Reproduce with <code>Get-Shortages.ps1</code>,
 <code>Resolve-Suppliers.ps1</code>, <code>Build-Report.ps1</code>.
 </footer>
