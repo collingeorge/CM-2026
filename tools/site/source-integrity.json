@@ -290,8 +290,8 @@
     "repo": "CM-2026",
     "path": "tools/site/build-site.mjs",
     "commit": "7736ce0",
-    "bytes": 31332,
-    "sha256": "983702ad09c94aef85349640d035c513159ae3768120ba96ffd581520e8d3eaf"
+    "bytes": 31745,
+    "sha256": "31becd12f6080072b24b95d1e809cd21a995e7f60656437624234cce3802f268"
   },
   {
     "repo": "CM-2026",
@@ -360,15 +360,15 @@
     "repo": "CM-2026",
     "path": "tools/site/source-integrity.json",
     "commit": "7736ce0",
-    "bytes": 107339,
-    "sha256": "226ee15a05e27bc2134ab46aa231988463d056aa2860bc4bbb9a79cc29b0f81c"
+    "bytes": 110961,
+    "sha256": "1d5a4b7f721c1a7f2f030d28ef6f7483780e2c9b0ef2933a4b36f8f4c6cca494"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/source-pins.json",
     "commit": "7736ce0",
     "bytes": 1462,
-    "sha256": "5534a97466b9b82b54fa3a42e309314ba524e7ab9f8f7fcf8b557bccd3364882"
+    "sha256": "e3c81b58c37dbda51939661b4843503a882c18bd178d1ddf5173e6bb74e9471a"
   },
   {
     "repo": "CM-2026",
