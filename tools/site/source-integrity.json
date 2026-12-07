@@ -2599,63 +2599,70 @@
   {
     "repo": "hla-approximation-glioma",
     "path": "ANALYSIS_PLAN.md",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
     "bytes": 10765,
     "sha256": "a9cb004e19bfc04c43d4361613ca54815cfb8598d33b10f92cdd868f45375d71"
   },
   {
     "repo": "hla-approximation-glioma",
     "path": "DISCLAIMER.md",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
     "bytes": 3087,
     "sha256": "dfb3ea2a3abb20f2fcfeba0924b104b3fc82bca76d1e8ad5a46516d1003649e4"
   },
   {
     "repo": "hla-approximation-glioma",
+    "path": "GENOME_BUILD_NOTE.md",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
+    "bytes": 5719,
+    "sha256": "55f88375dea818a1730c430e40dbed41cd74149eca533f90862e6a0cbb7413f1"
+  },
+  {
+    "repo": "hla-approximation-glioma",
     "path": "LICENSE",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
     "bytes": 1073,
     "sha256": "9b3a4d3db6e6ea1a1e7fb16f9bd591ba855ef5682eb6b6b156ddc5de3cfa327d"
   },
   {
     "repo": "hla-approximation-glioma",
     "path": "README.md",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
     "bytes": 4764,
     "sha256": "ee95daa84134cf928b029893ed4d571c49b34463c49cf674f909b6b46c22766e"
   },
   {
     "repo": "hla-approximation-glioma",
     "path": "STAGE1-2_RESULTS.md",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
-    "bytes": 6381,
-    "sha256": "4bdabf8ad32778c36adfb270aa848c9eb2ad0ab4af7dc9babf49c38f0a051494"
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
+    "bytes": 9630,
+    "sha256": "052eaca40a129ccdd2fef5d84b6260ebff883dc25b6701381bfe9cb2a5028261"
   },
   {
     "repo": "hla-approximation-glioma",
     "path": "docs/data_acquisition.md",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
     "bytes": 3899,
     "sha256": "afaa9bafe124a866e05432f6868f7ba5efb30bc0264d95e9a9e86e8f07870a8e"
   },
   {
     "repo": "hla-approximation-glioma",
     "path": "results/cohort.csv",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
     "bytes": 45235,
     "sha256": "5220f8de04f9b067c4ad6a1d1d9047c209333913f31a1011b7a1582baa92b098"
   },
   {
     "repo": "hla-approximation-glioma",
     "path": "results/pipeline_attrition.csv",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
     "bytes": 448,
     "sha256": "8ecb654556fd93749d16dc91b92dedbf17f103d81f2e6aa3498415e81ed87ed9"
   },
   {
     "repo": "hla-approximation-glioma",
     "path": "src/stage3.py",
-    "commit": "30411472cf194e9a208d4a183db45b4810bb625b",
+    "commit": "554286aa0e69545c2b3242002ebcc820fe649e9e",
     "bytes": 4841,
     "sha256": "ccb119c54d7516510a1e1510a1fbb9fe6a627494ee28c4d7d2cdf8deffdf1e10"
   },
