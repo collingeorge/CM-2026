@@ -20,9 +20,10 @@ changed.
 
 ---
 
-## What it found, 6 December 2026
+## What it found, 7 December 2026
 
-Measured, reproducible by re-running the scripts:
+Measured, reproducible by re-running the scripts. The FDA dataset behind this
+run was last updated 4 December 2026.
 
 | | |
 |---|---|
@@ -45,6 +46,11 @@ molecules.
 Every one of the 1,116 `Current` records carries a `package_ndc`, which is what
 makes the supplier join possible at all.
 
+**Bacitracin ophthalmic ointment resolves to a single supplier**, Bausch &
+Lomb. Before route matching it resolved to 124 — the largest single error the
+tool has made, and in the dangerous direction: it made a sole-source ophthalmic
+antibiotic look like the most diversified molecule in the set.
+
 ---
 
 ## The actual engineering problem
@@ -53,19 +59,30 @@ A naive version of this tool counts NDC labelers per molecule and calls that
 supply diversity. That number is wrong, and wrong in the direction that matters:
 it makes concentrated supply look safe.
 
-`Resolve-Suppliers.ps1` applies five reductions, in order:
+`Resolve-Suppliers.ps1` applies six reductions, in order:
 
 | Reduction | Why |
 |---|---|
 | Match the dosage form in shortage | Lidocaine HCl returns 609 NDC products; only 222 are injections. The rest are OTC creams, gels and sprays. |
+| Match the route in shortage | Bacitracin's shortage is the **ophthalmic** ointment. 339 of its 385 products are ointments, but only 7 are ophthalmic; the other 332 are over-the-counter topical. |
 | Drop bulk ingredient and further-processing listings | Not marketable finished doses. |
 | Finished products only | Drops unfinished listings. |
 | Drop repackagers and private labels | Bryant Ranch Prepack, Henry Schein, Medical Purchasing Solutions hold labeler codes but add no capacity. |
 | Collapse legal entities to corporate parents | `Dr.Reddy's Laboratories Limited` and `Dr. Reddy's Laboratories Inc.` are one company. |
 
-Combined effect: **22.5 spurious labeler entries removed per molecule on
-average.** Lidocaine goes from 167 apparent suppliers to 25. Aspirin from 195
+Combined effect: **23.2 spurious labeler entries removed per molecule on
+average.** Lidocaine goes from 214 apparent suppliers to 25. Aspirin from 263
 to 1 — and that 1 is correct, because the aspirin shortage is for suppositories.
+Bacitracin from 161 to 1.
+
+Form and route are matched as **pairs**, one pair per distinct shortage form,
+never as two independent filters. Furosemide shows why: 30 of its records are
+Injection and 3 are Oral Solution, so the union of forms is {INJECTION,
+SOLUTION} and the union of routes is {ORAL}. Requiring both would drop every
+injectable and report 2 suppliers for a 30-record injection shortage that
+genuinely has 22. A product with no route recorded is kept, not dropped —
+absent data is not evidence of the wrong route — and the number kept on that
+allowance is reported per molecule.
 
 The last two reductions read `reference/labeler-rules.json`, which is a
 **curated judgment layer, not measured data**. It is deliberately a separate,
@@ -85,9 +102,6 @@ far better than the raw count, but only 24 of 205 resolve with every labeler
 matched to a known parent. Known residual error classes, all visible in the
 report's limitations section:
 
-- **Route is not filtered.** An ophthalmic ointment shortage matches all
-  ointments, so topical products inflate the count. Bacitracin is the clearest
-  case.
 - **Salt names split molecules.** `Methylphenidate` and `Methylphenidate
   Hydrochloride` are separate rows, as FDA reports them.
 - **Oral solids match loosely** on the form noun, so extended- and
@@ -118,6 +132,16 @@ is labelled by **Hospira, Inc.** of Lake Forest, Illinois and manufactured at
 **Hospira Australia Pty Ltd**, DUNS 758967652. The labeler name tells you
 nothing about where the supply physically is, or what else depends on the same
 plant.
+
+**Both steps work from one product set.** `Resolve-Suppliers.ps1` writes the
+exact `product_ndc` list behind each supplier count, and
+`Resolve-Establishments.ps1` resolves plants only for those products.
+Previously it walked every finished product of the molecule, which made the two
+steps contradict each other — bacitracin was one ophthalmic supplier in step 2
+and twenty manufacturing plants in step 4, the plants being first-aid and
+cosmetics firms making topical ointment. Repackager and private-label products
+are excluded here too: they add no manufacturing capacity, so their
+establishments are not a supply dependency.
 
 **A real limit of the source, not of the code.** Many SPLs name only a packager
 or relabeler and never disclose who made the drug. Across the documents fetched

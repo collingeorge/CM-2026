@@ -216,8 +216,8 @@ A band is a <em>review priority, not a verdict</em>.
 
 <h2>Supply concentration</h2>
 <p class="lede" style="font-size:14px">Independent corporate suppliers per molecule, after removing repackagers,
-private labels, bulk ingredient listings, expired listings, and non-matching dosage forms,
-then collapsing legal entities to corporate parents.</p>
+private labels, bulk ingredient listings, expired listings, and products whose dosage form and
+route do not match the shortage, then collapsing legal entities to corporate parents.</p>
 <table><thead><tr><th>Band</th><th class="num">Molecules</th><th class="num">Share</th></tr></thead>
 <tbody>$($bandRows -join "`n")</tbody></table>
 
@@ -303,8 +303,11 @@ of $($mols.Count) molecules resolve with every labeler matched to a known parent
 <li><strong>$(@($mols | Where-Object { $_.band -eq 'Unresolved' }).Count) molecules are unresolved</strong>,
 mostly multi-ingredient combination products whose shortage name has no clean NDC equivalent.
 They are shown rather than dropped.</li>
-<li><strong>Route is not filtered.</strong> An ophthalmic ointment shortage matches all ointments,
-so topical products can inflate the count. Bacitracin is the clearest case in this run.</li>
+<li><strong>Route is matched only where the shortage names one.</strong> An
+<em>Ophthalmic</em> Ointment shortage is now held to ophthalmic products &mdash; which is what
+takes bacitracin from 124 apparent suppliers to 1 &mdash; but a form such as <em>Injection</em> or
+<em>Tablet</em> names no route and is constrained by form alone. A product that records no route
+at all is kept rather than dropped, since absent data is not evidence of the wrong route.</li>
 <li><strong>Salt names split molecules.</strong> <code>Methylphenidate</code> and
 <code>Methylphenidate Hydrochloride</code> are counted separately, as FDA reports them.</li>
 <li><strong>Oral solids are matched loosely</strong> on the form noun, so extended- and
@@ -324,10 +327,13 @@ patient data are used. Reproduce with <code>Get-Shortages.ps1</code>,
 "@
 
 $outPath = Join-Path $OutDir 'index.html'
-# Write LF, no BOM, deterministically. This file is committed and its sha256 is
-# recorded in CM-2026's source-integrity.json, so any line-ending normalisation
-# between here and the repo would break the integrity check at build time.
-$lf = ($html -replace "`r`n", "`n")
+# Write LF, no BOM, and exactly one trailing newline, deterministically. This file
+# is committed and its sha256 is recorded in CM-2026's source-integrity.json, so any
+# line-ending normalisation between here and the repo would break the integrity check
+# at build time. The trailing newline is not cosmetic: a here-string ends without one,
+# and GitHub's web editor appends one on commit, so without this the committed file
+# and the generator's output differ by a byte and every refresh shows a false diff.
+$lf = ($html -replace "`r`n", "`n").TrimEnd("`n") + "`n"
 [System.IO.File]::WriteAllText($outPath, $lf, (New-Object System.Text.UTF8Encoding($false)))
 Write-Host "Wrote $outPath ($([math]::Round((Get-Item $outPath).Length/1kb,1)) KB)" -ForegroundColor Green
 Write-Host "  $($mols.Count) molecules, $($singles.Count) single-supplier (excl. low confidence)"
