@@ -327,10 +327,13 @@ patient data are used. Reproduce with <code>Get-Shortages.ps1</code>,
 "@
 
 $outPath = Join-Path $OutDir 'index.html'
-# Write LF, no BOM, deterministically. This file is committed and its sha256 is
-# recorded in CM-2026's source-integrity.json, so any line-ending normalisation
-# between here and the repo would break the integrity check at build time.
-$lf = ($html -replace "`r`n", "`n")
+# Write LF, no BOM, and exactly one trailing newline, deterministically. This file
+# is committed and its sha256 is recorded in CM-2026's source-integrity.json, so any
+# line-ending normalisation between here and the repo would break the integrity check
+# at build time. The trailing newline is not cosmetic: a here-string ends without one,
+# and GitHub's web editor appends one on commit, so without this the committed file
+# and the generator's output differ by a byte and every refresh shows a false diff.
+$lf = ($html -replace "`r`n", "`n").TrimEnd("`n") + "`n"
 [System.IO.File]::WriteAllText($outPath, $lf, (New-Object System.Text.UTF8Encoding($false)))
 Write-Host "Wrote $outPath ($([math]::Round((Get-Item $outPath).Length/1kb,1)) KB)" -ForegroundColor Green
 Write-Host "  $($mols.Count) molecules, $($singles.Count) single-supplier (excl. low confidence)"
