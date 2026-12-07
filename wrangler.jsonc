@@ -1,0 +1,20 @@
+{
+  // Deploy configuration for the static-assets Worker that serves
+  // collinbgeorge.com. Used only by CI (.github/workflows/full-html-site.yml);
+  // the dashboard upload flow remains available as a manual fallback.
+  //
+  // Deliberately absent: "routes". The custom domains collinbgeorge.com and
+  // www.collinbgeorge.com are attached to the Worker in the dashboard, and
+  // wrangler leaves attached custom domains alone when config declares no
+  // routes. Declaring them here would hand their lifecycle to this file.
+  "name": "collinbgeorge-portfolio",
+  "compatibility_date": "2026-12-07",
+  // Matches the Worker's current state; omitting it would disable the
+  // existing collinbgeorge-portfolio.grecoast.workers.dev URL.
+  "workers_dev": true,
+  "assets": {
+    // Produced by build-site.mjs, after prepare.py has verified the pinned
+    // sources against tools/site/source-integrity.json.
+    "directory": "tools/site/dist"
+  }
+}
