@@ -89,8 +89,20 @@
     "entry": "ANALYSIS_PLAN.md",
     "evidence": "STAGE1-2_RESULTS.md",
     "description": "A pre-specified methods study examining HLA approximation and predicted neoantigen burden.",
-    "boundary": "Repository reports Stages 1–2 complete and binding prediction pending; not clinical validation.",
+    "boundary": "Repository reports Stages 1\u20132 complete and binding prediction pending; not clinical validation.",
     "private": false,
     "slug": "hla-glioma"
+  },
+  {
+    "repo": "gbm-hybrid-mrna-framework",
+    "title": "Glioblastoma immunotherapy synthesis",
+    "kind": "Evidence review",
+    "entry": "MANUSCRIPT.md",
+    "evidence": "README.md",
+    "description": "A mechanistic synthesis of the published evidence on combining innate immune priming, personalised neoantigen targeting and blood\u2013brain barrier delivery in glioblastoma, with the gaps named rather than smoothed over.",
+    "focus": "Which claims rest on human trial data, which on preclinical work, and which are inference; and why the computational section of an earlier version was withdrawn.",
+    "boundary": "A literature synthesis reporting no original data; it is a working draft and has not been peer reviewed. Evidence Support Levels are manuscript-specific and are not GRADE. Hypothesis generation, not clinical guidance.",
+    "private": false,
+    "slug": "gbm-synthesis"
   }
 ]
