@@ -1,8 +1,8 @@
 [
   {
     "name": "CM-2026",
-    "sha": "50dff25",
-    "tree": "7e381bdbcfe6589b9bebeb8d53c2dd7bc344bf19"
+    "sha": "934c325",
+    "tree": "a23affdd05792b7cdb93e30bbb76b27e9be62dd8"
   },
   {
     "name": "Premedical-Educational-Portfolio-Critical-Care-Physiology",
@@ -36,8 +36,13 @@
   },
   {
     "name": "hla-approximation-glioma",
-    "sha": "554286aa0e69545c2b3242002ebcc820fe649e9e",
-    "tree": "bcb5e3aeac8f501147182aa98dd5745d8fcf5eb6"
+    "sha": "de296ecf32f32eb3dba93d88b6bc4557c8737fd3",
+    "tree": "c93e81e11fcc71a0e11e9185f6be75e9bcdb0ca1"
+  },
+  {
+    "name": "gbm-hybrid-mrna-framework",
+    "sha": "f581fd77ed1c41912e8816f13a252cda2d7df71f",
+    "tree": "586d2bec9b31bd978b1adba1bdd72a0b0c15dcd4"
   },
   {
     "name": "MCAT",
