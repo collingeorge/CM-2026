@@ -144,51 +144,89 @@ $html = @"
      The simulator is exempt from this check; shortwatch/ deliberately is not. -->
 <link rel="canonical" href="https://collinbgeorge.com/shortwatch/">
 <style>
-:root{--bg:#fbfbfa;--fg:#1a1a18;--dim:#6b6b66;--line:#e2e2dd;--card:#fff;
+/* Same palette, type and header/footer as collinbgeorge.com (assets/portfolio.css), copied here so the
+   report stays a single self-contained file. Keep the two in step when the site's look changes. */
+:root{--navy:#18374b;--navy-deep:#102b3d;--ink:#263b48;--muted:#586773;--gold:#88682f;--gold-light:#c1a36c;
+--line:#d7dcd9;--paper:#fff;--wash:#f5f6f3;--serif:Georgia,"Times New Roman",serif;
+--sans:Inter,"Segoe UI",Arial,sans-serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+--bg:var(--wash);--fg:var(--ink);--dim:var(--muted);--card:var(--paper);
 --red:#9f1239;--amber:#92400e;--ochre:#854d0e;--gray:#44403c;--slate:#57534e}
-@media(prefers-color-scheme:dark){:root{--bg:#141413;--fg:#f0efea;--dim:#a1a19a;
---line:#2c2c29;--card:#1c1c1a;--red:#fb7185;--amber:#fbbf24;--ochre:#d6b35c;--gray:#d6d3d1;--slate:#a8a29e}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);
-font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",system-ui,sans-serif}
-.wrap{max-width:1180px;margin:0 auto;padding:40px 24px 80px}
-h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}
-h2{font-size:19px;margin:44px 0 12px;letter-spacing:-.01em}
-.lede{color:var(--dim);margin:0 0 4px;font-size:16px}
-.meta{color:var(--dim);font-size:13px;margin:14px 0 0;font-variant-numeric:tabular-nums}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px;margin:26px 0}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:14px 16px}
-.kpi .v{font-size:25px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.kpi .l{color:var(--dim);font-size:12px;margin-top:3px;line-height:1.35}
-table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);
-border:1px solid var(--line);border-radius:9px;overflow:hidden}
-th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.055em;
-color:var(--dim);background:var(--bg);position:sticky;top:0}
+body{margin:0;background:var(--paper);color:var(--fg);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}a:hover{color:var(--gold)}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+.skip-link{position:absolute;left:20px;top:-100px;background:#fff;padding:12px 20px;z-index:100}.skip-link:focus{top:12px}
+.status-bar{background:var(--navy);color:#eef2f4;padding:9px 0;text-align:center;font:10px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.13em}
+.status-bar span{color:var(--gold-light);margin:0 14px}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.container{width:min(1120px,calc(100% - 80px));margin-inline:auto}
+.header-inner{min-height:94px;display:flex;justify-content:space-between;align-items:center;gap:32px}
+.brand{text-decoration:none;display:flex;flex-direction:column;gap:2px;flex-shrink:0}
+.brand-name{font:22px/1.3 var(--serif);letter-spacing:.08em;text-transform:uppercase;color:var(--navy)}
+.brand-sub{font:9px/1.6 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#site-nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px 26px;font-size:12px;font-weight:550}
+#site-nav a{text-decoration:none;white-space:nowrap}#site-nav a:hover{text-decoration:underline}
+.button{display:inline-flex;align-items:center;gap:22px;min-height:46px;padding:10px 18px;text-decoration:none;font-size:12px;font-weight:650;border:1px solid var(--navy)}
+.button-primary{background:var(--navy);color:#fff}.button-primary:hover{background:var(--navy-deep);color:#fff}
+#site-nav .button-primary:hover{text-decoration:none}
+.wrap{width:min(1120px,calc(100% - 80px));margin:0 auto;padding:40px 0 80px}
+.crumbs{font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}.crumbs span{color:var(--line);margin:0 8px}
+h1{font:400 clamp(38px,4.4vw,56px)/1.1 var(--serif);letter-spacing:-.03em;color:var(--navy);margin:0 0 14px}
+h2{font:400 clamp(26px,2.6vw,34px)/1.2 var(--serif);letter-spacing:-.02em;color:var(--navy);margin:56px 0 14px;padding-top:36px;border-top:1px solid var(--line)}
+h3{font:400 22px/1.3 var(--serif);color:var(--navy);margin:28px 0 10px}
+.lede{color:var(--dim);margin:0 0 6px;font-size:17px;line-height:1.75;max-width:900px}
+.meta{color:var(--dim);font-size:13px;margin:16px 0 0;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:30px 0}
+.kpi{background:var(--wash);border-top:2px solid var(--gold-light);padding:16px 18px}
+.kpi .v{font:400 32px/1.1 var(--serif);color:var(--navy);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.kpi .l{color:var(--dim);font-size:12.5px;margin-top:6px;line-height:1.4}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--line)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 10px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--muted);background:var(--wash);position:sticky;top:0}
 tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafbf9}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .dim{color:var(--dim)}
-.mol{font-weight:500;max-width:300px}
+.mol{font-weight:550;color:var(--navy);max-width:300px}
 .sub{color:var(--dim);font-size:11.5px;font-weight:400;margin-top:2px}
 .parents{color:var(--dim);font-size:11.5px;max-width:330px}
-.band,.conf{display:inline-block;padding:1px 7px;border-radius:4px;font-size:11.5px;
-font-weight:600;white-space:nowrap;border:1px solid currentColor}
+.band,.conf{display:inline-block;padding:1px 8px;border-radius:2px;font-size:11.5px;font-weight:650;white-space:nowrap;border:1px solid currentColor}
 .b-single{color:var(--red)}.b-two{color:var(--amber)}.b-conc{color:var(--ochre)}
 .b-div{color:var(--slate)}.b-unres{color:var(--dim)}
 .conf{font-weight:500;border-color:var(--line);color:var(--dim)}
 .c-high{color:var(--fg)}
-.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--amber);
-border-radius:7px;padding:14px 17px;margin:20px 0;font-size:13.5px}
-.note strong{display:block;margin-bottom:5px}
-.note ul{margin:7px 0 0;padding-left:19px}.note li{margin:4px 0}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.note{background:var(--wash);border-left:3px solid var(--gold-light);padding:16px 20px;margin:24px 0;font-size:14.5px;line-height:1.7}
+.note>strong{display:block;margin-bottom:6px;color:var(--navy);font:400 19px/1.3 var(--serif)}
+.note li strong{font-weight:650;color:var(--navy)}
+.note ul{margin:8px 0 0;padding-left:20px}.note li{margin:5px 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.scroll{max-height:620px;overflow:auto;border:1px solid var(--line)}
+.scroll table{border:0}
+code{font:12.5px var(--mono);background:var(--wash);padding:1px 5px;border:1px solid var(--line)}
+.wrap>footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+.site-footer{background:var(--navy-deep);color:#d1dde4;padding:45px 0 25px;font-size:14px}
+.footer-simple{display:flex;flex-direction:column;gap:18px}
+.footer-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px}
+.footer-row nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+.site-footer a{color:#fff;text-decoration:none}.site-footer a:hover{color:var(--gold-light);text-decoration:underline}
+.footer-note{font-size:15px;color:#b8c8d1;margin:0;border-top:1px solid #385264;padding-top:18px}
+@media(max-width:1000px){.container,.wrap{width:calc(100% - 56px)}.header-inner{gap:20px}#site-nav{gap:10px 16px;font-size:11px}.brand-name{font-size:19px}.brand-sub{font-size:8px}}
 @media(max-width:780px){.cols{grid-template-columns:1fr}.parents,.sub{display:none}}
-.scroll{max-height:620px;overflow:auto;border-radius:9px}
-code{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);
-padding:1px 4px;border-radius:3px;border:1px solid var(--line)}
-footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);
-color:var(--dim);font-size:12.5px}
-</style></head><body><div class="wrap">
+@media(max-width:760px){.container,.wrap{width:calc(100% - 40px)}.status-bar{font-size:8px;padding:8px 0;letter-spacing:.06em}.status-bar span{margin:0 5px}
+.site-header{position:static}.header-inner{min-height:80px;flex-wrap:wrap;padding:16px 0;gap:14px}#site-nav{width:100%;gap:10px 20px;font-size:12px}
+.button{font-size:11px;gap:16px;min-height:44px;padding:10px 14px}.wrap{padding-top:28px}}
+</style></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="status-bar">Free tool<span>·</span>Public FDA data<span>·</span>Not clinical or purchasing advice</div>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="https://collinbgeorge.com/" aria-label="Collin B. George, home"><span class="brand-name">Collin B. George</span><span class="brand-sub">Pre-medical student · Patient care at UW Medicine</span></a>
+<nav id="site-nav" aria-label="Main navigation"><a href="https://collinbgeorge.com/about">About</a><a href="https://collinbgeorge.com/#work">Work</a><a class="button button-primary" href="https://mcat.collinbgeorge.com/">MCAT app <span aria-hidden="true">↗</span></a><a class="button button-primary" href="https://collinbgeorge.com/simulator/">Anesthesia simulator <span aria-hidden="true">→</span></a><a href="https://collinbgeorge.com/about#contact">Contact</a></nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<p class="crumbs"><a href="https://collinbgeorge.com/#tools">Free tools</a><span aria-hidden="true">/</span>ShortWatch</p>
 
 <h1>ShortWatch</h1>
 <p class="lede">Supply exposure behind every drug currently in shortage in the United States.</p>
@@ -323,7 +361,9 @@ $($baseline.dataset_last_updated); retrieved $RunDate. No API key, contact detai
 patient data are used. Reproduce with <code>Get-Shortages.ps1</code>,
 <code>Resolve-Suppliers.ps1</code>, <code>Build-Report.ps1</code>.
 </footer>
-</div></body></html>
+</main>
+<footer class="site-footer"><div class="container footer-simple"><div class="footer-row"><span>© Collin B. George</span><nav aria-label="Footer"><a href="https://collinbgeorge.com/">Home</a><a href="https://collinbgeorge.com/#tools">Free tools</a><a href="https://collinbgeorge.com/library">Library</a><a href="https://collinbgeorge.com/pages/shortwatch--README">ShortWatch method</a><a href="https://github.com/collingeorge/CM-2026/blob/main/TERMS.md">Terms of use</a><a href="https://github.com/collingeorge/CM-2026/blob/main/PRIVACY.md">Privacy</a></nav></div><p class="footer-note">An exposure map built from public FDA data. Not a forecast, and not clinical or purchasing advice.</p></div></footer>
+</body></html>
 "@
 
 $outPath = Join-Path $OutDir 'index.html'

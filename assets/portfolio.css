@@ -85,3 +85,12 @@
 .sim-cta-link:hover,.sim-cta-link:focus-visible{color:var(--gold-light)}
 @media(max-width:1000px){.sim-grid{grid-template-columns:1fr 1fr}.sim-grid article:last-child{grid-column:1/-1}}
 @media(max-width:760px){.sim-grid{grid-template-columns:1fr}.sim-lead{font-size:17px}.sim-cta{padding:24px 22px}.sim-cta .actions{width:100%}.sim-cta-button{width:100%}}
+/* Home page: groups in "What I've built", the free-tool cards and the grouped review list */
+.work-group{grid-column:1/-1;display:flex;align-items:center;gap:14px;margin:6px 0 -12px;font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.work-group::after{content:"";flex:1;height:1px;background:var(--line)}
+.work-tool{background:var(--wash);border-top:2px solid var(--gold-light);padding:28px 30px}
+.work-tool .actions{margin-top:auto;padding-top:6px}
+.work-list{margin:0 0 20px;padding-left:20px}
+.work-list li{font-size:17px;line-height:1.75;margin:3px 0}
+.work-list a{color:var(--navy)}
+@media(max-width:760px){.work-group{margin:4px 0 -8px}.work-tool{padding:24px 20px}}
