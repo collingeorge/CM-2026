@@ -1,10 +1,10 @@
 # About me
 
-I’m a pre-medical student working in patient care at the University of Washington, and I’m now completing my science prerequisites. Before medicine, I spent more than fifteen years in national security, as an engineer and analyst at Pacific Northwest National Laboratory and the U.S. Department of State and on federally sponsored research projects, in work that ranged from cybersecurity to sanctions and export controls. The habits it taught me are the ones I bring to patient care: find how systems fail, design for human error and keep an honest record.
+I’m a pre-medical student working in patient care at the University of Washington, and I’m now completing my science prerequisites. Before medicine, I spent more than fifteen years in national security, in intelligence analysis, counterterrorism and illicit finance, as an engineer and analyst at Pacific Northwest National Laboratory and the U.S. Department of State, and on federally sponsored research projects. The habits it taught me are the ones I bring to patient care: find how systems fail, design for human error and keep an honest record.
 
 ## Why medicine
 
-Part of my first career was spent on pharmaceutical supply chains, counter-narcotics and illicit finance. That work carries a quiet kind of responsibility. You’re accountable to people you will never meet: individuals, communities, businesses and organizations, here at home and around the world. Whether the threat is to someone’s safety, health or security, the job is to protect them and to be honest when something goes wrong.
+My first career carried a quiet kind of responsibility. You’re accountable to people you will never meet: individuals, communities, businesses and organizations, here at home and around the world. Whether the threat is to someone’s safety, health or security, the job is to protect them and to be honest when something goes wrong.
 
 When I left national security, I chose medicine because it’s the same calling, practiced one patient at a time. I’ve seen it from both sides of the bed. As a patient, I’ve been cared for by physicians and nurses whose skill and kindness stayed with me. At the University of Washington I now work with patients every day, both alongside doctors and nurses and independently within my role. I’ve learned that the small, exact parts of care matter: confirming who someone is, labeling correctly and explaining what I’m doing. So does a few calm minutes with someone who is frightened.
 
