@@ -77,7 +77,7 @@
     "kind": "Study tools",
     "entry": "https://mcat.collinbgeorge.com/",
     "evidence": "docs/AUDIT-2026-10-28.md",
-    "description": "Browser-based recall practice, passages and timed practice exams.",
+    "description": "A free browser app for MCAT study: a daily plan that works through the exam one section at a time, original practice built from the concepts the AAMC tests, and timed full-length exams.",
     "boundary": "Independent study aid; not AAMC-endorsed. App score estimates do not predict official results.",
     "private": false,
     "slug": "mcat-study"
