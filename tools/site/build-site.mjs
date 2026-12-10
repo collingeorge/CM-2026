@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
@@ -41,6 +42,10 @@ const RAW_BLOCKED_NOTE='<span class="muted">Not published as a raw file (blocked
 const clean=p=>p.startsWith('downloads/')||!p.endsWith('.html')?p:p==='index.html'?'':p.endsWith('/index.html')?p.slice(0,-'index.html'.length):p.slice(0,-'.html'.length);
 const link=(from,to)=>{const c=clean(to);if(c===to)return rel(from,to);if(from==='404.html')return '/'+c;if(!c.endsWith('/')&&c!=='')return rel(from,c);const r=pos(path.posix.relative(path.posix.dirname(from),c.replace(/\/$/,'')||'.'));return r?r+'/':'./';};
 const pageURL=p=>config.siteUrl.replace(/\/$/,'')+'/'+clean(p);
+// Pages hosted by copying a directory (the simulator, ShortWatch) are not in `documents`, so nothing
+// else records them. They are collected here and added to the sitemap; without this the two
+// interactive pages are the only ones on the site that no crawler is ever pointed at.
+const hosted=[];
 // The MCAT app is served by its own Worker at this origin; the site no longer hosts a copy.
 const MCAT_APP='https://mcat.collinbgeorge.com/';
 // Scope line shown beside every Smart Controller Anesthesiology Simulation button (checked by check-site.py).
@@ -80,6 +85,9 @@ for(const d of documents){const headings=[];const seen=new Map();const renderer=
 // A stack maps each open source level to its emitted level, so nesting under a demoted heading is kept.
 const open=[];let h1=false;const level=source=>{while(open.length&&open.at(-1).source>=source)open.pop();const emitted=Math.min(6,open.length?open.at(-1).level+1:h1?2:1);if(emitted===1)h1=true;open.push({source,level:emitted});return emitted;};
 renderer.heading=function({tokens,depth:sourceDepth}){const depth=level(sourceDepth);const text=this.parser.parseInline(tokens);let id=slug(text);const count=seen.get(id)||0;seen.set(id,count+1);if(count)id+='-'+count;headings.push({level:depth,id,text:text.replace(/<[^>]*>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&')});return '<h'+depth+' id="'+esc(id)+'">'+text+'</h'+depth+'>\n';};renderer.code=function({text,lang}){if(lang==='mermaid'){diagrams++;return '<figure class="decision-figure"><div class="diagram-scroll" tabindex="0" aria-label="Scrollable educational decision tree"><pre class="mermaid">'+esc(text)+'</pre></div><details><summary>Read the decision-tree source</summary><pre><code>'+esc(text)+'</code></pre></details><figcaption>Synthetic educational reasoning. Read the cited source and applicability limits.</figcaption></figure>'; }return '<pre><code'+(lang?' class="language-'+esc(lang)+'"':'')+'>'+esc(text)+'</code></pre>';};
+// A Markdown image of a file in the same pinned repository is given its intrinsic width and height,
+// so figures reserve their space before loading, as the retained-image stub pages already do.
+renderer.image=function({href,title,text}){const rel=path.posix.normalize(path.posix.join(path.posix.dirname(d.file),decodeURIComponent((href||'').split(/[?#]/)[0])));const size=filesByRepo.get(d.repo)?.has(rel)&&/\.(png|jpe?g|gif|webp)$/i.test(rel)?' '+imageSize(readFileSync(path.join(src,d.repo,rel)),rel):'';return '<img src="'+esc(href)+'" alt="'+esc(text||'')+'"'+(title?' title="'+esc(title)+'"':'')+size+'>';};
 const md=new Marked({renderer,gfm:true});let content;
 if(/\.md$/i.test(d.file)||d.file==='LICENSE'||d.file==='CHANGELOG'){const source=d.text.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/,'');content=rewrite(md.parse(d.file==='LICENSE'?'# '+d.title+'\n\n'+source:source),d.repo,d.file,d.route);if(!h1){const id=slug(d.title)||'document';headings.unshift({level:1,id,text:d.title});content='<h1 id="'+esc(id)+'">'+esc(d.title)+'</h1>'+content;}}else if(/\.(pdf|png|jpe?g|gif|webp)$/i.test(d.file)){const download=dlHref(d.route,'downloads/'+d.repo+'/'+d.file);content='<h1>'+esc(d.title)+'</h1><p>This is a retained source export or figure. Its original file is preserved. Read the project’s current source and revision notices for context.</p><p><a class="button button-primary" href="'+download+'">Open original file ↗</a></p>'+(/\.(png|jpe?g|gif|webp)$/i.test(d.file)?'<img src="'+download+'" alt="'+esc(d.title)+'" '+imageSize(await fs.readFile(path.join(src,d.repo,d.file)),d.file)+'>':'');}else if(/\.html$/i.test(d.file)){if(!published(d.repo))throw new Error('retained HTML export from an unpublished repository: '+d.repo+'/'+d.file);content='<h1>'+esc(d.title)+'</h1><p>Retained dated HTML export. Current reading pages are linked from the project index.</p><a href="'+dlHref(d.route,'downloads/'+d.repo+'/'+d.file)+'">Open retained HTML export ↗</a>';}else content='<h1>'+esc(d.title)+'</h1><pre class="source-record"><code>'+esc(d.text)+'</code></pre>';
 // Only Markdown-rendered content is link-rewritten; builder-generated links above are already site-relative.
@@ -110,12 +118,12 @@ await save(route,page(route,p.title,'<section class="container project-intro"><p
 const simDir=path.join(src,'Smart-NOA-Controller','simulator');if(await fs.stat(simDir).then(x=>x.isDirectory(),()=>false))for(const f of await walk(simDir)){const r=pos(path.relative(simDir,f));if(r.startsWith('tests/'))continue;let data=await fs.readFile(f);
 // The simulator's own relative page links use clean URLs too, so they do not hit the .html redirect.
 if(r.endsWith('.html'))data=data.toString('utf8').replace(/\bhref="([^"#?:]+\.html)([#?][^"]*)?"/g,(m,u,rest)=>'href="'+(link('simulator/'+r,path.posix.normalize(path.posix.join(path.posix.dirname('simulator/'+r),u))))+(rest||'')+'"');
-await save('simulator/'+r,data);}
+await save('simulator/'+r,data);if(r==='index.html')hosted.push('simulator/index.html');}
   // Host the ShortWatch drug-shortage supply-exposure report (static, self-contained) at /shortwatch/.
   const swDir=path.join(src,'CM-2026','shortwatch');if(await fs.stat(swDir).then(x=>x.isDirectory(),()=>false))for(const f of await walk(swDir)){const r=pos(path.relative(swDir,f));if(!/\.(html|css|js|svg)$/i.test(r))continue;let buf=await fs.readFile(f);
   // The report is regenerated by Build-Report.ps1, so its canonical link is added here, not in the source file.
   if(/\.html$/i.test(r)){const html=buf.toString('utf8');if(!/<link[^>]+rel="canonical"/i.test(html))buf=Buffer.from(html.replace(/<\/title>/i,m=>m+'\n<link rel="canonical" href="'+pageURL('shortwatch/'+r)+'">'),'utf8');}
-  await save('shortwatch/'+r,buf);}
+  await save('shortwatch/'+r,buf);if(r==='index.html')hosted.push('shortwatch/index.html');}
 // Homepage: move reading links in-house; asset URLs get ?v= content hashes.
 home=rewrite(home,'CM-2026','index.html','index.html');home=home.replaceAll('downloads/CM-2026/assets/','assets/');home=home.replace(/<link rel="canonical"[^>]*>/,'<link rel="canonical" href="'+pageURL('index.html')+'">');home=home.replace('</head>','<link rel="stylesheet" href="assets/reading.css"></head>').replace(/\b(href|src)="(assets\/(?:vendor\/)?[\w.-]+\.(?:css|js))(?:\?[^"]*)?"/g,(m,attr,p)=>assetVersion[p]?attr+'="'+asset('index.html',p)+'"':m);home=siteLinks(home,'index.html');
 for(const p of projects)home=home.replaceAll('href="https://github.com/collingeorge/'+p.repo+'"','href="'+link('index.html',repoIndex(p.repo))+'"');
@@ -136,7 +144,7 @@ await save('_redirects',redirects.flatMap(([from,to])=>[from+' '+to+' 301',from+
 for(const f of ['mermaid.min.js','MERMAID-LICENSE.txt','MARKED-LICENSE.md'])await save('assets/vendor/'+f,await fs.readFile(path.join(root,'vendor',f)));
 for(const f of ['reading.css','reading.js'])await save('assets/'+f,await fs.readFile(path.join(root,'assets',f)));
 await save('404.html',page('404.html','Page not found','<section class="container project-intro"><h1>Let’s find the right page.</h1><p>This address is not in the current reading collection.</p><div class="actions"><a class="button button-primary" href="'+link('404.html','index.html')+'">Portfolio home</a><a class="button button-secondary" href="'+link('404.html','library.html')+'">Search the library</a></div></section>'));
-await save('robots.txt','User-agent: *\nAllow: /\nSitemap: '+config.siteUrl+'/sitemap.xml\n');await save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['index.html','library.html',...projects.map(p=>repoIndex(p.repo)),...documents.map(d=>d.route)].map(p=>'<url><loc>'+esc(pageURL(p))+'</loc></url>').join('')+'</urlset>');
+await save('robots.txt','User-agent: *\nAllow: /\nSitemap: '+config.siteUrl+'/sitemap.xml\n');await save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['index.html','library.html',...projects.map(p=>repoIndex(p.repo)),...documents.map(d=>d.route),...hosted].map(p=>'<url><loc>'+esc(pageURL(p))+'</loc></url>').join('')+'</urlset>');
 try{await save('CNAME',await fs.readFile(path.join(root,'../../CNAME'),'utf8'));}catch{}
 const report={documents:documents.length,projects:projects.length,decisionTrees:diagrams,sourceFiles:sourceManifest.length,pins,siteUrl:config.siteUrl};await fs.writeFile(path.join(root,'build-report.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));
 

@@ -118,9 +118,25 @@ foreach ($m in $scope) {
     $cp = Join-Path $NdcCache "$f.json"
     if (-not (Test-Path $cp)) { continue }
 
+    # Use the SAME product set the supplier count was computed from. Step 2
+    # writes it as supplier_product_ndcs: form- and route-matched, finished,
+    # unexpired, repackagers and private labels removed. Walking every finished
+    # product instead made the two steps contradict each other - bacitracin was
+    # one ophthalmic supplier in step 2 and twenty manufacturing plants here,
+    # because the plants were first-aid firms making topical ointment.
+    $ndcFilter = $null
+    try {
+        $listed = @($m.supplier_product_ndcs)
+        if ($listed.Count -gt 0) {
+            $ndcFilter = [System.Collections.Generic.HashSet[string]]::new(
+                             [string[]]$listed, [System.StringComparer]::OrdinalIgnoreCase)
+        }
+    } catch { $ndcFilter = $null }
+
     $pairs = [System.Collections.Generic.List[object]]::new()
     foreach ($pr in (Get-Content $cp -Raw | ConvertFrom-Json)) {
         if ($pr.finished -ne $true) { continue }
+        if ($null -ne $ndcFilter -and -not $ndcFilter.Contains([string]$pr.product_ndc)) { continue }
         # openfda is absent on some products and is not always an object, so
         # probe it inside a try rather than walking PSObject under StrictMode.
         $sid = $null

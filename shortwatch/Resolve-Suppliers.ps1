@@ -104,6 +104,51 @@ function Get-LeadToken {
     $u
 }
 
+# Route qualifiers. The shortage dosage_form carries the route as a leading
+# adjective ("Ophthalmic Ointment"), while NDC carries it in a separate `route`
+# array using a longer vocabulary ("AURICULAR (OTIC)", "RESPIRATORY
+# (INHALATION)"). Matching the route word as a SUBSTRING of the NDC value
+# therefore handles both the plain and the parenthesised forms.
+#
+# This closes the error the README called the clearest residual case. Bacitracin
+# is the proof: its shortage is the OPHTHALMIC ointment, but 339 of its 385 NDC
+# products are ointments, and 332 of those are over-the-counter TOPICAL ointment.
+# Without this filter the molecule resolves to 124 "independent suppliers" and
+# bands as Diversified - the exact inversion this project exists to prevent,
+# since it makes a concentrated supply look safe.
+$RouteVocab = @('OPHTHALMIC','OTIC','TOPICAL','VAGINAL','RECTAL','NASAL',
+                'INHALATION','TRANSDERMAL','URETHRAL','ORAL')
+
+function Get-RouteQualifier {
+    <#  The route named by a shortage dosage_form, or $null if it names none.
+        Most forms name none ("Injection", "Tablet"), and those are left
+        unfiltered rather than guessed at. #>
+    param([string]$Form)
+    if ([string]::IsNullOrWhiteSpace($Form)) { return $null }
+    foreach ($r in $RouteVocab) { if ($Form -match "(?i)\b$r\b") { return $r } }
+    $null
+}
+
+function Test-Route {
+    <#  Does this NDC product serve one of the required routes?
+
+        A product with no route data is KEPT, not dropped. Absent data is not
+        evidence of the wrong route, and dropping on it would understate supply
+        - an error in the alarming direction. The count of products kept this
+        way is reported per molecule so the allowance stays visible.  #>
+    param($Product, [string[]]$Required)
+    $routes = @()
+    try { $routes = @($Product.route) } catch { $routes = @() }
+    $routes = @($routes | Where-Object { -not [string]::IsNullOrWhiteSpace($_) })
+    if ($routes.Count -eq 0) { return 'unknown' }
+    foreach ($pr in $routes) {
+        foreach ($req in $Required) {
+            if (([string]$pr).ToUpper().Contains($req)) { return 'match' }
+        }
+    }
+    'miss'
+}
+
 function Test-Pattern {
     param([string]$Name, $Patterns)
     foreach ($p in $Patterns) { if ($Name -like "*$p*") { return $true } }
@@ -232,17 +277,59 @@ foreach ($key in ($byMolecule.Keys | Sort-Object)) {
     #   shortages "Vaginal Gel"          vs  NDC "GEL"
     # So reduce each shortage form to its dosage-form NOUN from a known
     # vocabulary, then match that noun against the NDC form's leading token.
-    $forms = @($recs | ForEach-Object { [string]$_.dosage_form } |
-               Where-Object { -not [string]::IsNullOrWhiteSpace($_) } |
-               ForEach-Object { Get-FormNoun $_ } |
-               Where-Object { $_ } | Sort-Object -Unique)
+    # Form and route are matched as PAIRS, one pair per distinct shortage form,
+    # never as two independent filters.
+    #
+    # Taking the union of forms and the union of routes and applying both would
+    # be wrong whenever a molecule is short in more than one form. Furosemide is
+    # the proof: 30 of its records are Injection and 3 are Oral Solution, so the
+    # unions are forms {INJECTION, SOLUTION} and routes {ORAL}. Requiring both
+    # drops every injectable and reports 2 suppliers for a 30-record injection
+    # shortage that genuinely has 22. Pairing keeps "SOLUTION + oral" and
+    # "INJECTION + any route" as the separate claims they are.
+    $pairKeys = @{}
+    foreach ($r in $recs) {
+        $f = [string]$r.dosage_form
+        if ([string]::IsNullOrWhiteSpace($f)) { continue }
+        $noun = Get-FormNoun $f
+        if (-not $noun) { continue }
+        $rt = Get-RouteQualifier $f
+        $pairKeys["$noun|$rt"] = [pscustomobject]@{ form = $noun; route = $rt }
+    }
+    $pairs = @($pairKeys.Values)
+    $forms = @($pairs | ForEach-Object { $_.form } | Sort-Object -Unique)
+    $routesRequired = @($pairs | ForEach-Object { $_.route } |
+                        Where-Object { $_ } | Sort-Object -Unique)
 
-    $formMatched = if ($forms.Count -gt 0) {
+    $formMatched = if ($pairs.Count -gt 0) {
         @($products | Where-Object {
-            $lead = Get-LeadToken ([string]$_.dosage_form)
-            $forms -contains $lead
+            $prod = $_
+            $lead = Get-LeadToken ([string]$prod.dosage_form)
+            $ok = $false
+            foreach ($p in $pairs) {
+                if ($p.form -ne $lead) { continue }
+                # A shortage form naming no route constrains the form only.
+                if (-not $p.route) { $ok = $true; break }
+                if ((Test-Route -Product $prod -Required @($p.route)) -ne 'miss') { $ok = $true; break }
+            }
+            $ok
         })
     } else { @($products) }
+
+    # An if/else STATEMENT's output is enumerated on assignment, so a one-product
+    # result arrives here as a bare object with no .Count. Re-wrap before reading.
+    $formMatched = @($formMatched)
+
+    # What the form noun alone would have kept, so the route reduction is visible
+    # next to the number it replaced rather than hidden inside it.
+    $beforeRoute = if ($forms.Count -gt 0) {
+        @($products | Where-Object {
+            $forms -contains (Get-LeadToken ([string]$_.dosage_form)) }).Count
+    } else { $products.Count }
+    $routeUnknownKept = if ($routesRequired.Count -gt 0) {
+        @($formMatched | Where-Object {
+            (Test-Route -Product $_ -Required $routesRequired) -eq 'unknown' }).Count
+    } else { 0 }
 
     # Reduction 0b: drop bulk API and material for further processing. These are
     # not marketable finished doses and must not count as supply.
@@ -280,6 +367,23 @@ foreach ($key in ($byMolecule.Keys | Sort-Object)) {
             $kept.Add($ln)
         }
     }
+
+    # The exact products behind the supplier count, so the plant resolution in
+    # step 4 can work from the same set.
+    #
+    # Without this the two steps disagree: Resolve-Establishments walked every
+    # finished product of the molecule, ignoring form and route entirely, and
+    # reported 20 manufacturing plants for a bacitracin shortage this step had
+    # already reduced to one ophthalmic supplier - the plants being first-aid
+    # and cosmetics firms making topical ointment. Repackager and private-label
+    # products are left out too: they add no manufacturing capacity, so their
+    # establishments are not a supply dependency for this molecule.
+    $keptSet = [System.Collections.Generic.HashSet[string]]::new(
+                   [string[]]$kept, [System.StringComparer]::OrdinalIgnoreCase)
+    $supplierNdcs = @($live |
+        Where-Object { $keptSet.Contains([string]$_.labeler_name) } |
+        ForEach-Object { [string]$_.product_ndc } |
+        Where-Object { $_ } | Sort-Object -Unique)
 
     # Reduction 4: map to corporate parents
     $parentMap = @{}
@@ -327,12 +431,16 @@ foreach ($key in ($byMolecule.Keys | Sort-Object)) {
         dosage_forms               = ((@($recs | Group-Object dosage_form | ForEach-Object { $_.Name }) | Where-Object { $_ }) -join ', ')
         earliest_posting           = (@($recs | ForEach-Object { $_.initial_posting_date } | Where-Object { $_ } | Sort-Object) | Select-Object -First 1)
         ndc_forms_matched          = ($forms -join ', ')
+        ndc_routes_required        = ($routesRequired -join ', ')
         ndc_products_total         = $products.Count
+        ndc_products_before_route  = $beforeRoute
+        ndc_products_route_unknown = $routeUnknownKept
         ndc_products_form_matched  = $formMatched.Count
         ndc_products_finished      = $live.Count
         labelers_raw               = $labelersRaw.Count
         labelers_finished          = $labelersFinished.Count
         suppliers_excl_repackagers = $kept.Count
+        supplier_product_ndcs      = $supplierNdcs
         independent_parents        = $n
         parents                    = $parents
         parent_detail              = ($parentMap.Keys | Sort-Object | ForEach-Object { [ordered]@{ parent = $_; labelers = @($parentMap[$_]) } })

@@ -61,4 +61,6 @@ cname=root.parent.parent/'CNAME'
 if cname.exists():
  domain=cname.read_text().strip()
  if domain!='collinbgeorge.com':raise ValueError('unexpected publication domain')
- (root/'site-config.json').write_text(json.dumps({'siteUrl':'https://'+domain}))
+ # indent=2 and a trailing newline match the committed file, so a local build
+ # leaves no spurious diff in the working tree.
+ (root/'site-config.json').write_text(json.dumps({'siteUrl':'https://'+domain},indent=2)+'\n')
