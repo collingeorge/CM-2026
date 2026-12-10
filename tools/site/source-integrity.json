@@ -2,399 +2,399 @@
   {
     "repo": "CM-2026",
     "path": ".github/ISSUE_TEMPLATE/evidence-correction.yml",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 1071,
     "sha256": "ac5e5ceade8abb3d55650b3cd9b22b0e8295863a4c871f1a7082aebe7a52a0cf"
   },
   {
     "repo": "CM-2026",
     "path": ".github/workflows/full-html-site.yml",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 2625,
     "sha256": "07c203286bd7e19ddd37202f44875bbb63865b8a3e52083297b8083377f2387e"
   },
   {
     "repo": "CM-2026",
     "path": "ABOUT.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 7640,
     "sha256": "9bb86d1edf3630a5191a11fba0ae0d516df07710e259908eeabd232dd2abae18"
   },
   {
     "repo": "CM-2026",
     "path": "AUTHORSHIP_AND_REVIEW.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 2818,
     "sha256": "2b8f8fde331a0a90c9b673728d74cc34543cd03a56104fe6fecf05bffd86c675"
   },
   {
     "repo": "CM-2026",
     "path": "BUILD_SHEET_GBM_SYNTHESIS.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 7034,
     "sha256": "14a8e23da9c0b2007f30962478c5cbbf4c8d243c8ff445578cc6f63210763921"
   },
   {
     "repo": "CM-2026",
     "path": "CASE_EXAMPLE_INDEX.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 5479,
     "sha256": "262d2910cdefcfa7ee81cbf3c635c47366827ba1786e215a0986548c40b0295c"
   },
   {
     "repo": "CM-2026",
     "path": "CLOUDFLARE_HOSTING.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 1982,
     "sha256": "992aa9d86131b95f34440a2c8f4f4f2fb3de233d56560c7727bef19c041259eb"
   },
   {
     "repo": "CM-2026",
     "path": "CM-BIO-ARCH-01-v2.0.html",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 4645,
     "sha256": "48557264631d66894e52aff7ca9a56f848a6b9f05f6d68c216bff57b8ccd54aa"
   },
   {
     "repo": "CM-2026",
     "path": "CM-BIO-ARCH-01-v2.0.pdf",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 82558,
     "sha256": "9275912618650fe9210a513f13c8500daeb55354b8c9797eb4f02a730639e9f6"
   },
   {
     "repo": "CM-2026",
     "path": "CNAME",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 18,
     "sha256": "f33f94080989daeb85e7ab152e8ade8e18abc47429225014feef4481252a78dc"
   },
   {
     "repo": "CM-2026",
     "path": "DESIGN_NOTES.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 1062,
     "sha256": "434a42db064a89d984f12a280bcdda700aca39c3add03890c90bfc21fe0aaac8"
   },
   {
     "repo": "CM-2026",
     "path": "DISCLAIMER.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 3268,
     "sha256": "2ffa824e49533a519115919280c20c4c575de5633fc3a2f04c1f313f0a5167d5"
   },
   {
     "repo": "CM-2026",
     "path": "DOCUMENT_BUILD.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 780,
     "sha256": "9c9177030b7e8d0deb7e9d6580eae8ed72e0cdb4dbb1d4f857b59571f458b72d"
   },
   {
     "repo": "CM-2026",
     "path": "EXAMPLES_MANIFEST.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 2692,
     "sha256": "0604f15721047b4bcbca10ae85fa0a8ac0646df1563d49f2d523e54206fb05fe"
   },
   {
     "repo": "CM-2026",
     "path": "LEARNING_AND_REVISION_LOG.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 2716,
     "sha256": "53a86c1ccbee2197fbcb407ce6602eddfa445296d7c1879a66db5d52f61a9a35"
   },
   {
     "repo": "CM-2026",
     "path": "LICENSE",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 631,
     "sha256": "e45a9edd36d93473c975844d7affa14ce1c398d43ec94241cb789f71ab0ba8a0"
   },
   {
     "repo": "CM-2026",
     "path": "LICENSING.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 2877,
     "sha256": "2e1a47fd7cfce6bb9309c7a8261f551ecd6135ea6673e30ed31cd030f4b70d73"
   },
   {
     "repo": "CM-2026",
     "path": "MAINTENANCE.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 3066,
     "sha256": "c4214001bd3e9e71810a951b0a5cfd38de49ff60ed8ca2bd0f878869fdb25380"
   },
   {
     "repo": "CM-2026",
     "path": "PORTFOLIO_INDEX.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 5222,
     "sha256": "d6ea04a2b8c06ca673db19a4140118bd394c15ce2ea55fd53db0aceaa1925ed2"
   },
   {
     "repo": "CM-2026",
     "path": "PRIVACY.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 4568,
     "sha256": "649bbabbcb178709ae09d469a117b2da168eda9fffb2e86450b85b959062ed89"
   },
   {
     "repo": "CM-2026",
     "path": "PROVENANCE.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 1694,
     "sha256": "ba12d12d19dce209fe0f0399c605332ad549cb81113d83474ddc9625169aad7e"
   },
   {
     "repo": "CM-2026",
     "path": "PUBLICATION_REVIEW.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 2855,
     "sha256": "1501fa28c5f2eb38bee065ae0c603048774bbae1273eef881dd0f4fc3b3c536f"
   },
   {
     "repo": "CM-2026",
     "path": "README.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 4717,
     "sha256": "63e374cab9575c350890eab35f766b441e9de4c0fcc439a7691a7ad237167ec6"
   },
   {
     "repo": "CM-2026",
     "path": "RELEASE_MANIFEST.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 3878,
     "sha256": "b09c310bf8c647c7472bbd370907901628acbea43010a6cbc3070c8bdb59872e"
   },
   {
     "repo": "CM-2026",
     "path": "RELEASE_NOTES.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 1928,
     "sha256": "394b891f767e630b95d3d5a7c93e9ee0e5f09fa8a7e58bd3724e0661ca0868e1"
   },
   {
     "repo": "CM-2026",
     "path": "START_HERE.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 3385,
     "sha256": "caab036df782bcf94aca50933ee05054e26262501e0bf91aef29033718a3be7f"
   },
   {
     "repo": "CM-2026",
     "path": "TERMS.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 5394,
     "sha256": "edb1a9d74a97306255948e8e5e232481f92a7b9475b614d451fac35b5be4e0b9"
   },
   {
     "repo": "CM-2026",
     "path": "WEBSITE_SECURITY_REVIEW.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 6726,
     "sha256": "f33cc06b7c7a8933d5f90bbe2183b1eb6584ab18986e731b8a8909fb1bce1542"
   },
   {
     "repo": "CM-2026",
     "path": "assets/favicon.svg",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 270,
     "sha256": "581341b5defd1e476a1fa095b1d1603fc0efa2265861bab8aece2e5f4a8a24ad"
   },
   {
     "repo": "CM-2026",
     "path": "assets/img/collin-george.jpg",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 23160,
     "sha256": "6cdf15ff1c9b95e2c5f10f1df3b3cdb9c31463354b8a993cfaa0e674b5b364ad"
   },
   {
     "repo": "CM-2026",
     "path": "assets/portfolio.css",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 23712,
     "sha256": "5cbddac69422f071ae8fba3048c6fdecf9cc63b2670affe1aaeb6b18e7eb3a43"
   },
   {
     "repo": "CM-2026",
     "path": "assets/portfolio.js",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 1691,
     "sha256": "07c7fab8af93da3f61bc556325e8072447dd1493a8825e26070595356b366dd3"
   },
   {
     "repo": "CM-2026",
     "path": "index.html",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 21386,
     "sha256": "8c55205c5671d5e89f38a571c5f8e325d636c93c4887c2dcede926ba99f08d6e"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Build-Report.ps1",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 25186,
     "sha256": "0cbd52307eaab19fae52103f7eb8c9529e517697c381985b5b9c69fa0c4d7127"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Get-Enforcement.ps1",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 5543,
     "sha256": "1bceafdabefe70a53304eca15bb9fb0f2c1cbb9f68665a27e489aa02f14b862f"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Get-Shortages.ps1",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 5065,
     "sha256": "cef09f64428d53b454de0bd6494a30f06ff74e94207238184272385faf888a5a"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/README.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 9203,
     "sha256": "4cab4ec2cd4e14bc936e01b1fd491db1473e755df3357b253b979f45e5372b91"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Resolve-Establishments.ps1",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 12273,
     "sha256": "2ed4f62029aef19b36173a333d592fc0ef88a59cfa38d22ba59285ee09947775"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Resolve-Suppliers.ps1",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 21782,
     "sha256": "3cdb4059f6115dffb5683106f71d1de682bae143a04ffb6e6e970e4ed6107738"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/index.html",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 151578,
     "sha256": "288b86466a562eeadaf878e96ea36a961f9f42450ad8a976c3e16491792c59cf"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/reference/labeler-rules.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 8321,
     "sha256": "311f66a708a3419eaa03bd43dc3492fe36fbe4db9201a2b8d03733920fa424ae"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/.gitignore",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 378,
     "sha256": "4bfb8a1221cd27db4dd65c21760a1d0c15868e19ded3cf58b66673877d4f928a"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/README.md",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 1540,
     "sha256": "9c05ed711295939504616e418559765f1801859a4d448c76b47c88def07939a7"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/assets/reading.css",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 6772,
     "sha256": "7b09bce1bde74e19dfbdd62abfe735c9f46a73763862655a825692a0a5833691"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/assets/reading.js",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 3749,
     "sha256": "341b1480c6553cc7e10cbc18faa248a1c7971f3d9c344aa92bbfe330ae5ab776"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/build-site.mjs",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
-    "bytes": 36892,
-    "sha256": "1e943152e2e8a7d37e7156eef3ff0ff3a418a2fb74df0f5a6678b596021f7437"
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
+    "bytes": 36990,
+    "sha256": "c6cca6cfd1f27ae35f39475bf02632666c75071f9241c4fdb293f5d9f0160d58"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/check-site.py",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 11959,
     "sha256": "21c79aa8d0c14773075f75f6bcef2389c51a0ef5ab894ce9c2076c98c4bf1c23"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/dependency-pins.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 730,
     "sha256": "d1453d92ff8f9ad3a4b08167cf0d8a767038466c4a5047b1f77128271e3ec1d2"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/prepare.py",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 3521,
     "sha256": "48e1d40172586061863a052d65bd8b915cb97a910f10c4bca1f32e5a4e0f3234"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/projects.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 5586,
     "sha256": "aaa5283553fabe80da247efe2928c5ae638f62731ed1e5955ef98b3c0fe34da5"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/sanitize-html.py",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 4376,
     "sha256": "837890975a15db44aebaef21b9a161e09e9427cbc61fcf4272595421d3237b08"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/security-headers.txt",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 2052,
     "sha256": "0ccf04f1e775b046de97b86a470e79a29f4860ea97002453912b76bfb363589c"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/security-validate.py",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 11807,
     "sha256": "2006f7b10c804a1006e24a1f15b917bc8f7e7734ca773e1d0740bba2e10e213f"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/site-config.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 45,
     "sha256": "0ed7b8594767817212b5da5abb42dbf25d03a2ae0781b1ddf6e438d158a56b8c"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/source-integrity.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 118961,
-    "sha256": "210fb844d244a8289a548aee109a1a02e8c86f0500120d7851190f463df1bca6"
+    "sha256": "b049ba9c4885c8204391af03d57214108adaf12a4950e65ee8745f1cfea605fd"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/source-pins.json",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 1655,
-    "sha256": "bd9cc5466e3cc44f5c50544007c7160bc9cf73f758e183be26282f4601621df3"
+    "sha256": "c0d4d2807a1325322499a3c596875298c31ee601e77e1f47cc4b1e64c2a79bf3"
   },
   {
     "repo": "CM-2026",
     "path": "wrangler.jsonc",
-    "commit": "afd44c7770bf12544d1d3a9601700b52bf1a27b2",
+    "commit": "414a986771945b6942a6c66f8f6bd11dd8001aba",
     "bytes": 948,
     "sha256": "354f4ff0277226f23253cfa8aa63127216ab23a9ae12a4139ff0dc5fe3c2dc62"
   },
@@ -2892,464 +2892,1052 @@
   },
   {
     "repo": "MCAT",
+    "path": ".gitattributes",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 105,
+    "sha256": "e224481510fe12f1c8e85debca9cd4efbc0c2d4073421ffc11f8a3c0b4405c93"
+  },
+  {
+    "repo": "MCAT",
+    "path": ".github/workflows/draw-structures.yml",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1186,
+    "sha256": "67ce76ad87a3c75b3584586137a8571b0ec9f96506ff068c3ef96180cdcc2ab0"
+  },
+  {
+    "repo": "MCAT",
     "path": ".github/workflows/validate.yml",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 1983,
-    "sha256": "b298f63c47115d9bfb95e2cc393e01550841f6b5ce9b68f36a1a22bf6bdc4e5c"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 3528,
+    "sha256": "9c452428cbdaca36e60ecfbf39d010ebd90c1c3af9c40b4afb58c3491cd83bfb"
   },
   {
     "repo": "MCAT",
     "path": ".gitignore",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
     "bytes": 80,
     "sha256": "86ec7d459bc0f85192ac7fe7de3076df98fdf8c7100c4a04a900111e5618b14b"
   },
   {
     "repo": "MCAT",
+    "path": "CNAME",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 23,
+    "sha256": "8a78144c3459f2f3cf1984f3fd9c0ae86bb8ae68ef80fa0fbe66f20ed9bd967f"
+  },
+  {
+    "repo": "MCAT",
     "path": "DISCLAIMER.md",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 3733,
-    "sha256": "513f20934f75f14a53972a9d431a98e8c06c60999d06fe60455e8499421ee267"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 4097,
+    "sha256": "b1b52f80818b1b14258b340ca22c60dd229541bf5321ea058967762753bf7952"
   },
   {
     "repo": "MCAT",
     "path": "LICENSE",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 1846,
-    "sha256": "a016d5ce9199a813b74046cac7d723403900f09ff53eb1dd38694beccc0977d1"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 5701,
+    "sha256": "6d2e6cf47b4f63a7cb474c31e47ae269e424c10b428216d1895c12eb3233b3a6"
+  },
+  {
+    "repo": "MCAT",
+    "path": "LICENSE-CONTENT",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 2173,
+    "sha256": "24d3da2fea50a2c631256b520a09aeded6f479d963f0e6a2d668f825266199be"
+  },
+  {
+    "repo": "MCAT",
+    "path": "NOTICE",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1048,
+    "sha256": "bcf6367e451cc8fec95f5b7a393ed7c4d346d81a25846895bc5438b0f07ba415"
   },
   {
     "repo": "MCAT",
     "path": "README.md",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 36025,
-    "sha256": "0fc8f07281f9bbb6b83cc64fa0c1e100e0a2b786a4f3e08815265dde2a9aef22"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 28378,
+    "sha256": "16c7d95a8a96596b480bda65cd08d22f3764b8813861646d51f59cb23e08bf2b"
+  },
+  {
+    "repo": "MCAT",
+    "path": "_config.yml",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 257,
+    "sha256": "32deb117843acbcc0eca838f476c3820b946cd0a0a914c947ed8eaceda627c3e"
+  },
+  {
+    "repo": "MCAT",
+    "path": "aamc.html",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11683,
+    "sha256": "6af0908dd96d87ce8894ceb110b7f4954c626626f16994cea1e5cf6a14d966c3"
   },
   {
     "repo": "MCAT",
     "path": "about.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9545,
-    "sha256": "04defc5e0330f0973b1ef9eb646832c852621b7ff621db63f2031c1347347bed"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11684,
+    "sha256": "43c34379216e95c8731ca359af7e76fdb4010adb66ebcc309d5cfd306f38ffb3"
   },
   {
     "repo": "MCAT",
     "path": "css/portfolio-theme.css",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 13433,
-    "sha256": "69bae01c582be1212e22f37707620342fbd0fcfb8b5b47ade626ae18de334706"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 16990,
+    "sha256": "b3b3f1c498f3809d3ca961da48eb0e57aae5712f7eee759def1f9c6a91b587a3"
   },
   {
     "repo": "MCAT",
     "path": "css/styles.css",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 38794,
-    "sha256": "714b42bb350d3e149410d9140cb5df7e3af6c42a0e2de76695f4a4cbcf538603"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 67947,
+    "sha256": "696a291c5f80e4b62e8015156c36925b6e5302481c89df29b31c34acd683a2db"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/aamc-prep.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 44355,
+    "sha256": "eb7989510fd613670be82c1c1244b643485b94e1be1997ef650eb9d811093bbc"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/bb-diagnostic.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 67362,
+    "sha256": "46f378b1ff87a3bce25aaebb2a2cd2cbab4c9ab2a34e4937f9fed8cdce7be4c2"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/bb-flips.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 19430,
+    "sha256": "b6270542deeb346fdafe67aced4663d42dfd12ceaeaa09784f556f3e961ffb6c"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/bb-pics.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 59929,
+    "sha256": "c67f07c3ce0c79f08f1e3dcd397d773e697e4215ba16da66cb07a91d983f6cef"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/bb-pool.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 222385,
+    "sha256": "b793ffe919220903ded9f433e4e2f8368833031400b8626f56ae50b9310ec9f0"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/bb-test-cards.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1540363,
+    "sha256": "c47117f8e034a43bc7da9b59ee3c82b0da90a2bdb36d3a3f3f9b001edefd3017"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/cars-diagnostic.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 83740,
+    "sha256": "bb39c0069fc18f285b1bc11d4523ef0cac21bfe0b2dcdf98263f93fdfed24101"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/cars-pool.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 288388,
+    "sha256": "02b42d6d5c1456f79795f101018c5d14aa4f95bde1c24b17a05236aa4d9ee34e"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/cars-test-cards.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1981743,
+    "sha256": "2457f4d5d9a8ef1f664becab8279fad00402a1eb70ff6cf64d0c47fec768d554"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/cp-diagnostic.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 94641,
+    "sha256": "85ef1bd3c18e26ce77e0011d156ba04cf980ece4bf8195d450e5bb3a19ddfde9"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/cp-pool.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 241647,
+    "sha256": "f03b3a39c7fda34e4650833cbfd7a337a33f9305f0af69d0765a1f16deae11cd"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/cp-rules.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 46769,
+    "sha256": "13b02172409cb9b3e9e8858fcc805f5adbaeb5e16df4a232e5173adb195e2e28"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/cp-test-cards.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1403827,
+    "sha256": "c58a17f0b7ce0c8ebf6f6331b06e440d5dc45aa52f549b136056ae27bd1ebace"
   },
   {
     "repo": "MCAT",
     "path": "data/exam1.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 233954,
-    "sha256": "e8d72a461f78fec12e5d2f54634965657c7ccc0c6cb7bb18ecc1cc7e14f36f67"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 234277,
+    "sha256": "e005300f52782c2ae871c6b9cbc41206c821db808372c4ffc278bca38d5df417"
   },
   {
     "repo": "MCAT",
     "path": "data/exam2-bb.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 107830,
-    "sha256": "ffd9a7245a7e214b11e6c46cb9ffb15f0dc7696db4f273731a04297a03f638da"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 110869,
+    "sha256": "a02d3a6a58047cbb0668d258ffc3e957bea9b2910faa856360b4d04f9c2b0edb"
   },
   {
     "repo": "MCAT",
     "path": "data/exam2-cp.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 93180,
-    "sha256": "9923f1d4b866936aa4a9be9217abbfd2453f5d07b11b7255c7d696f82b31308b"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 96011,
+    "sha256": "30b05495d4600276703a254f9c43eedb59775809dfed878850753bb4ede6d336"
   },
   {
     "repo": "MCAT",
     "path": "data/exam2-ps.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 93515,
-    "sha256": "c3894ad775d2a10bbc5c99fa8025e9f9117e64c0a1101dc3082f3fb780d4594c"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 96538,
+    "sha256": "5798173472e2f1143a85e0884953ade73c7bb13b657d6ce6646de845b6e8ec52"
   },
   {
     "repo": "MCAT",
     "path": "data/exams.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
     "bytes": 1986,
     "sha256": "f8c2f7957cd5d7f67c9571a83d32daf947e7f09465c904533839ac2e40dd7441"
   },
   {
     "repo": "MCAT",
     "path": "data/passages-cars.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 223374,
-    "sha256": "7659c5603043cb7202481a34ff9316e4b2cff6e294c8a24da34e0c3e8f4e1b32"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 176957,
+    "sha256": "0abd458fa3be288c99bab83cb862e9663f2b9cb69cade16d9fa4a22650d6c4ff"
   },
   {
     "repo": "MCAT",
-    "path": "data/passages-data.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 111238,
-    "sha256": "d21b6d8879896af42b88a0b82ebd59e954b568c72b6d850d7876f95f9dc389c4"
+    "path": "data/ps-diagnostic.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 75536,
+    "sha256": "f0e99b08a0968040795c30c586cfa0b84f355a689e4df677eb2d1ebdd82db1c4"
   },
   {
     "repo": "MCAT",
-    "path": "data/passages-science.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 164393,
-    "sha256": "5abb3afb74d32ee6023f2c0debf26a992981702836dacd42d529462689a2d9bb"
+    "path": "data/ps-pool.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 240320,
+    "sha256": "43475b2ef542fb44de4b0e75e83a9ae91f1dc0b9e1b620c6ef9552901cf231b3"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-behavioral-1.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 183295,
-    "sha256": "20621d7b0de407b9205f50483dc813d1d8a6b9e91411b08e3aa9821264fd18f8"
+    "path": "data/ps-test-cards.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1419023,
+    "sha256": "9450b5706c02c55651cbc4b58c89e0bbac9a23dcac2c28d2036892c0f711cc68"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-behavioral-2.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 210126,
-    "sha256": "95f86e36ced7a62d390072ee83aecc7d9eed2cc1a46b86d9c447041d0656a424"
+    "path": "data/qb-aamc-bio.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 141965,
+    "sha256": "879abeb560f95ec8a18bb7010471037a6617d8863ca7f84ffa496958dffac6dd"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-biochemistry.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 241090,
-    "sha256": "8336f6e3a77ce1897bd2352d9dda2090d15a25564feaa43efce97c282186a3d1"
+    "path": "data/qb-aamc-biochem.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 88379,
+    "sha256": "a32898c2aa7b33a8a1779325a40af07f1892381845c1a7953446e00dfd339a79"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-biology.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 255386,
-    "sha256": "e8f2dc3516ec0ade5f182ebc3f8919aade747c931153ca3c6769ccab01514ee5"
+    "path": "data/qb-aamc-cars.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 91391,
+    "sha256": "6fbe6d88d76547d1b0901fd4be1f8cff2eed9ecbad6b22034d4319d2de254476"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-chemistry.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 225153,
-    "sha256": "0a7df7b8dd8d32b0915e72b26116dd96c2077a49bd548fcf5cc475cf8004183b"
+    "path": "data/qb-aamc-chem.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 194298,
+    "sha256": "868020ff47af93e92703e703893ec533e31e82407c68b321db1401e161fc80ff"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-equations.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 58547,
-    "sha256": "d167cd41842325c6f1be0640d4260bcfe08ddc25f44189f867649e2acd7d1354"
+    "path": "data/qb-aamc-fl.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1061886,
+    "sha256": "163a29209d7a9fb03e1d7dfa73d1093b36a75c2bb41ca7f53a438f2c61bf690c"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-physics.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 117699,
-    "sha256": "d318e34e95c3607e1abcdb8bf36c435e1e28582e018c76fd8cfc0325e335e977"
+    "path": "data/qb-aamc-iqb.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 86525,
+    "sha256": "08ef9bc736444bd49705a59d96613059af42205d92f8fff9bd978e5fb5231bb2"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-variants-1.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 123610,
-    "sha256": "26654e3557aad0bb95d14f37db7a110fa926dc8868b6edb31bbe4c8e4af537f9"
+    "path": "data/qb-aamc-phys.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 136848,
+    "sha256": "85758bcf5d055ef42026a7401780001280a7b724c086ed2ae4954dec8f0f8d8a"
   },
   {
     "repo": "MCAT",
-    "path": "data/qb-variants-2.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 116176,
-    "sha256": "28c51e3afe12454942f55f4c996fe0644990a0551aefe83160bb5d71fd9d9ecc"
+    "path": "data/qb-aamc-rules.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 13973,
+    "sha256": "a920ff4112e9a9e62c19edddadc0d47b504ac108a65f24f86e40d8152db0a735"
+  },
+  {
+    "repo": "MCAT",
+    "path": "data/structures.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1667635,
+    "sha256": "c45d6f1da0ba86d5497a5649e8d5c93f11c95ba03d5f1c23aec62c616284c9e4"
   },
   {
     "repo": "MCAT",
     "path": "deploy/README.md",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 1167,
-    "sha256": "68b4ebf557d2a17030823f9f70904cb331e866643a4545a62d69aa5c99c6d541"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 9888,
+    "sha256": "33124b8b50f2f7cd79a9005205f02589882cea7f480fc01fb2a79e1e03962fee"
+  },
+  {
+    "repo": "MCAT",
+    "path": "deploy/cloudflare-mcat-headers.mjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 3971,
+    "sha256": "8d7c24ab26c09fc40d4ef54c6895fda62dc2d8457484f8a303946866e72cd524"
   },
   {
     "repo": "MCAT",
     "path": "deploy/cloudflare-mcat-proxy.mjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 1812,
-    "sha256": "5b070e086efb0b0b00396f8b5eede62ce53c029474cf848899f8d987442330b0"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1514,
+    "sha256": "a3fe228d28b4c5e2c1b2e0710d866d3b63cf303369c24a2aaa0dc1e391d46a44"
+  },
+  {
+    "repo": "MCAT",
+    "path": "deploy/visits.sql",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1307,
+    "sha256": "225ddeaa013c1bcd251cd28fbf2702cc7695ddef806f89c38c5db73bd1f808e3"
+  },
+  {
+    "repo": "MCAT",
+    "path": "docs/AAMC-FORMAT-2026-11-15.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 110985,
+    "sha256": "0f52fad46e1db69bf556900567c8d3894504f704b44ec1a221d1168f2827fac1"
   },
   {
     "repo": "MCAT",
     "path": "docs/AUDIT-2026-10-28.md",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
     "bytes": 11648,
     "sha256": "5540f05fb5f153b6d9c312315c0ccdf082fef4004715970a9330606d5f4908ae"
   },
   {
     "repo": "MCAT",
     "path": "docs/EDITORIAL-2026-10-28.md",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
     "bytes": 7432,
     "sha256": "4747a13bd9062513845df8b0ba663cbc43717fc679496b75f8a15047e8a66da5"
   },
   {
     "repo": "MCAT",
     "path": "docs/LEARNING-GUIDE-2026-10-28.md",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
     "bytes": 2946,
     "sha256": "ac3cf065a775afaf7e9dd0c6a205e0b84aa3d97126ee4f39cf07e4902a34a6b4"
   },
   {
     "repo": "MCAT",
+    "path": "docs/TWIN-MAP.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 19499,
+    "sha256": "918e0f916c6dd245acd00f480a9c69029c3886635b1c36b6dd7761042e265def"
+  },
+  {
+    "repo": "MCAT",
+    "path": "docs/TWIN-REBUILD-2026-11-15.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 9215,
+    "sha256": "297e2111faff659338006eb462c327b0322a241e72cd424677daaeb17bf0c80b"
+  },
+  {
+    "repo": "MCAT",
+    "path": "docs/TWIN-SAMPLE.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 10147,
+    "sha256": "10ccb7376c31b00a5248215f1cc27cd7621092696d9f9cd7630beb742773729f"
+  },
+  {
+    "repo": "MCAT",
+    "path": "docs/cp-test-specs/PE1-spec.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 17791,
+    "sha256": "21bcd8c746e6a5f4671cd86f9b2fe90c1b38fa7a444dfe906a7c16e99af06526"
+  },
+  {
+    "repo": "MCAT",
+    "path": "docs/cp-test-specs/PE3-spec.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 16966,
+    "sha256": "e6d5b9be46aea66cd4ae8862471bab647cdba8467f4c75457864096a80026891"
+  },
+  {
+    "repo": "MCAT",
+    "path": "docs/cp-test-specs/PE4-spec.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 16819,
+    "sha256": "e669a471e6e46852e877455d31dd2430671e250757bacc021f6553fec2371e42"
+  },
+  {
+    "repo": "MCAT",
+    "path": "docs/cp-test-specs/PE5-spec.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 16261,
+    "sha256": "a44c003b3be1cb814669d4b3f44e7ef614b25ed2aa6751c0fe1dcf0ffbd1b0a7"
+  },
+  {
+    "repo": "MCAT",
+    "path": "docs/cp-test-specs/PE6-spec.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 15728,
+    "sha256": "d56d56dbfb662d64a861617eb640544991f6d44da4ef8f32ccf546ff9dca3781"
+  },
+  {
+    "repo": "MCAT",
+    "path": "drills/cp-weak-spots.css",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 4198,
+    "sha256": "caac7c5cf761fe42ae2ebeb3ed7a8ba6e68208da83cd0d66cea25d4cda73e05b"
+  },
+  {
+    "repo": "MCAT",
+    "path": "drills/cp-weak-spots.html",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1047,
+    "sha256": "b41db79cd870c0d254c4bbdfa239bc6e5008ee67846c4de1245ed09b2b15fd62"
+  },
+  {
+    "repo": "MCAT",
+    "path": "drills/cp-weak-spots.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 27392,
+    "sha256": "eff47827b0e7eeab13b90729969bb4117a28b9bee049db8fb1744ed93719deb5"
+  },
+  {
+    "repo": "MCAT",
     "path": "exam-results.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9552,
-    "sha256": "99ed16a81700add4f396e834a44b6cca80129b356a6f3f92368a969d6ffec391"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11691,
+    "sha256": "67f8d8be2ae50bca0d27c993bd6a01de7bed655fbca14d19ae1f8361a709de3b"
   },
   {
     "repo": "MCAT",
     "path": "exam-session.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9552,
-    "sha256": "f786371d7a446c98d6794e6f598b77e84b96232102ce596dde73aa40a2b988c4"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11691,
+    "sha256": "88ce714bab2b522e008c9653e6a7f0b9f4641ee27e3c2681c91dda20b8485736"
   },
   {
     "repo": "MCAT",
     "path": "exams.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9545,
-    "sha256": "d41c61324fb219884931b11ce9eb0189d8b6944dafe73fd18c4facf36594bbc5"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11684,
+    "sha256": "f9d8f3b4c45e4cfea4183b8dc183dcd33abe52992d50324894b01438ddfaf8d7"
+  },
+  {
+    "repo": "MCAT",
+    "path": "flprep.html",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11685,
+    "sha256": "4eaeb774c55555e55108c41ab42c599ab923c276a7362dfce8a2849580f39d5c"
   },
   {
     "repo": "MCAT",
     "path": "icon.svg",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
     "bytes": 368,
     "sha256": "f41374159e605ed2d1a3f109afd3a63de93d928c8070b4094a8f1e17c8219f7a"
   },
   {
     "repo": "MCAT",
     "path": "index.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9537,
-    "sha256": "6990542a95fc42ff49870cbdb3fe4a331adf8093e0863a21e4422ff0c06483b6"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11676,
+    "sha256": "89b27b06208f57d215cd66cc5f78d07e2abb4310c892e8d14bff589a78eadf37"
   },
   {
     "repo": "MCAT",
     "path": "js/account.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 13941,
-    "sha256": "0c081e31f51e321ff9400f4ddc6c3ec7a00ed7f10f339193c6d95919454a4006"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 28508,
+    "sha256": "42115c5e890400d8e675a4f269b78651057e8b5fe0123ee5825d3eeb19e087a9"
+  },
+  {
+    "repo": "MCAT",
+    "path": "js/actions.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 6789,
+    "sha256": "922f9e8cc301a287412f54de735f2b9f75e99544334fa94959cf881f3a3e521a"
   },
   {
     "repo": "MCAT",
     "path": "js/app.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 172003,
-    "sha256": "1823df9fa049f07e345df9497ef2bad6212c0224852f29217e535c6a389778b4"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 273659,
+    "sha256": "30d8e3bf1d31f8cd5f8ff96d69f5c087cc853009af924c147a67b0990da46272"
   },
   {
     "repo": "MCAT",
     "path": "js/cloud-config.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 259,
-    "sha256": "7b08a5ad357e7b13587d11422f8c15d257983321e4ea11dd05304fd016c51d47"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 381,
+    "sha256": "191095839f69f241ba2fb28a666a19927b95af6851220fdd58b0bbdb4fede1dc"
+  },
+  {
+    "repo": "MCAT",
+    "path": "js/daily-plan.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 25121,
+    "sha256": "4d04462bb905b68430fa249b280427c50e9172eabac8fbd5dc53e97bb8cdbb6b"
+  },
+  {
+    "repo": "MCAT",
+    "path": "js/data-css.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1537,
+    "sha256": "bedea785aab1ba37af27a981abd6dbe422b54fd5dec03494268416828fbee390"
   },
   {
     "repo": "MCAT",
     "path": "js/learning-evidence.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 8673,
-    "sha256": "9f6d8169a1dae7d639f40e574c1390172c222c61c49afcc7e6f84f0c9c301ded"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 5246,
+    "sha256": "c3d89eb435c0f35e059937927836dc2a8fa7270a9736a6f7b31c71dbb4e04b57"
+  },
+  {
+    "repo": "MCAT",
+    "path": "js/mastery.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 150231,
+    "sha256": "4ab64eeb67a079ab7633794a808ebfa9ed80d1685a5a75b87321d887d414e1a7"
   },
   {
     "repo": "MCAT",
     "path": "js/pages.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 5521,
-    "sha256": "a3075d83064286ea29e1078fb39542cbd690b2dba535e2cc37473c5a49394a96"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 6124,
+    "sha256": "167e80adddba503a01f0da3d0718a853e98021be1f9c12cfdd898aeb556b3709"
   },
   {
     "repo": "MCAT",
     "path": "js/study-path.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 21210,
-    "sha256": "bb05e60986ed21c7a82602239687d9d2b5f8c7579fae06acd54e156f863257a2"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 10024,
+    "sha256": "d35a37e534aef4c6165f6b8bcc3a13e3e9ed54f5b8c49130e35d038f95f35ce8"
   },
   {
     "repo": "MCAT",
     "path": "js/study-timer.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 6723,
-    "sha256": "6a5c0db144c165cbef65df84c68032ee08edc100f1793bf7e63607827a710f3f"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 7301,
+    "sha256": "a4241a7cc5cb1f3f7920b339783d945fb06f82ed95b0a3f88fb5c96996bb7fa0"
   },
   {
     "repo": "MCAT",
     "path": "manifest.webmanifest",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
     "bytes": 437,
     "sha256": "d1dbb0eda4df2d7c3f9dee62dd967b6448eb800df15e044c77049840ffe614e7"
   },
   {
     "repo": "MCAT",
     "path": "passage-session.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9555,
-    "sha256": "a5eb5e29681b63fab58cea3a061e44665063c8c49bf1b51dd71984c9442eefbf"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11694,
+    "sha256": "779f2fd6184905199afbf28fe0a19d6da3e07d0cbf4f74e48f053d3aa550a7bb"
   },
   {
     "repo": "MCAT",
     "path": "passages.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9548,
-    "sha256": "1382398ecfacb6d46762dfce1be07f03bb35a6fb4e8f91ac49e9f75369e364b9"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11687,
+    "sha256": "bba7bd101dfeb48dc0cddef8672c137be587a63d35d5fede19b20102c9c73da9"
+  },
+  {
+    "repo": "MCAT",
+    "path": "qr-past.png",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 5422,
+    "sha256": "d55f7776a2356f18091b646e13ea3440f4609a26f56e2a7ca05e7d44e1321cdf"
+  },
+  {
+    "repo": "MCAT",
+    "path": "qr-review.png",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 193732,
+    "sha256": "915c104159a56dfc8edf7d7196aa1429bc9f6d926db2c0ae25eb0bdcb8916937"
+  },
+  {
+    "repo": "MCAT",
+    "path": "qr-timer.png",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 262242,
+    "sha256": "92f6518223c1f21ffe645d5821cdd9758d7b77ec985746e9dcb61df93c4c2e81"
+  },
+  {
+    "repo": "MCAT",
+    "path": "qr-timesup.png",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 200315,
+    "sha256": "50c67f3ff046db6f904f8daa2f79a1f2632e62d19899303fbca3595dc1da730e"
   },
   {
     "repo": "MCAT",
     "path": "recall-session.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9554,
-    "sha256": "85100e663db8495bec2ee7c28cc73b774059a9a30237aa0f98484528f2cf2b10"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11693,
+    "sha256": "7d71dc64b7cf478687e084a0cf2a3360f047e3a72a2f6f53eac137449e489401"
   },
   {
     "repo": "MCAT",
     "path": "recall.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9546,
-    "sha256": "da60db78b7a10e910b36feae0540b2b4f823bfa78c5881889aba66a3ec3f56c1"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11685,
+    "sha256": "58f540aaab22827f8b3aba7d79b6e8cc65fba095143c7ae89776fc83f30af079"
   },
   {
     "repo": "MCAT",
     "path": "results.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9547,
-    "sha256": "c7ec10ba5892a750e7abaa856d0ee4cf56c772c88ed29fa142ff2487749b1e9b"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11686,
+    "sha256": "9b88b54b7675d7d908d311e9e3833a037ca5b5f47fc61af6a3568db781cdf6ee"
   },
   {
     "repo": "MCAT",
     "path": "score-report.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 9552,
-    "sha256": "02396152db9496b3fd844ce87a639994aebf786003f61df9ea6e5320c381f8c3"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11691,
+    "sha256": "909859bf2a41b5a83721d04ca9f64963cb06e0526ee1a67658ff6df20bcd1c8b"
   },
   {
     "repo": "MCAT",
     "path": "supabase/schema.sql",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 2505,
-    "sha256": "26ffab074a0907c7508a3d29c27f9e9929c93ce98422fd5d31b0627d9247cf51"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 3632,
+    "sha256": "44c86d4c04bdf40ec22b8488c21a8b866d121ec6b2b6f1b7560bf5fb8d901e36"
   },
   {
     "repo": "MCAT",
     "path": "sw.js",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 3213,
-    "sha256": "9a1b2999826602406f55a6942443a7c5cabe5f8d4b96fa5bb6d81d2beb88e675"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 5548,
+    "sha256": "9ef837e3bca051b31e0a9d275fe189b237e28cb83b12a1f6c5b463dfdfef6df4"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/assemble-twins.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 2044,
+    "sha256": "dc90bd6b41d9b9a86c633b3ba231ec5a2d65c4f7c46e2c02deeb61a62899db52"
   },
   {
     "repo": "MCAT",
     "path": "tools/check-content.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 978,
-    "sha256": "5e44660f21ca15c1f18443ba8dee35014576fb0e270b6bc2eec45ce13c7b0cbb"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1324,
+    "sha256": "6cd0d61907c33d7b381aeece2eff4695d170fd8d95600a88d869c31dd9a42dbf"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/check-twin-set.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 6917,
+    "sha256": "c12c7bf037a141fb04e43cae3327d5b0e633f8dda7d36844e72d5b17adb0e666"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/cp-test-specs.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 3146,
+    "sha256": "550cdfa0ad14de340cfc001993e8ae0d1c53c4a76d2905b0dfbf35c1d788afee"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/draw-structures.py",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 156234,
+    "sha256": "5cb729a47ab6db736d6b7c58313aa897952aafa36522934e9d70d15fb635e299"
   },
   {
     "repo": "MCAT",
     "path": "tools/generate-pages.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 654,
-    "sha256": "cd937cabb0894839b3fa22c4f6a3782a4cddbc75a434b0faf1f36982be52538d"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1571,
+    "sha256": "907159395e1258ab96dbfc5aa12a73e06b7d8f571ea724413c780b3b419a2cba"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/method-freq.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 13285,
+    "sha256": "5b5d02db64f38caba832af47caef4f760583c4006de89b9de85be083d70c4a97"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/render-twin-map.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 3579,
+    "sha256": "d47e20924b213fdb27c98e40c5e385fcf8ffe2e6c32189a1668344bd6eff05b3"
   },
   {
     "repo": "MCAT",
     "path": "tools/serve.ps1",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
     "bytes": 2032,
     "sha256": "57bea6c9da06e5183d043e207bd6a3289e639d17d8141d7f70282fa220d4f0a9"
   },
   {
     "repo": "MCAT",
+    "path": "tools/solve-twin-map.py",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 9019,
+    "sha256": "8563dd25223978cd259f044ae45a73c9155e299a8a989a120ade6b89ed5d53c5"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-aamc-format.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 19522,
+    "sha256": "f4bd67ad9707712f6a4c6e72fdc83efd5f30d6c15d64f7681aa895878521a529"
+  },
+  {
+    "repo": "MCAT",
     "path": "tools/test-account.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 6234,
-    "sha256": "12a0b2e48a5991eddf8d0dfec4246d2afa29b07279dd29f7b6f88501d6907804"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 21712,
+    "sha256": "e8c1b9c37b48752b39d26a19fe413a54bafd7f09c74a158a324ea1a59146932f"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-actions.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 10245,
+    "sha256": "c612ef12e3f0225212223598d4cc624658a98e621b0e737b33426631a2c1304b"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-audit.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 6016,
-    "sha256": "05ef79c6028576619afb0a070e4e32991b102b2c443adfbd968832503dc78f17"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 15820,
+    "sha256": "399d37012a50e8267e254e4a491e782fe1450221c99c8e69837601eafc9f7f3b"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-bb-test-cards.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 14393,
+    "sha256": "d85a7d53a68fe12218f2df10364896b6123d5379ea4dd0c0cece135948115e91"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-blueprint-mix.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 30781,
+    "sha256": "54812cc17b6ad301a3cf8f16c0bd1749a72493ba2e03de5d7590b82bd8ca8d68"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-browser.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 10812,
-    "sha256": "eda9ee7fdaaed938a5eb33077889704b6efe6919de22c3939cb503ab3cfe054e"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 44988,
+    "sha256": "1afeba8117b4cbe2eb1aba5d1992cf535f54323c0bf471e30f3065e3794f685c"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-cars-test-cards.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 7858,
+    "sha256": "97f680cbe9af8c2545155693d16b113cdcae86e0547a2351bf9dc46f950cb4b3"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-cp-diagnostic.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 8819,
+    "sha256": "4ffe8889d5321611ef8916572a89f3df4e8a49b51c3abdc8649be90d5b48bbf9"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-cp-test-cards.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 56905,
+    "sha256": "06cd26c8078c8e86a155ef1989a58d2743d5e72491619ea7383f2c277808bf72"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-daily-plan.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 25438,
+    "sha256": "96e44f439f5c86d8b9f7b14b630d682be2eaf55f5d908ba283610f04a45a2d97"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-deployment.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 1868,
-    "sha256": "f34c4c67d468e937e64aef5365b7d8f1f119f0652042255eac8a0a21baf3fc54"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 11988,
+    "sha256": "06d9d54e815442c26ee2b1cd5c214a7d2810d2dc11b1f52a57731afe954fbd94"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-editorial.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 5475,
-    "sha256": "765a0cd481ebbc02718cc104be2f105d85caa8b1cc4ffc89eebaf4b362d9b931"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 5775,
+    "sha256": "627941a010d0f4cc2bf8ef361750739ac5a0e6e294b1db5a765d59b1ef77909d"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-final-two.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 2827,
-    "sha256": "2d734441e48b25037251eae308a2d025f838fc206013859c424e7ea6bccd3d99"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 2820,
+    "sha256": "bc0e83aea8f807495129a5743d63121941e0190470c45304016a59626987aeb5"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-flashcard-scope.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 6566,
+    "sha256": "ef6e373b5d766801a486ef9cd39034f5c1e3066718c8f67bff74c50aaf639b96"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-fuzz.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 4860,
+    "sha256": "acbb9e0169af44c43e73cb881d86724ed4e934237d9d114f277ac60fce90c62e"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-learning-evidence.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 4128,
-    "sha256": "e5a79acba00771dba6819f1e6ce0b6a7fd91197f8c0c2261cdc74fbde32f3da2"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 3659,
+    "sha256": "bcd22ff599d70db074594c0fe96ea7038820c168abe8e6674e9ec89b1039d002"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-learning-guide.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 6720,
-    "sha256": "a17bc770a40b09c947ee644c1a931bd34974ebf8c416f1ed3cab3bc169905caa"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 3625,
+    "sha256": "76c265cca5aa88ce29a85ec44863a427d785f82a604bced3b76718b5c4048296"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-mastery.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 31192,
+    "sha256": "13124005dc6333eb40d4bc5553d03c3f6ef668e2fd899078b1b87d9bc4a650ce"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-pages.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 4222,
-    "sha256": "0d32b754474698038d80c7472f7597340f67a1b97c8c14d185fa8587253f4e3b"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 6595,
+    "sha256": "27b20b7f8a933f0a2c1f052070a7175ada855d67be67fa6ba28ca17d9a3d6c13"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-plan-properties.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 9003,
+    "sha256": "b68823a16903d5c837cac756fa74882b723dd7c5f447b975cf2a6e27ab488790"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-ps-test-cards.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 10721,
+    "sha256": "51f073b0ade8da8ce3ba1288dbf3ba42eb9fdf2622784f700773917dee61c724"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-quiz-review.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 17153,
+    "sha256": "41164118f16b9220b686b4f0f716ec940a409eaa10dfcce3903205bc0453d78b"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-sdk-load.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 5725,
+    "sha256": "cbd99a014075ec8c0970e5713757b9be82217738896207c642ee080eab39e9f5"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-study-path.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 6096,
-    "sha256": "80da71c01416904186fa60c5746cda516c2e9c483cefb6ee7efad052eb4dfa7a"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 21935,
+    "sha256": "5852a18d76cd365cc12d3aa2f0b6b36adf4a7e525d02754aca7380116de229eb"
   },
   {
     "repo": "MCAT",
     "path": "tools/test-study-timer.cjs",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 4530,
-    "sha256": "c431aa1f0923e17ddae9a711935d24c7a0a033719716643d0920f76d8acb14e8"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 5288,
+    "sha256": "0d7b435d599ab03055b402dfdea75bcd8903da4f3710e2208d7c5a5c04e1b866"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-twins.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 8080,
+    "sha256": "73a31d80dae753614b2c8ae2110928d178e8af51ed9a3df507ad08ce93072040"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/test-worked-methods.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 33602,
+    "sha256": "fcf3e0976e00576dd8007ec51d6d61541cf16fcae3d7fae8c68f645360acb8f5"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-brief.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 2322,
+    "sha256": "b103866d7bbfe1bf4b729c5614159690add62ee18b404165d5f448ea6e71285c"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-build/diag.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 95132,
+    "sha256": "66f550f6ae81ebed4d936524e1b5f270973fce2665b43893002d61f6153fab3b"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-build/quiz1.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 48751,
+    "sha256": "813c461e44da3682fb3aca04beb331e358c3b7a30c2d7f7e13aebddacab58488"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-build/quiz2.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 51391,
+    "sha256": "c4053a282d69fbe02b95e9ea4556a65973708f3d73ac21487accd50d18007cdc"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-build/quiz3.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 45517,
+    "sha256": "05fdb1b8d4fdbaa6fad55a9d98e009dbc0b2553ec5e9a4a19770de754002482b"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-build/quiz4.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 51718,
+    "sha256": "4688f227205fde3e29c47fc4e460848f6b38cbee4beb02765805bf6722eed40d"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-build/quiz5.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 48179,
+    "sha256": "5eedc126638e1c4ddcabdae6953f48732478a2e65247eb51d10d1c4f5adb5f75"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-build/quiz6.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 48043,
+    "sha256": "35d8e98c40bb0ec717d84196f1acafff7c055f014b0dd7d3223c9e818cbb2d12"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-checks.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 6433,
+    "sha256": "53248e4e1e76adc3dc4b26bff21fe578d53aee1e46f78d4470114057151dd745"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-clusters.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 3692,
+    "sha256": "21f9ed456924b533a1836cbba5e4341f50bc9f81adc2f3ac36c181d207ed1b50"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-map.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 45022,
+    "sha256": "912508265d281a1c61eea345066546a78c2abe34eb98048dfff49018ac12f581"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-sample.json",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 10695,
+    "sha256": "e4b1d06a4544e92fc348f152a937f3a91b4370505bf2f55e734141c477f87a32"
+  },
+  {
+    "repo": "MCAT",
+    "path": "tools/twin-sources.cjs",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 6588,
+    "sha256": "34de688b8b75eb16e368513d3df65a41303c94df4407291a6d4241aa3ac0ee7c"
   },
   {
     "repo": "MCAT",
     "path": "tools/validate.html",
-    "commit": "b572342d528b8f0f6c2d6f9c84a1ec4536c370b7",
-    "bytes": 12213,
-    "sha256": "3cb1aad22d05c1b62616e1971882f2a1989c6da14a30530d76ef3a360327376d"
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 19263,
+    "sha256": "ee8750a508afce4dd6ad72ec66399f3e55eec7de0dc1ac30eb9d291cad489eb2"
+  },
+  {
+    "repo": "MCAT",
+    "path": "vendor/README.md",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1199,
+    "sha256": "1d97def976f73ad58f51634698ef58bf8ba82b87990708c38e7cb8698edf10ee"
+  },
+  {
+    "repo": "MCAT",
+    "path": "vendor/supabase-js-2.118.0.umd.js",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 218252,
+    "sha256": "ee3be8de192b97cb1d73d1e95d6b82bb1f6b658c0f97c4ef757fc331996ed3d3"
+  },
+  {
+    "repo": "MCAT",
+    "path": "vendor/supabase-js-LICENSE.txt",
+    "commit": "7ffb43b7e01b6ad3ba54af192320e173805a5b5d",
+    "bytes": 1065,
+    "sha256": "334dd6820e2eaeab2064e7c59001b810566728a28a41a7c1dbf69bbee17d0936"
   }
 ]
