@@ -19,7 +19,7 @@ const pos=s=>s.replaceAll('\\','/');
 // Per-document overrides for the reading-page header: a more exact label than the project's kind, and a companion PDF
 // (path inside the pinned repo) linked beside "Download source".
 const DOC_KIND={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'Research proposal · unreviewed draft'};
-const DOC_PDF={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'docs/clinical-evaluation/Smart-NOA-Clinical-Evaluation-Proposal-v1.1.pdf'};
+const DOC_PDF={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'docs/clinical-evaluation/Smart-NOA-Clinical-Evaluation-Proposal-v1.1.1.pdf'};
 const NEUTRAL_REPOS=new Set(['tka-perioperative-review','Breast-Reconstruction-Anesthesia-Protocol']);
 const neutral=(repo,s)=>NEUTRAL_REPOS.has(repo)?s.replace(/George-TKA-Scoping-Review-v2/g,'tka-analgesia-narrative-review-v2').replace(/03_Anesthesia_Protocols/g,'03_Analgesic_Approaches').replace(/Protocol_Comparison_Table/g,'Approach_Comparison_Table').replace(/Protocol_(\d)_/g,'Approach_$1_'):s;
 const FILE_LABEL={'tka-perioperative-review/George-TKA-Scoping-Review-v2.md':'TKA analgesia: narrative review (v2)','tka-perioperative-review/George-TKA-Scoping-Review-v2.pdf':'TKA analgesia: narrative review (v2, PDF)'};
