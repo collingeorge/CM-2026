@@ -2,399 +2,399 @@
   {
     "repo": "CM-2026",
     "path": ".github/ISSUE_TEMPLATE/evidence-correction.yml",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 1071,
     "sha256": "ac5e5ceade8abb3d55650b3cd9b22b0e8295863a4c871f1a7082aebe7a52a0cf"
   },
   {
     "repo": "CM-2026",
     "path": ".github/workflows/full-html-site.yml",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 2625,
     "sha256": "07c203286bd7e19ddd37202f44875bbb63865b8a3e52083297b8083377f2387e"
   },
   {
     "repo": "CM-2026",
     "path": "ABOUT.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 7640,
     "sha256": "9bb86d1edf3630a5191a11fba0ae0d516df07710e259908eeabd232dd2abae18"
   },
   {
     "repo": "CM-2026",
     "path": "AUTHORSHIP_AND_REVIEW.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 2818,
     "sha256": "2b8f8fde331a0a90c9b673728d74cc34543cd03a56104fe6fecf05bffd86c675"
   },
   {
     "repo": "CM-2026",
     "path": "BUILD_SHEET_GBM_SYNTHESIS.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 7034,
     "sha256": "14a8e23da9c0b2007f30962478c5cbbf4c8d243c8ff445578cc6f63210763921"
   },
   {
     "repo": "CM-2026",
     "path": "CASE_EXAMPLE_INDEX.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 5479,
     "sha256": "262d2910cdefcfa7ee81cbf3c635c47366827ba1786e215a0986548c40b0295c"
   },
   {
     "repo": "CM-2026",
     "path": "CLOUDFLARE_HOSTING.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 1982,
     "sha256": "992aa9d86131b95f34440a2c8f4f4f2fb3de233d56560c7727bef19c041259eb"
   },
   {
     "repo": "CM-2026",
     "path": "CM-BIO-ARCH-01-v2.0.html",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 4645,
     "sha256": "48557264631d66894e52aff7ca9a56f848a6b9f05f6d68c216bff57b8ccd54aa"
   },
   {
     "repo": "CM-2026",
     "path": "CM-BIO-ARCH-01-v2.0.pdf",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 82558,
     "sha256": "9275912618650fe9210a513f13c8500daeb55354b8c9797eb4f02a730639e9f6"
   },
   {
     "repo": "CM-2026",
     "path": "CNAME",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 18,
     "sha256": "f33f94080989daeb85e7ab152e8ade8e18abc47429225014feef4481252a78dc"
   },
   {
     "repo": "CM-2026",
     "path": "DESIGN_NOTES.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 1062,
     "sha256": "434a42db064a89d984f12a280bcdda700aca39c3add03890c90bfc21fe0aaac8"
   },
   {
     "repo": "CM-2026",
     "path": "DISCLAIMER.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 3268,
     "sha256": "2ffa824e49533a519115919280c20c4c575de5633fc3a2f04c1f313f0a5167d5"
   },
   {
     "repo": "CM-2026",
     "path": "DOCUMENT_BUILD.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 780,
     "sha256": "9c9177030b7e8d0deb7e9d6580eae8ed72e0cdb4dbb1d4f857b59571f458b72d"
   },
   {
     "repo": "CM-2026",
     "path": "EXAMPLES_MANIFEST.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 2692,
     "sha256": "0604f15721047b4bcbca10ae85fa0a8ac0646df1563d49f2d523e54206fb05fe"
   },
   {
     "repo": "CM-2026",
     "path": "LEARNING_AND_REVISION_LOG.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 2716,
     "sha256": "53a86c1ccbee2197fbcb407ce6602eddfa445296d7c1879a66db5d52f61a9a35"
   },
   {
     "repo": "CM-2026",
     "path": "LICENSE",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 631,
     "sha256": "e45a9edd36d93473c975844d7affa14ce1c398d43ec94241cb789f71ab0ba8a0"
   },
   {
     "repo": "CM-2026",
     "path": "LICENSING.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 2877,
     "sha256": "2e1a47fd7cfce6bb9309c7a8261f551ecd6135ea6673e30ed31cd030f4b70d73"
   },
   {
     "repo": "CM-2026",
     "path": "MAINTENANCE.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 3066,
     "sha256": "c4214001bd3e9e71810a951b0a5cfd38de49ff60ed8ca2bd0f878869fdb25380"
   },
   {
     "repo": "CM-2026",
     "path": "PORTFOLIO_INDEX.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 5222,
     "sha256": "d6ea04a2b8c06ca673db19a4140118bd394c15ce2ea55fd53db0aceaa1925ed2"
   },
   {
     "repo": "CM-2026",
     "path": "PRIVACY.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 4568,
     "sha256": "649bbabbcb178709ae09d469a117b2da168eda9fffb2e86450b85b959062ed89"
   },
   {
     "repo": "CM-2026",
     "path": "PROVENANCE.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 1694,
     "sha256": "ba12d12d19dce209fe0f0399c605332ad549cb81113d83474ddc9625169aad7e"
   },
   {
     "repo": "CM-2026",
     "path": "PUBLICATION_REVIEW.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 2855,
     "sha256": "1501fa28c5f2eb38bee065ae0c603048774bbae1273eef881dd0f4fc3b3c536f"
   },
   {
     "repo": "CM-2026",
     "path": "README.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 4717,
     "sha256": "63e374cab9575c350890eab35f766b441e9de4c0fcc439a7691a7ad237167ec6"
   },
   {
     "repo": "CM-2026",
     "path": "RELEASE_MANIFEST.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 3878,
     "sha256": "b09c310bf8c647c7472bbd370907901628acbea43010a6cbc3070c8bdb59872e"
   },
   {
     "repo": "CM-2026",
     "path": "RELEASE_NOTES.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 1928,
     "sha256": "394b891f767e630b95d3d5a7c93e9ee0e5f09fa8a7e58bd3724e0661ca0868e1"
   },
   {
     "repo": "CM-2026",
     "path": "START_HERE.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 3385,
     "sha256": "caab036df782bcf94aca50933ee05054e26262501e0bf91aef29033718a3be7f"
   },
   {
     "repo": "CM-2026",
     "path": "TERMS.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 5394,
     "sha256": "edb1a9d74a97306255948e8e5e232481f92a7b9475b614d451fac35b5be4e0b9"
   },
   {
     "repo": "CM-2026",
     "path": "WEBSITE_SECURITY_REVIEW.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 6726,
     "sha256": "f33cc06b7c7a8933d5f90bbe2183b1eb6584ab18986e731b8a8909fb1bce1542"
   },
   {
     "repo": "CM-2026",
     "path": "assets/favicon.svg",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 270,
     "sha256": "581341b5defd1e476a1fa095b1d1603fc0efa2265861bab8aece2e5f4a8a24ad"
   },
   {
     "repo": "CM-2026",
     "path": "assets/img/collin-george.jpg",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 23160,
     "sha256": "6cdf15ff1c9b95e2c5f10f1df3b3cdb9c31463354b8a993cfaa0e674b5b364ad"
   },
   {
     "repo": "CM-2026",
     "path": "assets/portfolio.css",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 23712,
     "sha256": "5cbddac69422f071ae8fba3048c6fdecf9cc63b2670affe1aaeb6b18e7eb3a43"
   },
   {
     "repo": "CM-2026",
     "path": "assets/portfolio.js",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 1691,
     "sha256": "07c7fab8af93da3f61bc556325e8072447dd1493a8825e26070595356b366dd3"
   },
   {
     "repo": "CM-2026",
     "path": "index.html",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 21386,
     "sha256": "8c55205c5671d5e89f38a571c5f8e325d636c93c4887c2dcede926ba99f08d6e"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Build-Report.ps1",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 25186,
     "sha256": "0cbd52307eaab19fae52103f7eb8c9529e517697c381985b5b9c69fa0c4d7127"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Get-Enforcement.ps1",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 5543,
     "sha256": "1bceafdabefe70a53304eca15bb9fb0f2c1cbb9f68665a27e489aa02f14b862f"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Get-Shortages.ps1",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 5065,
     "sha256": "cef09f64428d53b454de0bd6494a30f06ff74e94207238184272385faf888a5a"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/README.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 9203,
     "sha256": "4cab4ec2cd4e14bc936e01b1fd491db1473e755df3357b253b979f45e5372b91"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Resolve-Establishments.ps1",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 12273,
     "sha256": "2ed4f62029aef19b36173a333d592fc0ef88a59cfa38d22ba59285ee09947775"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/Resolve-Suppliers.ps1",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 21782,
     "sha256": "3cdb4059f6115dffb5683106f71d1de682bae143a04ffb6e6e970e4ed6107738"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/index.html",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 151578,
     "sha256": "288b86466a562eeadaf878e96ea36a961f9f42450ad8a976c3e16491792c59cf"
   },
   {
     "repo": "CM-2026",
     "path": "shortwatch/reference/labeler-rules.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 8321,
     "sha256": "311f66a708a3419eaa03bd43dc3492fe36fbe4db9201a2b8d03733920fa424ae"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/.gitignore",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 378,
     "sha256": "4bfb8a1221cd27db4dd65c21760a1d0c15868e19ded3cf58b66673877d4f928a"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/README.md",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 1540,
     "sha256": "9c05ed711295939504616e418559765f1801859a4d448c76b47c88def07939a7"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/assets/reading.css",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 6772,
     "sha256": "7b09bce1bde74e19dfbdd62abfe735c9f46a73763862655a825692a0a5833691"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/assets/reading.js",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 3749,
     "sha256": "341b1480c6553cc7e10cbc18faa248a1c7971f3d9c344aa92bbfe330ae5ab776"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/build-site.mjs",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
-    "bytes": 36990,
-    "sha256": "eb72a84b08ad2fa703941b3e5c90688c11c5624f1d42b30ceede846eb3706251"
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
+    "bytes": 36992,
+    "sha256": "f11745aea200620d589ee7539fe6f1ccc7fe6b62e2e4752603ff7618086c2029"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/check-site.py",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 11959,
     "sha256": "21c79aa8d0c14773075f75f6bcef2389c51a0ef5ab894ce9c2076c98c4bf1c23"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/dependency-pins.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 730,
     "sha256": "d1453d92ff8f9ad3a4b08167cf0d8a767038466c4a5047b1f77128271e3ec1d2"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/prepare.py",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 3521,
     "sha256": "48e1d40172586061863a052d65bd8b915cb97a910f10c4bca1f32e5a4e0f3234"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/projects.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 5586,
     "sha256": "aaa5283553fabe80da247efe2928c5ae638f62731ed1e5955ef98b3c0fe34da5"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/sanitize-html.py",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 4376,
     "sha256": "837890975a15db44aebaef21b9a161e09e9427cbc61fcf4272595421d3237b08"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/security-headers.txt",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 2052,
     "sha256": "0ccf04f1e775b046de97b86a470e79a29f4860ea97002453912b76bfb363589c"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/security-validate.py",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 11807,
     "sha256": "2006f7b10c804a1006e24a1f15b917bc8f7e7734ca773e1d0740bba2e10e213f"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/site-config.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 45,
     "sha256": "0ed7b8594767817212b5da5abb42dbf25d03a2ae0781b1ddf6e438d158a56b8c"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/source-integrity.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 131986,
-    "sha256": "6ae9d48f2ec8975a6ab956771983f60c2a34c6b6c1ebeab98b70e9d1d9d587c1"
+    "sha256": "bbdcd451a79477f1a838dde131d5ed8a1bb2af1e02322b7f8fb42b8f0322a482"
   },
   {
     "repo": "CM-2026",
     "path": "tools/site/source-pins.json",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 1622,
-    "sha256": "73e57ce82a1e360b57abe4d4070590429d7d3b555d68beca69601e71509eb11e"
+    "sha256": "d3513ab5f2a80857f7c01b0d5e27561209b13796178a962bfad21d168f074c05"
   },
   {
     "repo": "CM-2026",
     "path": "wrangler.jsonc",
-    "commit": "0e7de553deb30225f3fbe737b9f7321c8b061493",
+    "commit": "336af8060867bcf4bd3994a0ab6aaa64faf664a5",
     "bytes": 948,
     "sha256": "354f4ff0277226f23253cfa8aa63127216ab23a9ae12a4139ff0dc5fe3c2dc62"
   },
