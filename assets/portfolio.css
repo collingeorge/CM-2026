@@ -111,3 +111,13 @@
 .cat-links span{color:var(--gold);margin-left:6px}
 @media(max-width:1000px){.cat-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.cat-lead{font-size:17px;margin:-18px 0 30px}.cat-grid,.cat-grid-3{grid-template-columns:1fr}.cat-card{padding:22px 20px 20px}.cat-group+.cat-group{margin-top:38px}}
+
+/* Smart NOA build record: figures row and the comparison tables */
+.record-stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 36px}
+.record-stats li{border-top:2px solid var(--gold-light);padding-top:18px;margin:0}
+.record-stats strong{display:block;font:400 34px/1.1 var(--serif);color:var(--navy);margin-bottom:8px}
+.record-stats span{display:block;font-size:14px;line-height:1.55;color:var(--muted)}
+.record-tables>p,.record-tables>ul{max-width:760px}
+.record-tables .table-scroll{margin-bottom:34px}
+@media(max-width:1000px){.record-stats{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.record-stats{gap:24px 20px}.record-stats strong{font-size:28px}}
