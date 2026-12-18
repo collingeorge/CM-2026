@@ -19,7 +19,7 @@ const pos=s=>s.replaceAll('\\','/');
 // Per-document overrides for the reading-page header: a more exact label than the project's kind, and a companion PDF
 // (path inside the pinned repo) linked beside "Download source".
 const DOC_KIND={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'Research proposal · unreviewed draft'};
-const DOC_PDF={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'docs/clinical-evaluation/Smart-NOA-Clinical-Evaluation-Proposal-v1.9.2.pdf'};
+const DOC_PDF={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'docs/clinical-evaluation/Smart-NOA-Clinical-Evaluation-Proposal-v1.9.3.pdf'};
 // Summary of the Smart NOA clinical evaluation proposal for the project page. The version and date come from the pinned paper;
 // the build stops if the paper's planning size no longer matches this text, so a redesign cannot leave the summary stale.
 const trialBody=(paper,paperHref,pdfHref)=>{const version=(paper.match(/Version (\d[\d.]*, \d{1,2} \w+ \d{4})/)||[])[1];if(!version||!paper.includes('1,456 patients (728 per arm)'))throw new Error('Smart NOA trial summary (trialBody in build-site.mjs) no longer matches CLINICAL_IMPLEMENTATION_PROTOCOL.md');
