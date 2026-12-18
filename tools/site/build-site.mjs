@@ -19,7 +19,7 @@ const pos=s=>s.replaceAll('\\','/');
 // Per-document overrides for the reading-page header: a more exact label than the project's kind, and a companion PDF
 // (path inside the pinned repo) linked beside "Download source".
 const DOC_KIND={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'Research proposal · unreviewed draft'};
-const DOC_PDF={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'docs/clinical-evaluation/Smart-NOA-Clinical-Evaluation-Proposal-v1.9.4.pdf'};
+const DOC_PDF={'Smart-NOA-Controller/CLINICAL_IMPLEMENTATION_PROTOCOL.md':'docs/clinical-evaluation/Smart-NOA-Clinical-Evaluation-Proposal-v1.9.5.pdf'};
 // Summary of the Smart NOA clinical evaluation proposal for the project page. The version and date come from the pinned paper;
 // the build stops if the paper no longer contains the planning size, the shadow-mode cap or the outcome window quoted here,
 // so a redesign cannot leave the summary stale.
