@@ -28,6 +28,8 @@ All work on collinbgeorge.com is © 2024–2026 Collin B. George unless marked o
 | Non-opioid and opioid-sparing anesthesia | CC BY 4.0 (author's original text) |
 | TKA perioperative analgesia | CC BY 4.0 |
 | HLA approximation in glioma | MIT |
+| Anatomy atlas: viewer and tools | [MIT](https://github.com/collingeorge/anatomy-atlas/blob/main/LICENSE) |
+| Anatomy atlas: 3D models | [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en), from BodyParts3D |
 
 The licence text for each project is linked from its project page under "License".
 
@@ -39,6 +41,7 @@ The licence text for each project is linked from its project page under "License
 ## Third-party material
 
 - Cited publications, guidelines, product names and tools keep their own rights and licences. One example is the Ariadne Labs Serious Illness Conversation Guide (CC BY-NC-SA 4.0).
+- The anatomy atlas uses models from BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan. They were simplified, converted and compressed here, and anyone sharing them must keep that credit and licence. The viewer uses [three.js](https://threejs.org/), under the MIT License.
 - Nothing on this site relicenses third-party material.
 
 See also: [Terms of use](TERMS.md) · [Privacy policy](PRIVACY.md) · [Disclaimer](DISCLAIMER.md)
