@@ -83,6 +83,17 @@
     "slug": "mcat-study"
   },
   {
+    "repo": "anatomy-atlas",
+    "title": "Anatomy atlas",
+    "kind": "Study tools",
+    "entry": "README.md",
+    "evidence": "LICENSE-DATA.md",
+    "description": "A free 3D atlas of the whole human body for study: peel back the layers, cut through any region, search by English or Latin name, and see the name and size of each structure.",
+    "boundary": "An early version for study, built from one adult man's anatomy. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook.",
+    "private": false,
+    "slug": "anatomy-atlas"
+  },
+  {
     "repo": "hla-approximation-glioma",
     "title": "HLA approximation in glioma",
     "kind": "Research methods",
