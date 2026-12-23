@@ -135,20 +135,31 @@ def served_headers(path:str)->dict[str,str]:
  merged:dict[str,list[str]]={}
  for pattern,values in rules:
   if pattern.match(path):
-   for name,value in values:merged.setdefault(name,[]).append(value)
+   # "! Name" detaches a header set by an earlier rule; within one rule Cloudflare detaches before it sets.
+   for name,_ in values:
+    if name.startswith('! '):merged.pop(name[2:].strip(),None)
+   for name,value in values:
+    if not name.startswith('! '):merged.setdefault(name,[]).append(value)
  return {name:', '.join(values) for name,values in merged.items()}
 SITE_CSP="default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; frame-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; worker-src 'self'; form-action 'none'; upgrade-insecure-requests"
 # Every served path carries the site CSP, including an unknown URL answered with the 404 page; raw downloads add the sandbox policy.
 for path in ['/','/index.html','/library','/about','/404.html','/no-such-page','/a/b/c','/projects/smart-noa/','/simulator/','/pages/README','/search-index.json']:
  if served_headers(path).get('content-security-policy')!=SITE_CSP:errors.append('Content-Security-Policy for '+path+' is '+repr(served_headers(path).get('content-security-policy')))
  checks+=1
+# The anatomy atlas adds WebAssembly to script-src for its model decompressor, and nothing else.
+ATLAS_CSP=SITE_CSP.replace("script-src 'self';","script-src 'self' 'wasm-unsafe-eval';")
+for path in ['/anatomy/','/anatomy/app.js','/anatomy/models/manifest.json']:
+ if served_headers(path).get('content-security-policy')!=ATLAS_CSP:errors.append('Content-Security-Policy for '+path+' is '+repr(served_headers(path).get('content-security-policy')))
+ checks+=1
+if sum('wasm-unsafe-eval' in value for _,values in rules for _,value in values)!=1:errors.append('wasm-unsafe-eval must appear in the /anatomy/* rule only')
+checks+=1
 dl=served_headers('/downloads/Smart-NOA-Controller/simulator/index.html').get('content-security-policy','')
 if SITE_CSP not in dl or 'sandbox' not in dl:errors.append('downloads CSP must include the site policy and the sandbox policy: '+repr(dl))
 checks+=1
 IMMUTABLE='public, max-age=31536000, immutable'
 REVALIDATE='public, max-age=0, must-revalidate'
 hashed=['/assets/portfolio.css','/assets/portfolio.js','/assets/reading.css','/assets/reading.js','/assets/vendor/mermaid.min.js']
-for path,want in [*[(p,IMMUTABLE) for p in hashed],*[(p,REVALIDATE) for p in ['/','/library','/about','/projects/smart-noa/','/projects/smart-noa/LICENSE','/pages/README','/simulator/','/search-index.json','/sitemap.xml']]]:
+for path,want in [*[(p,IMMUTABLE) for p in hashed],*[(p,REVALIDATE) for p in ['/','/library','/about','/projects/smart-noa/','/projects/smart-noa/LICENSE','/pages/README','/simulator/','/anatomy/','/search-index.json','/sitemap.xml']]]:
  got=served_headers(path).get('cache-control')
  if got!=want:errors.append('Cache-Control for '+path+' is '+repr(got)+', expected '+repr(want))
  checks+=1
