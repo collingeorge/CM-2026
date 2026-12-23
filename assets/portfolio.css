@@ -100,6 +100,7 @@
 .cat-group>.work-group{margin:0 0 20px}
 .cat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .cat-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cat-grid:not(.cat-grid-3)>.cat-card:last-child:nth-child(odd){grid-column:1/-1}
 .cat-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold-light);padding:24px 26px 22px}
 .cat-tools .cat-card{background:var(--wash)}
 .cat-card h3{font:24px/1.25 var(--serif);font-weight:400;color:var(--navy);margin:0 0 12px}
