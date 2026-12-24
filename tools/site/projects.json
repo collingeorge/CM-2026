@@ -87,11 +87,12 @@
     "title": "Anatomy atlas",
     "kind": "Study tools",
     "entry": "README.md",
-    "evidence": "LICENSE-DATA.md",
-    "description": "A free 3D atlas of the whole human body for study: peel back the layers, cut through any region, search by English or Latin name, and see the name and size of each structure.",
-    "boundary": "An early version for study, built from one adult man's anatomy. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook.",
+    "evidence": "ACCESSIBILITY.md",
+    "description": "A free 3D atlas of the whole human body for study: peel back the layers, cut through any region, take a guided tour, search by English or Latin name, and read a definition and a teaching note for each of its 934 structures.",
+    "boundary": "For study, built from one adult man's anatomy. Definitions are quoted from MeSH; teaching notes are labelled unverified. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook.",
     "private": false,
-    "slug": "anatomy-atlas"
+    "slug": "anatomy-atlas",
+    "focus": "Which text is a quoted, verified definition and which is an unverified teaching note; how sizes are measured; what one dataset can and cannot show."
   },
   {
     "repo": "hla-approximation-glioma",
@@ -100,7 +101,7 @@
     "entry": "ANALYSIS_PLAN.md",
     "evidence": "STAGE1-2_RESULTS.md",
     "description": "A pre-specified methods study examining HLA approximation and predicted neoantigen burden.",
-    "boundary": "Repository reports Stages 1\u20132 complete and binding prediction pending; not clinical validation.",
+    "boundary": "Repository reports Stages 1–2 complete and binding prediction pending; not clinical validation.",
     "private": false,
     "slug": "hla-glioma"
   },
@@ -110,7 +111,7 @@
     "kind": "Evidence review",
     "entry": "MANUSCRIPT.md",
     "evidence": "README.md",
-    "description": "A mechanistic synthesis of the published evidence on combining innate immune priming, personalised neoantigen targeting and blood\u2013brain barrier delivery in glioblastoma, with the gaps named rather than smoothed over.",
+    "description": "A mechanistic synthesis of the published evidence on combining innate immune priming, personalised neoantigen targeting and blood–brain barrier delivery in glioblastoma, with the gaps named rather than smoothed over.",
     "focus": "Which claims rest on human trial data, which on preclinical work, and which are inference; and why the computational section of an earlier version was withdrawn.",
     "boundary": "A literature synthesis reporting no original data; it is a working draft and has not been peer reviewed. Evidence Support Levels are manuscript-specific and are not GRADE. Hypothesis generation, not clinical guidance.",
     "private": false,

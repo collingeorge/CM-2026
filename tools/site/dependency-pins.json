@@ -18,19 +18,5 @@
       "package/lib/marked.esm.js": "marked.esm.js",
       "package/LICENSE.md": "MARKED-LICENSE.md"
     }
-  },
-  {
-    "name": "three",
-    "version": "0.170.0",
-    "url": "https://registry.npmjs.org/three/-/three-0.170.0.tgz",
-    "integrity": "sha512-FQK+LEpYc0fBD+J8g6oSEyyNzjp+Q7Ks1C568WWaoMRLW+TkNNWmenWeGgJjV105Gd+p/2ql1ZcjYvNiPZBhuQ==",
-    "files": {
-      "package/build/three.module.min.js": "three/three.module.min.js",
-      "package/examples/jsm/controls/OrbitControls.js": "three/addons/controls/OrbitControls.js",
-      "package/examples/jsm/loaders/GLTFLoader.js": "three/addons/loaders/GLTFLoader.js",
-      "package/examples/jsm/utils/BufferGeometryUtils.js": "three/addons/utils/BufferGeometryUtils.js",
-      "package/examples/jsm/libs/meshopt_decoder.module.js": "three/addons/libs/meshopt_decoder.module.js",
-      "package/LICENSE": "three/LICENSE.txt"
-    }
   }
 ]

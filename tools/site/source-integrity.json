@@ -3992,610 +3992,834 @@
   {
     "repo": "anatomy-atlas",
     "path": ".gitignore",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
-    "bytes": 38,
-    "sha256": "4ff2385f58f10b0ad2b770cbde385c6cecc6dc57433529f043d04e204f2f5637"
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 39,
+    "sha256": "711c48ccc379d3e327d2ccc73ec78b12defc6250e6335f9f4ba2b5d1441af9b6"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "ACCESSIBILITY.md",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 4229,
+    "sha256": "495b23a222a44cc25c6f63640e89f522802a6edea17bf20363f7e4bfc2c18937"
   },
   {
     "repo": "anatomy-atlas",
     "path": "LICENSE",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 1073,
     "sha256": "9b3a4d3db6e6ea1a1e7fb16f9bd591ba855ef5682eb6b6b156ddc5de3cfa327d"
   },
   {
     "repo": "anatomy-atlas",
     "path": "LICENSE-DATA.md",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 1417,
     "sha256": "02b54752f5e74c32d484da3cab7532be7de9986e0c18825d98ddebe114ae7397"
   },
   {
     "repo": "anatomy-atlas",
     "path": "README.md",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
-    "bytes": 13715,
-    "sha256": "d47df134f2fac247f32c83336b3d998a1240738245b46a85d58b212ae389934f"
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 18939,
+    "sha256": "9d96931541c021df301a90ecde9f11ba1ffa4f086f4131d977441a2f62185ffc"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/build-notes.py",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 11985,
+    "sha256": "0e5ed302f9616a57fcb4cbdebb1e5c38b03caffe34cfa6243df64e5c2bacb184"
   },
   {
     "repo": "anatomy-atlas",
     "path": "tools/build.py",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 8892,
     "sha256": "7409fa70e7f9722549da98bb9faba75512ed2ce0e131c7f949aef9d9b260a51c"
   },
   {
     "repo": "anatomy-atlas",
     "path": "tools/classify.py",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 2728,
     "sha256": "d82859efb2fcdc4982fb02b470d113ec27cb9afe249f1476870ede6e09c0f87c"
   },
   {
     "repo": "anatomy-atlas",
     "path": "tools/convert.py",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 3964,
     "sha256": "68d8c0d24786dd05ad9a1a6e0bb282d243077847157b402f0849510747c7b846"
   },
   {
     "repo": "anatomy-atlas",
+    "path": "tools/fetch-mesh.py",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 2368,
+    "sha256": "913cece9a80f03cb185fba83a34293168410021276ec924c270ff467c06d4b82"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/notes/map.json",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 27697,
+    "sha256": "ec577787ff4d7874e51725a3240312fd82cbcd4686c6546c37a14124038a92c1"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/notes/mesh.json",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 92755,
+    "sha256": "435d357cd81a343db4589867ccc164512292515cb2b47a6addaaa38bd22fe847"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/notes/notes-1.txt",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 15664,
+    "sha256": "8003254624d4eb6f1e5d1c7662988baa3d4f29c3521848df14e0de6e44ae6397"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/notes/notes-2.txt",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 21136,
+    "sha256": "8ea2953e5477d1db7ccb8e250bc1b729815fe823b9ea292e1e8f528e64adfff2"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/notes/notes-3.txt",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 23236,
+    "sha256": "2a5afe81a184771a533ec882cb4bc824391dd3e858ab4f724572121865c52fe3"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/notes/notes-4.txt",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 14152,
+    "sha256": "025bd85d6a17ccf81bd19c0ecbb65363082306fce4376c4ce206786ad40e8b4e"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/notes/notes-5.txt",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 19378,
+    "sha256": "4c8e5d8ae0705ff934722d4324603c841e483b8c4b8ce6c906a3ac1a45e4f8ad"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "tools/notes/notes.txt",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 93566,
+    "sha256": "d11bc1322abe5cf398c745f1fa9328c5911dc04138f1dcb3d91256b6c520e05d"
+  },
+  {
+    "repo": "anatomy-atlas",
     "path": "tools/render-test.js",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
-    "bytes": 6475,
-    "sha256": "11a28385442c36e7090ed5f645da3d220bf1aa0a3cf075deaa8d3b89882551aa"
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 12977,
+    "sha256": "bbfb0a70dcf29b86f040b77b8fdcb044c27cda75f81a0f8f67084e8f9330c895"
   },
   {
     "repo": "anatomy-atlas",
     "path": "tools/select-0.2.txt",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 3630,
     "sha256": "82b20b2ec41433d454b138e98617db92d9e1821a53446e42ef635e14c6b5bc37"
   },
   {
     "repo": "anatomy-atlas",
     "path": "tools/stl-ids.txt",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 8300,
     "sha256": "255c62b78eb26240d4899e76ed783e16e4774f3a61d4bf01dd85d2c5048c5b34"
   },
   {
     "repo": "anatomy-atlas",
     "path": "tools/synonyms.json",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 6617,
     "sha256": "92dcbd933ec592aec8e4f8cf03799f0d70da87cfb1548ab1f31057b44b9bfc56"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/app.js",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
-    "bytes": 27205,
-    "sha256": "5d8db7ae3c47a91ef2c0a13327339f718e71977d176e0ba25df1d1ec8614c1f9"
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 1678,
+    "sha256": "7b7c9c4b589433751577702768fc2192fff95996b77e66c23812fc17888cef56"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/index.html",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
-    "bytes": 5219,
-    "sha256": "f111f972ed53c5a6d723046e4ce30d8918ae8881def8e729daca2b8913892831"
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 6987,
+    "sha256": "84d8f485f709d4ac5ca6f29a2d0826f26282bf0d65dc0e454f444d4c9c000d48"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/cut.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 4858,
+    "sha256": "0a5c3dab647794223f40bb026bc569e33b1f556416e8d6a9ebe143c7dbee1530"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/explode.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 782,
+    "sha256": "48852a07abf45a37080e70936a86ade2701ce92d2df7046176aa53ef673a0777"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/loader.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 3786,
+    "sha256": "1aaddfa5831ba2d5d48b3a9c04fae09200690cac9704d4c5a5882fb410fbbbd6"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/notes.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 2385,
+    "sha256": "964231adce2bd427cc7b8602ad4b67cef0adf8ba920498ac0763d3fb27a748fc"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/panels.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 4038,
+    "sha256": "8cbe69740b65a67210354f31087edb9c6b0613f5c267d29fe784785690f6779b"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/regions.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 2705,
+    "sha256": "7d39ef08545f6f5a36d76b65fc60937dc1a8d5e7305bb22ec44c415e8f24752a"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/scene.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 3320,
+    "sha256": "ee5f3b4ab9be2eb9239f2969638384c80f8c82f4aacabadfcc17fce966982b25"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/search.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 3503,
+    "sha256": "91662652891931acab09f788e0cb89cbb833eb7f6856b94b21f60663b461db47"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/select.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 8342,
+    "sha256": "e9b5a54e1c619aeb84fe7c7912cc98298430a8876efa95ab1c7f00008664ff41"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/state.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 3668,
+    "sha256": "6b17302de6344b09121f78bf43a5b7a1147830488e55d1afe4e6b6d8f3c88dc5"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/tours.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 7622,
+    "sha256": "4468a55c25259c2a82efad5e5378feff41730607cfb14fa537c5e4fee3149816"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/url.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 4187,
+    "sha256": "e7f9d71f621c8388fe224862621a3e78db58a9561ccfdf03befa9389e36822c4"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/js/visibility.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 1772,
+    "sha256": "140ecc62e309176c0ab9091aaac22a75ab0d14f46fd1a9a9c57c79dedc0c912f"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-alimentary.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 926228,
     "sha256": "f5480633f5716c86995d137c39f8456a5f95c20c4ce30c13ec919a672e343c22"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-alimentary.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 213800,
     "sha256": "dbd9dddc5e4d1f33b5d12f076d3060dde92ffda180277eb75298ed989f306a1e"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-cardiovascular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 71372,
     "sha256": "090e4a451deb19ba736df5dc0745d082de8ff8795501da84076346fc49d7201f"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-cardiovascular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 64712,
     "sha256": "831accf81589f6224bfe3eaa088b85cf196b26dbc505ee97f1e235655bc18ed4"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-endocrine.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 61600,
     "sha256": "edb421f4e88e105e8093234a1066edad9a5b2d852b982009020b127bb10e0cd5"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-endocrine.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 12328,
     "sha256": "f45a4c0391bd18748e7c2af1e0a2acdb1d93d9034b0c7dccd1ed8589f115017c"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-genital.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 41212,
     "sha256": "0aeb5e534390970c91cca2b22482f37b79a27271000f092e3b6303302253cf9a"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-genital.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 38308,
     "sha256": "554ece32232bb09304f73e9902d09d3b16414ab20e47de92182fe6fb25a99936"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-lymphoid.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 48296,
     "sha256": "5fada19ce8c3ca36b15cfff021cf263b34928e8163479709bc142be2cdbadefb"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-lymphoid.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 12280,
     "sha256": "cad5815f017f7fe94336323fe3bc22d926809f1b691cedd2facbfd9ee67feaae"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-muscular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 1023956,
     "sha256": "f2f3163efaebc9f4c1e2843802d8575a32db94efd52a8a6d209c666b0c8b080d"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-muscular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 140868,
     "sha256": "98b791e31ba7c7ccd3276dc2ea4308321953d975575ff92891b50b185f502e6f"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-skeletal.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 476868,
     "sha256": "bf1fdaac762e34f3de51eb167f174c114d96f5c2cf97f6dadfa88f9bb70fc898"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-skeletal.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 61756,
     "sha256": "164676ffb156a4d6bfb41073d7f5061bc2aad73ec3337cd02078fd500c66b3e3"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-urinary.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 172804,
     "sha256": "c2a4fdd1d0b399528cdc719c7156cc22746dcfcdfa60642bfa497b20255554b2"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/abdomen-urinary.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 58432,
     "sha256": "b380414c3937c3f9dc53cb22bd7f762f3373a241058ff53cfcb3456060616436"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/body-integumentary.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 228468,
     "sha256": "36c819b2642038fe8235c166922cfcd88e06bd3cd19c825eaa2bde0cfbf14d2a"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/body-integumentary.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 42628,
     "sha256": "9c3dc5ab9fa586a1238ee7092225b17fa8c076045ef3b6319a1fcc374b056d5e"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-endocrine.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 26644,
     "sha256": "b12f4ee49c57237a6eb449953e182eb493389cb75823c36e14fd4a4d97ba6aa3"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-endocrine.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 6608,
     "sha256": "0f28b40651b1c2cf5f8e6502789f469d86f4046fc11d86830eab83697532caf7"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-integumentary.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 225440,
     "sha256": "a4e34802c75bfce7dd98f7e6f616cadf3ea044df8a799266eb6bf3c299529a21"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-integumentary.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 59684,
     "sha256": "aa85c1b46f48311dc89d10b8583b5858802345f506259e214f1076eeb7b15397"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-muscular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 1316608,
     "sha256": "cf4c9e2162270450f7bba6c781c1145674e20b73b6a0a873495e3daeedf19a6a"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-muscular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 218976,
     "sha256": "f5797c0d4b7617ae7acc91b5b14bc08681eb7202deb3434853ba416397e3e4e3"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-nervous.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 4142544,
     "sha256": "daf2e778f3f9caebf6136fa2875a9c55a653af65e8bda3bfd1b5a23bfd917210"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-nervous.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 617540,
     "sha256": "63c7f5a36b24bf09f5d68714b34729a6a182b6815b2ad4efbe48c9c6fb321403"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-respiratory.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 1098712,
     "sha256": "cc19d966ae0d0db52d5ed5223d2e4935561983f5bcc6838d076335cd581ecb24"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-respiratory.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 439736,
     "sha256": "d2928f6f24f827363dd073a83b0b4ff9b51722fba643eec79c84bff59746e581"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-sense.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 63432,
     "sha256": "6910f399cb57b4228c86947873738569f0c85a113b5af3c8b036815160597530"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-sense.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 12452,
     "sha256": "2626f17cad6fbcd4d8be75e91855280177fee078797ca6269284b79c69ba978f"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-skeletal.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 767120,
     "sha256": "413947e080868e43241ac8077306f62cdafb13e747675b40b0d51c56bcdf27fc"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/head-skeletal.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 144468,
     "sha256": "6daa630d1a03ac0a979134c0914a3568b22cdac53f62eb91547ead1784cb3323"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/lower-limb-muscular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 2975144,
     "sha256": "0d45e8950cf79708d5396945b48b6b45b309e0ea9ab311cfa94f2d305824b6d3"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/lower-limb-muscular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 430800,
     "sha256": "2991ae3f63023e0b669551ef519f8569c7d4f4cb7389f0f36fcadfae8eccb387"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/lower-limb-skeletal.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 1013308,
     "sha256": "af9593885ad1cd9fc7fb9bd43b880678baf139f8a2da5435fbb3f64495942cf7"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/lower-limb-skeletal.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 314172,
     "sha256": "1011ed55e36186733d0c1bf7c8a4519dfa0a9cbacfdf52481ff0620944d17c88"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/manifest.json",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 285959,
     "sha256": "dd57cbe640330121768e900c4bd705616ce5976320bdbd5a794a42f96cd5c7e7"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/neck-muscular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 1813592,
     "sha256": "398edea21775341c6c7626f832ffa76ba2f660e60fc30114b28a32c800b47084"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/neck-muscular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 258912,
     "sha256": "3e9b6a1e3bab51d4e57af9a4150d96159a16efb426f3ede00f296b952cb11ac0"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/neck-nervous.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 17292,
     "sha256": "5f6f1e6d330df2f0e874063e23e056449b80d4fb05bede964c5f37dcf771743b"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/neck-nervous.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 7520,
     "sha256": "22daa05cfe1e2fff1abab49f1e1804a06ba35a130fe88a882981ee5418e7df8c"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/neck-skeletal.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 320216,
     "sha256": "790876806f3db746ea8b1470fe18da157d2be4cd91d08e88bbfe4ee7607d9d06"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/neck-skeletal.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 77608,
     "sha256": "7b0fa0ead33cfbe3b569a4e4d1a3bde82f86004884ca4b425e1d62c1891ecd4c"
   },
   {
     "repo": "anatomy-atlas",
+    "path": "viewer/models/notes.json",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 210201,
+    "sha256": "3e81be9c8ce2c71dda26d3236138fb1242b5f9ee7590fb18837c06b4e24628ec"
+  },
+  {
+    "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-alimentary.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 4844,
     "sha256": "f4d83052bfce288ec09e9c9deb13442212f8717a6eafe6836bb62fabd2369295"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-alimentary.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 4844,
     "sha256": "f4d83052bfce288ec09e9c9deb13442212f8717a6eafe6836bb62fabd2369295"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-cardiovascular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 33072,
     "sha256": "d3626293e85faa6c8fb32121dc468c0b75fc3d44bb39315552907162e58e4fb1"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-cardiovascular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 27756,
     "sha256": "7bcf63d76a001e769b73dcf3dcf75b1d4e1e099ce7f9d34daaf8447698e2d7b4"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-genital.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 76536,
     "sha256": "810fac6cea9990f9c55fa65d97f98599840589a9e06ee9763d24672c317480fe"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-genital.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 33664,
     "sha256": "beb7713f600ce580a99d058bfd92c211322cec6870b4183c3737dc06f19122da"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-integumentary.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 152840,
     "sha256": "537d2a6984cd09d01441166581a393159b6f65088b479966d33afc574c7c6965"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-integumentary.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 46664,
     "sha256": "41bdc5f40158732a8cc1040602581a75cfeb755f9116f9b3617baa3fe7a3dae4"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-muscular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 730400,
     "sha256": "ea80eee46adc0d26abf18874fce7f2e5c7897824987d32b75b930b04423f88cc"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-muscular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 104088,
     "sha256": "ae3aa0c4d1e4e61e70c875bb0f64798ea1484e05a7cfc8d54cd1de0f3e57e02a"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-skeletal.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 153588,
     "sha256": "095b6994af633a1cc05a8e1f9cdf70e42eb71b61e044eeead672eaa52fe073ac"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-skeletal.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 20032,
     "sha256": "f7ec73a2129d7dc8719c2458ccabbe6a01395ebc4e37292a44a5ab654f3bfd83"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-urinary.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 8196,
     "sha256": "6fa8e933d4181fa15234bb2fea98d384254be3d592098adddfc323ee10d00f94"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/pelvis-urinary.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 8196,
     "sha256": "6fa8e933d4181fa15234bb2fea98d384254be3d592098adddfc323ee10d00f94"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-alimentary.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 16160,
     "sha256": "85f80e80dfbf8f3bc7bd2e5a252283e2fbcc7975b56afea8e9db3060d5606d74"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-alimentary.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 16160,
     "sha256": "85f80e80dfbf8f3bc7bd2e5a252283e2fbcc7975b56afea8e9db3060d5606d74"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-cardiovascular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 955156,
     "sha256": "585e1b3dd7a9c58500c67a654a37e23058311979dce02ce9b9832a4c2a60b157"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-cardiovascular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 280088,
     "sha256": "523249453d3dbed8477bc4da43db6498e6f160a3af7e5fd42998faf10de6c759"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-lymphoid.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 125224,
     "sha256": "f2f6823efdecd73f0b238476869bfb6af77c16e0564c0004ddaf71e5716a3975"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-lymphoid.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 23296,
     "sha256": "d5ebeafd7bb7e650051cc842c3c0e90347541a316043ce12600f9b8ca55265be"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-muscular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 1528676,
     "sha256": "fff4ccd9caa2672b4add9fc3c2b00873bb56441ff1146263c40508dc9b4b0f4a"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-muscular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 214564,
     "sha256": "904ee6ef1153db2c26f54860329aef18a1c724859ffb95fdc0fb7e9018df0f88"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-respiratory.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 585476,
     "sha256": "1d3144dfdb319f46c6e89908c5bb6819a2f204c6f15c06aa5f05472151360ef9"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-respiratory.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 113412,
     "sha256": "05418f0b9df433159298ae90798d1b5e1ab380c295b3d2e69ca6417acdaa580f"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-skeletal.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 2579964,
     "sha256": "74263e23899221ec274137b1c11b6dace060f77f7280c88c1dab2ecd6fa25b6f"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/thorax-skeletal.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 397932,
     "sha256": "dd8cb8381b15ce91fb7b26fd448a7daa757218c73b05a1b9d5264d176d5aaabc"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/upper-limb-muscular.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 3598784,
     "sha256": "8812459b419d30b8ef84b583bd6b42d8c77922f69354e0538492d20f7cfeac92"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/upper-limb-muscular.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 500940,
     "sha256": "a81507e8028a4e336b84f4ea6f1177bfe58e2a97215d9c7ae86b3d2b6d26ffbf"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/upper-limb-skeletal.hi.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 730528,
     "sha256": "756bc91fd5c0b93d84bfddcb8005aadb880219250647045bf8a06699ca359677"
   },
   {
     "repo": "anatomy-atlas",
     "path": "viewer/models/upper-limb-skeletal.lo.glb",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
     "bytes": 320416,
     "sha256": "b491d796d5b2a381dfa41e533927e140738d96ba114864bcb2f4fcfc61479dd8"
   },
   {
     "repo": "anatomy-atlas",
+    "path": "viewer/sources.html",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 63783,
+    "sha256": "a3173a1c48820a64e3ead90039ef881e7b94dd31afe69152d48461933680dc37"
+  },
+  {
+    "repo": "anatomy-atlas",
     "path": "viewer/style.css",
-    "commit": "7f83cdcb220fdc197e26e6d23675761be471f866",
-    "bytes": 6608,
-    "sha256": "4097f4e0ccdbb6cf3a35a1451eae06eee703cb7b206b7fdd478fd4d0b2e2390b"
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 10042,
+    "sha256": "3af288b1d5afdba6a6523d2813b4d0e5f45312a56a161f5bac2b24a4c88d14f0"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/vendor/three/BufferGeometryUtils.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 31780,
+    "sha256": "3de832095679e56578beddf70f3e90846a47ec8a886fa8eb21c973cdaef88922"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/vendor/three/GLTFLoader.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 110278,
+    "sha256": "458b025b12213713958b07012b48aa5e84aebb562c92cfe53ea82d41bda2fd42"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/vendor/three/LICENSE",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 1081,
+    "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/vendor/three/OrbitControls.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 32146,
+    "sha256": "6f3052dd8860a60fe6999260d50558ff54609523724c6e374326228e5590cf55"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/vendor/three/meshopt_decoder.module.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 24850,
+    "sha256": "01f48524f4bac6141eaba07e94cc36e7ee56f311796fa6117c159842941b0468"
+  },
+  {
+    "repo": "anatomy-atlas",
+    "path": "viewer/vendor/three/three.module.js",
+    "commit": "ea19b60f556a67a80422cbf82f2e70b94d9f26e3",
+    "bytes": 1314681,
+    "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
   }
 ]
