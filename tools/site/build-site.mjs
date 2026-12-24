@@ -165,7 +165,9 @@ await save('simulator/'+r,data);if(r==='index.html')hosted.push('simulator/index
 // Host the anatomy atlas viewer at /anatomy/. Since atlas 1.0 the viewer vendors three.js (viewer/vendor/three/, pinned file by
 // file by the source integrity records) and imports it by relative path, so no script is rewritten and nothing is fetched from a
 // third-party server. The pages get the site's title, description, canonical and icon, a link back to the portfolio and to the
-// project page, and clean-URL links. Any file, inline script or external import this does not recognise stops the build.
+// project page, and clean-URL links. The vendored files are served from /anatomy/lib/three/, not /anatomy/vendor/three/: the
+// site's Cloudflare firewall answers any path containing /vendor/ with a 403 block page, so the import paths in the atlas's own
+// modules are rewritten to lib/. Any file, inline script, external import or leftover vendor/ path this does not recognise stops the build.
 const atlasDir=path.join(src,ATLAS_REPO,'viewer');if(await fs.stat(atlasDir).then(x=>x.isDirectory(),()=>false)){
 const swap=(s,rx,to,what)=>{const n=(s.match(new RegExp(rx.source,'g'))||[]).length;if(n!==1)throw new Error('anatomy atlas: expected one '+what+', found '+n);return s.replace(rx,()=>to);};
 const at='anatomy/index.html',sr='anatomy/sources.html',manifest=JSON.parse(await fs.readFile(path.join(atlasDir,'models/manifest.json'),'utf8'));
@@ -189,10 +191,10 @@ s=swap(s,/<title>[^<]*<\/title>/,head(sr,'Sources and licences: Anatomy atlas','
 s=swap(s,/<span class="eyebrow">Anatomy atlas · [\d.]+<\/span>/,brand(sr),'sources version line');
 if(!s.includes('BodyParts3D'))throw new Error('anatomy atlas: the BodyParts3D credit is missing from the sources page');
 data=guard(cleanLinks(s,sr),r);}
-else if(/^(app\.js|js\/[\w-]+\.js|vendor\/three\/[\w.-]+\.js)$/.test(r)){const s=data.toString('utf8');if(/^\s*(import|export)\b[^;]*\bfrom\s*['"](?!\.\.?\/)/m.test(s)||/\bimport\s*\(\s*['"](?!\.\.?\/)/.test(s))throw new Error('anatomy atlas: external or unresolved import in '+r);}
+else if(/^(app\.js|js\/[\w-]+\.js|vendor\/three\/[\w.-]+\.js)$/.test(r)){let s=data.toString('utf8').replaceAll("'../vendor/three/","'../lib/three/");if(/^\s*(import|export)\b[^;]*\bfrom\s*['"](?!\.\.?\/)/m.test(s)||/\bimport\s*\(\s*['"](?!\.\.?\/)/.test(s))throw new Error('anatomy atlas: external or unresolved import in '+r);if(/['"][^'"]*vendor\//.test(s))throw new Error('anatomy atlas: vendor/ path left in '+r);data=s;}
 else if(r==='style.css')data=data.toString('utf8')+'.eyebrow a{color:inherit;text-underline-offset:3px}\n';
 else if(!/^models\/[\w.-]+\.(glb|json)$/.test(r)&&r!=='vendor/three/LICENSE')throw new Error('anatomy atlas: unexpected viewer file '+r);
-await save('anatomy/'+r,data);}
+const served='anatomy/'+r.replace(/^vendor\/three\//,'lib/three/');if(served.includes('vendor/'))throw new Error('anatomy atlas: a vendor/ path would be blocked by the site firewall: '+served);if(/\.html$/.test(r)&&/\b(src|href)="[^"]*vendor\//.test(data.toString('utf8')))throw new Error('anatomy atlas: vendor/ reference in '+r);await save(served,data);}
 hosted.push(sr);search.push({title:'Anatomy atlas: sources and licences',project:'Anatomy atlas',kind:'Study tools',url:clean(sr),text:'anatomy atlas sources licences mesh definitions bodyparts3d verification key gray anatomy three.js meshoptimizer'});
 hosted.push(at);search.push({title:'Anatomy atlas: open the 3D viewer',project:'Anatomy atlas',kind:'Study tools',url:clean(at),text:[...new Set(('anatomy atlas 3d human body '+manifest.parts.map(p=>[p.name,...(p.aka||[])].join(' ')).join(' ')).toLowerCase().split(/\s+/).filter(Boolean))].join(' ')});}
 // Homepage: move reading links in-house; asset URLs get ?v= content hashes.
