@@ -89,7 +89,7 @@
     "entry": "README.md",
     "evidence": "ACCESSIBILITY.md",
     "description": "A free 3D atlas of the whole human body for study: peel back the layers, cut through any region, take a guided tour, search by English or Latin name, and read a sourced definition for each of its 934 structures.",
-    "boundary": "For study, built from one adult man's anatomy. Definitions are quoted from MeSH; teaching notes are shown only once checked against a reference text. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook.",
+    "boundary": "For study, built from one adult man's anatomy. Definitions are quoted from MeSH; teaching notes are shown only once checked against published sources. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook.",
     "private": false,
     "slug": "anatomy-atlas",
     "focus": "Which text is a quoted, verified definition and which is an unverified teaching note; how sizes are measured; what one dataset can and cannot show."
