@@ -1,13 +1,13 @@
 # Privacy policy
 
-Effective 30 November 2026.
+Effective 30 November 2026. Updated 28 December 2026.
 
 This policy covers collinbgeorge.com, the Smart NOA simulator at collinbgeorge.com/simulator, the MCAT study app at mcat.collinbgeorge.com, and the author's public GitHub repositories. They are run by Collin B. George as independent student learning projects.
 
 **In short:**
 - The website and the simulator collect nothing about you.
-- The MCAT app stores study progress only if you create an optional account.
-- There are no ads, no analytics, no tracking cookies, and your information is never sold.
+- The MCAT app stores study progress online only if you create an optional account. It also counts page opens, without your IP address, a cookie or your account.
+- There are no ads, no analytics scripts, no tracking cookies, and your information is never sold.
 
 ## The website (collinbgeorge.com)
 
@@ -34,6 +34,10 @@ This policy covers collinbgeorge.com, the Smart NOA simulator at collinbgeorge.c
   - Study data never contains your password.
 - **Breached-password check:** when you create an account, set a new password, and once after each sign-in, the app sends the first 5 characters of your password's SHA-1 hash to HaveIBeenPwned (`api.pwnedpasswords.com`, served by Cloudflare) to check for known breaches. Your password and its full hash never leave your device, and nothing else is sent.
 - **Hosting:** the app is hosted on GitHub Pages behind Cloudflare. Both may keep standard request logs, such as your IP address and the page requested, under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+- **Page counts:** the app's server counts how often its pages are opened, so the author can see how much the app is used.
+  - Each count holds the date, the page, the country, the type of device, the browser family, the site you came from if it was a different one, and whether you arrived from outside the app.
+  - It does not hold your IP address, your account or your browser's full user-agent. It uses no cookie and no script on the page.
+  - Counts are stored with Cloudflare for about 90 days, then deleted.
 - **Deleting your data:**
   - Signed-in users can choose **Delete my account and cloud data** in the account panel. This permanently removes the account, its synced progress and this device's copy.
   - **Reset all progress** clears your progress.
@@ -48,7 +52,7 @@ This policy covers collinbgeorge.com, the Smart NOA simulator at collinbgeorge.c
 ## What the author does not do
 
 - Sell, rent or trade personal information.
-- Use advertising, analytics or cross-site tracking.
+- Use advertising, third-party analytics or cross-site tracking.
 - Build profiles of visitors.
 
 ## Children
